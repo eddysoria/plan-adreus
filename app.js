@@ -1,7 +1,7 @@
 /* Plan Bíblico ADReus · app sin conexión. Datos en el teléfono (localStorage). */
 'use strict';
 (()=>{
-const APPV='1.0.1';
+const APPV='1.0.3';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const P={
@@ -24,7 +24,8 @@ const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
 /* ---------- almacenamiento ---------- */
 const KEY='adreus.v1';
 let ST={settings:{theme:'auto',fs:20,rate:1,voice:'',wake:true},done:{},dismissInstall:false};
-try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s){ST.settings=Object.assign(ST.settings,s.settings||{});ST.done=s.done||{};ST.dismissInstall=!!s.dismissInstall}}catch(e){}
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s){ST.settings=Object.assign(ST.settings,s.settings||{});ST.done=s.done||{};ST.dismissInstall=!!s.dismissInstall;ST.lastBackup=s.lastBackup||0;ST.backupSnooze=s.backupSnooze||0;ST.firstUse=s.firstUse||0}}catch(e){}
+if(!ST.firstUse){ST.firstUse=Date.now();try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}};
 
 /* ---------- fechas ---------- */
@@ -100,7 +101,22 @@ function vHoy(r){const t=now();const d=fromIso(r.a)||t;const isT=iso(d)===iso(t)
  </article>
  <p class="t13" style="margin:10px 4px 0">${cap(MESES[e.month-1])} · ${esc(m.theme)}</p>
  ${p.length?`<button class="note" data-go="#/plan/pendientes"><span class="col"><b class="t15" style="display:block">Tienes ${p.length} ${p.length>1?'lecturas pendientes':'lectura pendiente'}</b><span class="t13">Ponte al día cuando puedas</span></span>${ic('chev',20)}</button>`:''}
- ${isT?progress():''}${ins}<div style="height:12px"></div>`}
+ ${isT?progress():''}${isT?backupNote():''}${ins}<div style="height:12px"></div>`}
+const DAY=864e5;
+function totalMarks(){return Object.values(ST.done).reduce((s,y)=>s+Object.keys(y).length,0)}
+function backupNote(){const n=Date.now();if(totalMarks()<7)return '';if(n-(ST.lastBackup||ST.firstUse)<30*DAY)return '';if(n-ST.backupSnooze<30*DAY)return '';
+ return `<div class="install">${ic('dl',22)}<span style="flex:1"><b class="t15" style="display:block">Guarda una copia de tu progreso</b><span class="t13">${ST.lastBackup?'Tu última copia es de hace '+Math.floor((n-ST.lastBackup)/DAY)+' días':'Aún no has guardado ninguna'}. Así no lo pierdes si cambias de teléfono.</span></span><button class="chip" data-a="backup">Guardar</button><button class="ib" data-a="snooze" aria-label="Recordar más tarde">${ic('close',18,2)}</button></div>`}
+function ago(t){if(!t)return 'Nunca';const d=Math.floor((Date.now()-t)/DAY);return d<1?'Hoy':d===1?'Ayer':'Hace '+d+' días'}
+async function doBackup(){const t=now();const data={app:'plan-biblico-adreus',format:1,saved:new Date().toISOString(),version:APPV,done:ST.done,settings:ST.settings};
+ const name=`progreso-adreus-${iso(t)}.json`;const blob=new Blob([JSON.stringify(data)],{type:'application/json'});let ok=false;
+ try{const f=new File([blob],name,{type:'application/json'});if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:'Copia de Plan Bíblico ADReus',text:'Mi progreso del Plan Bíblico ADReus'});ok=true}}catch(e){if(e&&e.name==='AbortError')return}
+ if(!ok){try{const u=URL.createObjectURL(blob);const a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);ok=true}catch(e){}}
+ if(ok){ST.lastBackup=Date.now();save();render();toast('Copia guardada: '+name)}else toast('No se pudo guardar la copia')}
+function restorePick(){const i=document.createElement('input');i.type='file';i.accept='.json,application/json';i.onchange=()=>{const f=i.files&&i.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{let d=null;try{d=JSON.parse(r.result)}catch(e){}
+  if(!d||d.app!=='plan-biblico-adreus'||typeof d.done!=='object'){toast('Ese archivo no es una copia de esta app');return}
+  const ys=Object.keys(d.done).filter(y=>/^\d{4}$/.test(y)).sort();const tot=ys.reduce((s,y)=>s+Object.keys(d.done[y]||{}).length,0);
+  const sh=sheet(`<h2 style="margin:4px 0 6px">¿Recuperar esta copia?</h2><p class="t15" style="margin:0 0 8px">Copia del ${esc(new Date(d.saved).toLocaleDateString('es-ES'))}: ${tot} días leídos${ys.length?' ('+ys.map(y=>y+': '+Object.keys(d.done[y]).length).join(', ')+')':''}.</p><p class="t14" style="margin:0">Se suma a lo que ya tienes marcado en este teléfono. No se borra nada.</p><div class="btns"><button class="prim" id="rok">Recuperar</button><button class="sec on-fill" data-close2>Cancelar</button></div>`);
+  sh.querySelector('#rok').onclick=()=>{let added=0;ys.forEach(y=>{ST.done[y]=ST.done[y]||{};Object.entries(d.done[y]||{}).forEach(([k,v])=>{if(/^\d{1,2}-\d{1,2}$/.test(k)&&!ST.done[y][k]){ST.done[y][k]=typeof v==='number'?v:Date.now();added++}})});save();closeSheet();render();toast(added?`Recuperados ${added} días`:'Ya tenías todo marcado')};sh.querySelector('[data-close2]').onclick=closeSheet};r.readAsText(f)};i.click()}
 function progress(){const s=stats();const pct=s.total?Math.round(s.done/s.total*100):0;return `<div class="prog"><div style="display:flex;justify-content:space-between;align-items:baseline"><b class="t15">Tu año ${now().getFullYear()}</b><span class="t14">${s.done} de ${s.total} días · ${pct} %</span></div><div class="bar"><i style="width:${pct}%"></i></div></div>`}
 
 /* ---------- Plan ---------- */
@@ -137,6 +153,9 @@ function vAjustes(){const s=ST.settings;const y=now().getFullYear();
  <div class="seg" role="group" aria-label="Velocidad">${RATES.map(r=>`<button class="${s.rate===r?'on':''}" data-a="rate" data-r="${r}">${fmtRate(r)}</button>`).join('')}</div>
  <button class="row" data-a="voices"><span class="col"><span class="r1">Voz</span><span class="t13">Usa las voces de tu teléfono</span></span><span class="t14" style="text-align:right;max-width:45%">${esc(voiceName())}</span>${ic('chev',18)}</button>
  <div class="row"><span class="col"><span class="r1">Mantener la pantalla encendida</span><span class="t13">Mientras escuchas. Evita que la voz se corte</span></span><button class="sw ${s.wake?'on':''}" data-a="wake" aria-label="Mantener la pantalla encendida" aria-pressed="${s.wake}"></button></div>
+ <span class="lbl">Copia de seguridad</span>
+ <button class="row" data-a="backup"><span class="col"><span class="r1">Guardar copia</span><span class="t13">Envíatela por WhatsApp o guárdala en Drive o Descargas. Última: ${ago(ST.lastBackup)}</span></span>${ic('dl',20)}</button>
+ <button class="row" data-a="restore"><span class="col"><span class="r1">Recuperar copia</span><span class="t13">Elige el archivo progreso-adreus-….json</span></span>${ic('chev',18)}</button>
  <span class="lbl">App</span>
  ${standalone()?'':`<button class="row" data-a="install"><span class="col"><span class="r1">Instalar en el teléfono</span><span class="t13">Icono en la pantalla de inicio y uso sin conexión</span></span>${ic('chev',18)}</button>`}
  <button class="row" data-a="markall"><span class="col"><span class="r1">Marcar como leído hasta hoy</span><span class="t13">Si ya vas al día, marca de una vez desde el 1 de enero</span></span>${ic('chev',18)}</button>
@@ -155,6 +174,9 @@ function bind(r){const V=$('#view');
   if(k==='rate'){ST.settings.rate=+a.dataset.r;save();render();sayTest()}
   if(k==='wake'){ST.settings.wake=!ST.settings.wake;save();render()}
   if(k==='voices')voiceSheet();
+  if(k==='backup')doBackup();
+  if(k==='restore')restorePick();
+  if(k==='snooze'){ST.backupSnooze=Date.now();save();render()}
   if(k==='markall'){const t=now(),y=t.getFullYear();const todo=yearDays(y).filter(d=>d<=t&&!entry(d).leap&&!isDone(d));if(!todo.length){toast('Ya tienes todo marcado hasta hoy');return}
    const s=sheet(`<h2 style="margin:4px 0 6px">¿Marcar hasta hoy?</h2><p class="t15" style="margin:0">Se marcarán como leídos ${todo.length} ${todo.length>1?'días':'día'}, del 1 de enero al ${t.getDate()} de ${MESES[t.getMonth()]}. Podrás deshacerlo.</p><div class="btns"><button class="prim" id="ma">Marcar ${todo.length} ${todo.length>1?'días':'día'}</button><button class="sec on-fill" data-close2>Cancelar</button></div>`);
    s.querySelector('#ma').onclick=()=>{UNDO={y,keys:todo.map(dkey)};todo.forEach(d=>setDone(d,true));closeSheet();render();toast('¡Listo! '+todo.length+' días marcados')};s.querySelector('[data-close2]').onclick=closeSheet}
@@ -167,15 +189,31 @@ function bind(r){const V=$('#view');
 
 /* ---------- voz ---------- */
 const synth=window.speechSynthesis;let VOICES=[];
-function loadVoices(){if(!synth)return;VOICES=synth.getVoices().filter(v=>/^es/i.test(v.lang));VOICES.sort((a,b)=>(b.lang==='es-ES')-(a.lang==='es-ES')||(b.localService-a.localService))}
-if(synth){loadVoices();synth.onvoiceschanged=()=>{loadVoices();if(route().v==='ajustes')render()}}
-const curVoice=()=>VOICES.find(v=>v.voiceURI===ST.settings.voice)||VOICES[0]||null;
-const voiceName=()=>{if(!synth)return 'No disponible';const v=curVoice();return v?v.name.replace(/^(Google|Microsoft)\s*/,'')+' ('+v.lang+')':'La del sistema'};
-function utter(t){const u=new SpeechSynthesisUtterance(t);const v=curVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang='es-ES';u.rate=ST.settings.rate;return u}
+const vlang=v=>String(v.lang||'').replace('_','-');
+const isEs=v=>/^es(-|$)/i.test(vlang(v))||/espa(ñ|n)ol|spanish/i.test(v.name);
+let DN=null;try{DN={l:new Intl.DisplayNames(['es'],{type:'language'}),r:new Intl.DisplayNames(['es'],{type:'region'})}}catch(e){}
+function langName(v){const L=vlang(v);if(!L)return 'Idioma sin indicar';const [l,r]=L.split('-');let n=l;try{n=DN?DN.l.of(l):l}catch(e){}let rn='';try{rn=r&&DN?DN.r.of(r.toUpperCase()):(r||'')}catch(e){rn=r||''}return cap(n)+(rn?' ('+rn+')':'')}
+function loadVoices(){if(!synth)return;const seen=new Set();VOICES=synth.getVoices().filter(v=>{const k=v.voiceURI+'|'+v.name+'|'+v.lang;if(seen.has(k))return false;seen.add(k);return true});
+ const rank=v=>isEs(v)?(vlang(v).toLowerCase()==='es-es'?0:1):2;
+ VOICES.sort((a,b)=>rank(a)-rank(b)||langName(a).localeCompare(langName(b),'es')||(b.localService-a.localService)||a.name.localeCompare(b.name,'es'))}
+if(synth){loadVoices();synth.onvoiceschanged=()=>{loadVoices();if(route().v==='ajustes')render()};setTimeout(loadVoices,800)}
+const vid=v=>v.voiceURI||v.name;
+const curVoice=()=>VOICES.find(v=>vid(v)===ST.settings.voice)||VOICES.find(isEs)||null;
+const shortName=v=>cap(v.name.replace(/^(Google|Microsoft|Apple)\s*/,'').replace(/\s*\(.*?\)\s*$/,''))||v.name;
+const voiceName=()=>{if(!synth)return 'No disponible';const v=curVoice();return v?shortName(v)+' · '+langName(v):'La del sistema'};
+function utter(t){const u=new SpeechSynthesisUtterance(t);const v=curVoice();if(v){u.voice=v;u.lang=vlang(v)||'es-ES'}else u.lang='es-ES';u.rate=ST.settings.rate;return u}
 function sayTest(){if(!synth||R.playing)return;synth.cancel();synth.speak(utter('Lámpara es a mis pies tu palabra.'))}
-function voiceSheet(){if(!synth){toast('Este navegador no tiene voces');return}
- const s=sheet(`<h2 style="margin:4px 0 4px">Voz</h2><p class="t14" style="margin:0 0 8px">Voces en español instaladas en tu teléfono.</p><div class="voices">${VOICES.length?VOICES.map(v=>`<button class="row" data-v="${esc(v.voiceURI)}"><span class="col"><span class="r1">${esc(v.name)}</span><span class="t13">${esc(v.lang)}${v.localService?' · sin conexión':''}</span></span>${curVoice()===v?`<span style="color:var(--acc)">${ic('check',22,2.4)}</span>`:''}</button>`).join(''):'<p class="t15">No se encontraron voces en español. Instálalas en los ajustes de «Texto a voz» del teléfono.</p>'}</div>`);
- s.onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;ST.settings.voice=b.dataset.v;save();closeSheet();render();sayTest()}}
+function voiceSheet(showAll){if(!synth){toast('Este navegador no tiene voces');return}loadVoices();
+ const es=VOICES.filter(isEs),ot=VOICES.filter(v=>!isEs(v));const cv=curVoice();const all=showAll||(cv&&!isEs(cv));
+ const row=v=>`<button class="row" data-v="${esc(vid(v))}"><span class="col"><span class="r1">${esc(shortName(v))}</span><span class="t13">${esc(langName(v))}${v.localService?' · sin conexión':' · necesita internet'}</span></span>${cv===v?`<span style="color:var(--acc)">${ic('check',22,2.4)}</span>`:''}</button>`;
+ const groups=list=>{let h='',last='';list.forEach(v=>{const g=langName(v);if(g!==last){h+=`<span class="lbl" style="margin:14px 0 2px">${esc(g)}</span>`;last=g}h+=row(v)});return h};
+ const s=sheet(`<h2 style="margin:4px 0 4px">Voz</h2><p class="t14" style="margin:0 0 4px">${VOICES.length} voces instaladas en este teléfono. Toca una para elegirla y oírla.</p>
+ <div class="voices" style="max-height:52vh">${es.length?groups(es):'<p class="t15">No hay voces en español. Instálalas como se explica abajo.</p>'}
+ ${ot.length?(all?`<span class="lbl" style="margin-top:22px;color:var(--warn)">Otros idiomas · leerán el texto en español con su acento</span>${groups(ot)}`:`<button class="row" data-more><span class="col"><span class="r1">Mostrar otros idiomas (${ot.length})</span><span class="t13">Inglés, portugués… Leen el español con otro acento</span></span>${ic('chev',18)}</button>`):''}</div>
+ <details style="margin-top:12px"><summary class="t14" style="cursor:pointer;font-weight:600;color:var(--ui);min-height:40px;display:flex;align-items:center">¿Echas de menos alguna voz?</summary><div class="t14" style="line-height:1.5">
+ <p style="margin:6px 0"><b>Android:</b> el navegador muestra una voz por idioma, la que tengas elegida en el teléfono. Para cambiarla o añadir más: Ajustes › Accesibilidad (o Sistema) › Texto a voz › motor de Google › ⚙ › Instalar datos de voz › Español (España) › elige la voz. Luego cierra y abre la app.</p>
+ <p style="margin:6px 0"><b>iPhone:</b> Ajustes › Accesibilidad › Contenido leído › Voces › Español. Descarga voces «Mejorada» o «Premium»; aparecerán aquí.</p></div></details>`);
+ s.onclick=e=>{if(e.target.closest('[data-more]')){closeSheet();voiceSheet(true);return}const b=e.target.closest('[data-v]');if(!b)return;ST.settings.voice=b.dataset.v;save();$$('[data-v]',s).forEach(x=>{const ck=x.querySelector('span[style*="--acc"]');if(ck)ck.remove()});b.insertAdjacentHTML('beforeend',`<span style="color:var(--acc)">${ic('check',22,2.4)}</span>`);sayTest();if(route().v==='ajustes'){const vr=$('[data-a="voices"] .t14');if(vr)vr.textContent=voiceName()}}}
 
 /* ---------- Biblia ---------- */
 let BIBLE=null;
@@ -262,6 +300,7 @@ function finish(){R.playing=false;R.free=false;wakeOff();R.i=0;$$('.v.now').forE
 
 /* ---------- arranque ---------- */
 async function boot(){applyTheme();
+ try{if(navigator.storage&&navigator.storage.persist){navigator.storage.persisted().then(p=>{if(!p)navigator.storage.persist().catch(()=>{})})}}catch(e){}
  try{PLAN=await (await fetch('data/plan.json')).json()}catch(e){$('#view').innerHTML='<div class="wrap"><p class="t15" style="padding-top:30vh;text-align:center">No se pudo cargar el plan. Abre la app con conexión la primera vez.</p></div>';return}
  PLAN.days.forEach(d=>{BYMD[d.month+'-'+d.date]=d});render();
  let last=iso(now());setInterval(()=>{if(iso(now())!==last){last=iso(now());if(!R.open&&route().v!=='ajustes')render()}},60000);
