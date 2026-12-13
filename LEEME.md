@@ -1,4 +1,4 @@
-# Plan Bíblico ADReus · web instalable (PWA)
+# Plan Bíblico ADReus · web instalable (PWA) · v1.0.1
 
 App sencilla para seguir el plan de lectura anual de la iglesia. Muestra qué toca leer cada día, abre la lectura en la Biblia Reina‑Valera 1960 y la lee en voz alta con la voz del teléfono. Funciona sin conexión y guarda el progreso solo en el teléfono.
 
@@ -28,6 +28,10 @@ La app necesita una dirección **https** para instalarse y funcionar sin conexi�
 1. Cambia lo que necesites (por ejemplo `data/plan.json`).
 2. En `sw.js`, sube la versión: `const CACHE='adreus-v1.0.1';` (si no, los teléfonos seguirán con la copia antigua).
 3. Vuelve a publicar. Los teléfonos se actualizan solos la siguiente vez que abran la app con conexión.
+
+## Cambios
+- **1.0.1**: «Años anteriores» en Plan (consulta de 2026 y siguientes) y «Marcar como leído hasta hoy» en Ajustes, con «Deshacer».
+- **1.0.0**: primera versión.
 
 ## Reglas de fechas
 - El plan se busca por **mes y día**: el 1 de enero siempre es Génesis 1–2, en cualquier año.

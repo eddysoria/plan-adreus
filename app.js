@@ -1,7 +1,7 @@
 /* Plan Bíblico ADReus · app sin conexión. Datos en el teléfono (localStorage). */
 'use strict';
 (()=>{
-const APPV='1.0.0';
+const APPV='1.0.1';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const P={
@@ -57,7 +57,7 @@ const closeSheet=()=>{const L=$('#layer');if(L._close)L._close()};
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('#layer').innerHTML)closeSheet();else if(R.open)closeReader()}});
 
 /* ---------- instalación ---------- */
-let deferred=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;if(route().v==='hoy')render()});
+let deferred=null,UNDO=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;if(route().v==='hoy')render()});
 const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 const isIOS=()=>/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 function installHelp(){sheet(`<h2 style="margin:4px 0 8px">Instalar en el teléfono</h2><div class="help t15">
@@ -76,7 +76,7 @@ document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g
 
 function render(){const r=route();tabs();
  if(r.v==='leer'){const d=fromIso(r.a)||now();openReader(d,r.b==='escuchar');return}
- const V=$('#view');const top=r.v===V._v?V.scrollTop:0;V._v=r.v;
+ const V=$('#view');const vk=r.v+'/'+r.a+'/'+r.b;const top=vk===V._v?V.scrollTop:0;V._v=vk;
  V.innerHTML=`<div class="wrap">${r.v==='plan'?vPlan(r):r.v==='ajustes'?vAjustes():vHoy(r)}</div>`;V.scrollTop=top;bind(r)}
 
 /* ---------- Hoy ---------- */
@@ -104,7 +104,7 @@ function vHoy(r){const t=now();const d=fromIso(r.a)||t;const isT=iso(d)===iso(t)
 function progress(){const s=stats();const pct=s.total?Math.round(s.done/s.total*100):0;return `<div class="prog"><div style="display:flex;justify-content:space-between;align-items:baseline"><b class="t15">Tu año ${now().getFullYear()}</b><span class="t14">${s.done} de ${s.total} días · ${pct} %</span></div><div class="bar"><i style="width:${pct}%"></i></div></div>`}
 
 /* ---------- Plan ---------- */
-function vPlan(r){const t=now(),y=t.getFullYear();const pend=r.a==='pendientes';const mo=pend?null:(+r.a||t.getMonth()+1);
+function vPlan(r){if(/^\d{4}$/.test(r.a)&&+r.a!==now().getFullYear())return vPast(+r.a,+r.b||1);const t=now(),y=t.getFullYear();const pend=r.a==='pendientes';const mo=pend?null:(+r.a||t.getMonth()+1);
  const days=yearDays(y);const row=d=>{const e=entry(d);const isT=iso(d)===iso(t),fut=d>t,dn=!e.leap&&isDone(d);
   if(e.leap)return `<div class="row"><span class="chk" style="box-shadow:inset 0 0 0 2px var(--line)"></span><span class="col"><span class="r1">Día para ponerte al día</span><span class="t13">Sábado 29 de febrero · sin lectura nueva</span></span></div>`.replace('Sábado',DIAS[d.getDay()]);
   return `<div class="row ${isT?'today-row':''} ${fut?'future':''}"><button class="chk ${dn?'on':''}" data-a="toggle" data-d="${iso(d)}" aria-label="${dn?'Desmarcar':'Marcar'} ${esc(e.title)}" aria-pressed="${dn}">${ic('check',18,2.6)}</button><button class="col" data-go="#/hoy/${iso(d)}"><span class="r1">${esc(e.title)}</span><span class="t13">${isT?'Hoy · ':''}${DIAS[d.getDay()]} ${d.getDate()} · Día ${e.day}</span></button>${ic('chev',18)}</div>`};
@@ -116,7 +116,15 @@ function vPlan(r){const t=now(),y=t.getFullYear();const pend=r.a==='pendientes';
  return `<div class="brand"><h1 class="h1" style="flex:1">Plan ${y}</h1></div>
  <div class="seg" style="margin-top:6px"><button class="${pend?'':'on'}" data-go="#/plan/${t.getMonth()+1}">Por meses</button><button class="${pend?'on':''}" data-go="#/plan/pendientes">Pendientes${np?' · '+np:''}</button></div>
  ${pend?'':`<div class="chips" id="mchips">${MESES.map((m,i)=>`<button class="chip ${i+1===mo?'on':''}" data-go="#/plan/${i+1}">${cap(m.slice(0,3))}</button>`).join('')}</div>`}
- ${body}<div style="height:16px"></div>`}
+ ${body}${pastYears()}<div style="height:16px"></div>`}
+function pastYears(){const y=now().getFullYear();const ys=Object.keys(ST.done).map(Number).filter(x=>x<y&&Object.keys(ST.done[x]).length).sort((a,b)=>b-a);if(!ys.length)return '';
+ return `<span class="lbl" style="margin-top:28px">Años anteriores</span>${ys.map(x=>{const n=Object.keys(ST.done[x]).length;return `<button class="row" data-go="#/plan/${x}/1"><span class="chk on">${ic('check',18,2.6)}</span><span class="col"><span class="r1">${x}</span><span class="t13">${n} de 365 días leídos · ${Math.round(n/365*100)} %</span></span>${ic('chev',18)}</button>`}).join('')}`}
+function vPast(y,mo){const md=yearDays(y).filter(d=>d.getMonth()+1===mo);const ed=md.filter(d=>!entry(d).leap);const n=Object.keys(ST.done[y]||{}).length;
+ const row=d=>{const e=entry(d);if(e.leap)return `<div class="row"><span class="chk" style="box-shadow:inset 0 0 0 2px var(--line)"></span><span class="col"><span class="r1">Día para ponerte al día</span><span class="t13">${DIAS[d.getDay()]} 29 · sin lectura nueva</span></span></div>`;const dn=isDone(d);return `<div class="row"><span class="chk ${dn?'on':''}" aria-label="${dn?'Leída':'No leída'}">${ic('check',18,2.6)}</span><span class="col"><span class="r1">${esc(e.title)}</span><span class="t13">${DIAS[d.getDay()]} ${d.getDate()} · Día ${e.day}</span></span></div>`};
+ return `<div class="brand"><button class="ib" data-go="#/plan" aria-label="Volver" style="margin-left:-10px">${ic('chevl',22,2)}</button><h1 class="h1" style="flex:1">Plan ${y}</h1></div>
+ <p class="t14" style="margin:0">Solo consulta · ${n} de 365 días leídos (${Math.round(n/365*100)} %)</p>
+ <div class="chips" id="mchips" style="margin-top:10px">${MESES.map((m,i)=>`<button class="chip ${i+1===mo?'on':''}" data-go="#/plan/${y}/${i+1}">${cap(m.slice(0,3))}</button>`).join('')}</div>
+ <div class="monthhead"><h2>${cap(MESES[mo-1])}</h2><span class="t14">${ed.filter(isDone).length} de ${ed.length}</span></div><p class="t14" style="margin:0 0 6px">${esc(PLAN.months[mo-1].theme)}</p>${md.map(row).join('')}<div style="height:16px"></div>`}
 
 /* ---------- Ajustes ---------- */
 const RATES=[.75,.85,1,1.25,1.5];const fmtRate=r=>String(r).replace('.',',')+'×';
@@ -131,6 +139,8 @@ function vAjustes(){const s=ST.settings;const y=now().getFullYear();
  <div class="row"><span class="col"><span class="r1">Mantener la pantalla encendida</span><span class="t13">Mientras escuchas. Evita que la voz se corte</span></span><button class="sw ${s.wake?'on':''}" data-a="wake" aria-label="Mantener la pantalla encendida" aria-pressed="${s.wake}"></button></div>
  <span class="lbl">App</span>
  ${standalone()?'':`<button class="row" data-a="install"><span class="col"><span class="r1">Instalar en el teléfono</span><span class="t13">Icono en la pantalla de inicio y uso sin conexión</span></span>${ic('chev',18)}</button>`}
+ <button class="row" data-a="markall"><span class="col"><span class="r1">Marcar como leído hasta hoy</span><span class="t13">Si ya vas al día, marca de una vez desde el 1 de enero</span></span>${ic('chev',18)}</button>
+ ${UNDO?`<button class="row" data-a="undo"><span class="col"><span class="r1" style="color:var(--acc)">Deshacer el último marcado</span><span class="t13">Vuelve a como estaba antes</span></span>${ic('chev',18)}</button>`:''}
  <button class="row" data-a="reset"><span class="col"><span class="r1">Borrar mi progreso de ${y}</span><span class="t13">Quita todas las marcas de «leída» de este año</span></span>${ic('chev',18)}</button>
  <div class="row"><span class="col"><span class="r1">Acerca de</span><span class="t13">Biblia Reina-Valera 1960 · Plan de lectura anual de la iglesia ADReus · Uso interno · Versión ${APPV}. Tus datos se guardan solo en este teléfono.</span></span></div>
  <div style="height:16px"></div>`}
@@ -145,6 +155,10 @@ function bind(r){const V=$('#view');
   if(k==='rate'){ST.settings.rate=+a.dataset.r;save();render();sayTest()}
   if(k==='wake'){ST.settings.wake=!ST.settings.wake;save();render()}
   if(k==='voices')voiceSheet();
+  if(k==='markall'){const t=now(),y=t.getFullYear();const todo=yearDays(y).filter(d=>d<=t&&!entry(d).leap&&!isDone(d));if(!todo.length){toast('Ya tienes todo marcado hasta hoy');return}
+   const s=sheet(`<h2 style="margin:4px 0 6px">¿Marcar hasta hoy?</h2><p class="t15" style="margin:0">Se marcarán como leídos ${todo.length} ${todo.length>1?'días':'día'}, del 1 de enero al ${t.getDate()} de ${MESES[t.getMonth()]}. Podrás deshacerlo.</p><div class="btns"><button class="prim" id="ma">Marcar ${todo.length} ${todo.length>1?'días':'día'}</button><button class="sec on-fill" data-close2>Cancelar</button></div>`);
+   s.querySelector('#ma').onclick=()=>{UNDO={y,keys:todo.map(dkey)};todo.forEach(d=>setDone(d,true));closeSheet();render();toast('¡Listo! '+todo.length+' días marcados')};s.querySelector('[data-close2]').onclick=closeSheet}
+  if(k==='undo'&&UNDO){const u=UNDO;UNDO=null;u.keys.forEach(k2=>{delete (ST.done[u.y]||{})[k2]});save();render();toast('Marcado deshecho')}
   if(k==='reset'){const y=now().getFullYear();const s=sheet(`<h2 style="margin:4px 0 6px">¿Borrar tu progreso de ${y}?</h2><p class="t15" style="margin:0">Se quitarán ${Object.keys(ST.done[y]||{}).length} marcas. No se puede deshacer.</p><div class="btns"><button class="prim" id="rs">Borrar</button><button class="sec on-fill" data-close2>Cancelar</button></div>`);
    s.querySelector('#rs').onclick=()=>{delete ST.done[y];save();closeSheet();render();toast('Progreso borrado')};s.querySelector('[data-close2]').onclick=closeSheet}};
  const fs=$('#fs');if(fs)fs.oninput=()=>{ST.settings.fs=+fs.value;$('#fsprev').style.fontSize=fs.value+'px';applyTheme();save()};
