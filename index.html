@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="claro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Plan Bíblico ADReus</title>
+<meta name="description" content="Lectura bíblica diaria de la iglesia ADReus: qué toca leer hoy, con la Biblia Reina-Valera 1960 y lectura en voz alta.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Plan ADReus">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preload" href="fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/newsreader-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+<script>try{var s=JSON.parse(localStorage.getItem('adreus.v1')||'{}').settings||{};var t=s.theme||'auto';if(t==='auto')t=matchMedia('(prefers-color-scheme: dark)').matches?'noche':'claro';document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<main id="view" class="view" aria-live="polite"><div class="wrap"><p class="t14" style="padding-top:40vh;text-align:center">Cargando…</p></div></main>
+<nav class="tabbar" id="tabs" aria-label="Secciones"></nav>
+<section class="reader" id="reader" aria-label="Lector"></section>
+<div id="layer"></div>
+<div id="toast" class="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>

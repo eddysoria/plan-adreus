@@ -1,0 +1,8226 @@
+{
+ "name": "Plan Bíblico ADReus",
+ "version": 1,
+ "language": "es",
+ "rules": {
+  "lookup": "Se busca por mes y día (month, date), no por número de día del año. El día de la semana se calcula con el año actual.",
+  "leapDay": "En años bisiestos, el 29 de febrero no tiene lectura: es el «Día para ponerte al día» y muestra los días pendientes. El 1 de marzo sigue el plan normal (día 60).",
+  "ranges": "from/to con capítulo (c) y versículo (v). to.v = null significa hasta el final del capítulo. Abarca todos los capítulos intermedios."
+ },
+ "months": [
+  {
+   "month": 1,
+   "name": "Enero",
+   "theme": "Los Comienzos"
+  },
+  {
+   "month": 2,
+   "name": "Febrero",
+   "theme": "Los Patriarcas y Egipto"
+  },
+  {
+   "month": 3,
+   "name": "Marzo",
+   "theme": "Ley y Peregrinación"
+  },
+  {
+   "month": 4,
+   "name": "Abril",
+   "theme": "Conquista y Jueces"
+  },
+  {
+   "month": 5,
+   "name": "Mayo",
+   "theme": "Monarquía"
+  },
+  {
+   "month": 6,
+   "name": "Junio",
+   "theme": "Sabiduría y Reinos"
+  },
+  {
+   "month": 7,
+   "name": "Julio",
+   "theme": "Profetas y Reinos"
+  },
+  {
+   "month": 8,
+   "name": "Agosto",
+   "theme": "Exilio"
+  },
+  {
+   "month": 9,
+   "name": "Septiembre",
+   "theme": "Cautiverio y Retorno"
+  },
+  {
+   "month": 10,
+   "name": "Octubre",
+   "theme": "Profetas y Evangelios"
+  },
+  {
+   "month": 11,
+   "name": "Noviembre",
+   "theme": "Vida de Jesús"
+  },
+  {
+   "month": 12,
+   "name": "Diciembre",
+   "theme": "Iglesia y Consumación"
+  }
+ ],
+ "days": [
+  {
+   "day": 1,
+   "month": 1,
+   "date": 1,
+   "ref": "Gn 1–2",
+   "title": "Génesis 1–2",
+   "text": "Hoy comenzamos con la creación del universo, la tierra, los seres vivos y el ser humano. Dios crea todo con su palabra y descansa el séptimo día.",
+   "ranges": [
+    {
+     "book": 1,
+     "bookName": "Génesis",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 2,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "month": 1,
+   "date": 2,
+   "ref": "Gn 3–5",
+   "title": "Génesis 3–5",
+   "text": "La caída del hombre en el jardín del Edén, la primera promesa de redención, y las primeras generaciones desde Adán hasta Noé.",
+   "ranges": [
+    {
+     "book": 1,
+     "bookName": "Génesis",
+     "from": {
+      "c": 3,
+      "v": 1
+     },
+     "to": {
+      "c": 5,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "month": 1,
+   "date": 3,
+   "ref": "Gn 6–9",
+   "title": "Génesis 6–9",
+   "text": "La maldad del hombre llena la tierra. Dios envía el diluvio, pero preserva a Noé y su familia. El arcoíris como señal del pacto.",
+   "ranges": [
+    {
+     "book": 1,
+     "bookName": "Génesis",
+     "from": {
+      "c": 6,
+      "v": 1
+     },
+     "to": {
+      "c": 9,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "month": 1,
+   "date": 4,
+   "ref": "Gn 10–11",
+   "title": "Génesis 10–11",
+   "text": "La tabla de las naciones descendientes de Noé y la torre de Babel, donde Dios confunde las lenguas y dispersa a la humanidad.",
+   "ranges": [
+    {
+     "book": 1,
+     "bookName": "Génesis",
+     "from": {
+      "c": 10,
+      "v": 1
+     },
+     "to": {
+      "c": 11,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "month": 1,
+   "date": 5,
+   "ref": "Gn 12–15",
+   "title": "Génesis 12–15",
+   "text": "El llamado de Abram, su viaje a Canaán y Egipto, la separación de Lot, y el pacto de Dios con Abram prometiéndole descendencia.",
+   "ranges": [
+    {
+     "book": 1,
+     "bookName": "Génesis",
+     "from": {
+      "c": 12,
+      "v": 1
+     },
+     "to": {
+      "c": 15,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "month": 1,
+   "date": 6,
+   "ref": "Gn 16–19",
+   "title": "Génesis 16–19",
+   "text": "El nacimiento de Ismael, el pacto de la circuncisión, la visita de los tres ángeles a Abraham y la destrucción de Sodoma y Gomorra.",
+   "ranges": [
+    {
+     "book": 1,
+     "bookName": "Génesis",
+     "from": {
+      "c": 16,
+      "v": 1
+     },
+     "to": {
+      "c": 19,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "month": 1,
+   "date": 7,
+   "ref": "Gn 20–22",
+   "title": "Génesis 20–22",
+   "text": "Abraham en Gerar, el nacimiento de Isaac, la expulsión de Agar e Ismael, y la prueba suprema: el sacrificio de Isaac en el monte Moriah.",
+   "ranges": [
+    {
+     "book": 1,
+     "bookName": "Génesis",
+     "from": {
+      "c": 20,
+      "v": 1
+     },
+     "to": {
+      "c": 22,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 8,
+   "month": 1,
+   "date": 8,
+   "ref": "Gn 23–26",
+   "title": "Génesis 23–26",
+   "text": "La muerte de Sara, la búsqueda de esposa para Isaac, el nacimiento de Jacob y Esaú, y las bendiciones de Dios sobre Isaac.",
+   "ranges": [
+    {
+     "book": 1,
+     "bookName": "Génesis",
+     "from": {
+      "c": 23,
+      "v": 1
+     },
+     "to": {
+      "c": 26,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 9,
+   "month": 1,
+   "date": 9,
+   "ref": "Gn 27–29",
+   "title": "Génesis 27–29",
+   "text": "Jacob engaña a su padre para obtener la bendición, huye a Harán, sueña con la escalera al cielo y conoce a Raquel.",
+   "ranges": [
+    {
+     "book": 1,
+     "bookName": "Génesis",
+     "from": {
+      "c": 27,
+      "v": 1
+     },
+     "to": {
+      "c": 29,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 10,
+   "month": 1,
+   "date": 10,
+   "ref": "Gn 30–32",
+   "title": "Génesis 30–32",
+   "text": "El crecimiento de la familia de Jacob, su huida de Labán y su lucha con el ángel de Dios en Peniel, donde recibe el nombre Israel.",
+   "ranges": [
+    {
+     "book": 1,
+     "bookName": "Génesis",
+     "from": {
+      "c": 30,
+      "v": 1
+     },
+     "to": {
+      "c": 32,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 11,
+   "month": 1,
+   "date": 11,
+   "ref": "Gn 33–36",
+   "title": "Génesis 33–36",
+   "text": "El reencuentro de Jacob y Esaú, la tragedia en Siquem, el regreso a Betel y la muerte de Raquel. Genealogía de Esaú.",
+   "ranges": [
+    {
+     "book": 1,
+     "bookName": "Génesis",
+     "from": {
+      "c": 33,
+      "v": 1
+     },
+     "to": {
+      "c": 36,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 12,
+   "month": 1,
+   "date": 12,
+   "ref": "Gn 37–39",
+   "title": "Génesis 37–39",
+   "text": "José es vendido por sus hermanos como esclavo a Egipto. La historia de Judá y Tamar. José prospera en casa de Potifar hasta ser encarcelado.",
+   "ranges": [
+    {
+     "book": 1,
+     "bookName": "Génesis",
+     "from": {
+      "c": 37,
+      "v": 1
+     },
+     "to": {
+      "c": 39,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 13,
+   "month": 1,
+   "date": 13,
+   "ref": "Gn 40–42",
+   "title": "Génesis 40–42",
+   "text": "José interpreta los sueños en la cárcel, luego los de Faraón. Es exaltado como gobernador de Egipto. Sus hermanos vienen a comprar grano.",
+   "ranges": [
+    {
+     "book": 1,
+     "bookName": "Génesis",
+     "from": {
+      "c": 40,
+      "v": 1
+     },
+     "to": {
+      "c": 42,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 14,
+   "month": 1,
+   "date": 14,
+   "ref": "Gn 43–46",
+   "title": "Génesis 43–46",
+   "text": "Los hermanos regresan a Egipto con Benjamín. José se da a conocer entre lágrimas. Jacob y toda su familia descienden a Egipto.",
+   "ranges": [
+    {
+     "book": 1,
+     "bookName": "Génesis",
+     "from": {
+      "c": 43,
+      "v": 1
+     },
+     "to": {
+      "c": 46,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 15,
+   "month": 1,
+   "date": 15,
+   "ref": "Gn 47–50",
+   "title": "Génesis 47–50",
+   "text": "La familia de Jacob se establece en Gosén. Las bendiciones proféticas de Jacob sobre sus hijos. Muerte de Jacob y de José en Egipto.",
+   "ranges": [
+    {
+     "book": 1,
+     "bookName": "Génesis",
+     "from": {
+      "c": 47,
+      "v": 1
+     },
+     "to": {
+      "c": 50,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 16,
+   "month": 1,
+   "date": 16,
+   "ref": "Job 1–4",
+   "title": "Job 1–4",
+   "text": "Comienza el drama de Job: un hombre justo que lo pierde todo. Satanás pone a prueba su fe. Sus amigos llegan y Elifaz habla primero.",
+   "ranges": [
+    {
+     "book": 18,
+     "bookName": "Job",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 4,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 17,
+   "month": 1,
+   "date": 17,
+   "ref": "Job 5–7",
+   "title": "Job 5–7",
+   "text": "Elifaz continúa su discurso aconsejando a Job. Job responde expresando la profundidad de su sufrimiento y su deseo de encontrar alivio.",
+   "ranges": [
+    {
+     "book": 18,
+     "bookName": "Job",
+     "from": {
+      "c": 5,
+      "v": 1
+     },
+     "to": {
+      "c": 7,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 18,
+   "month": 1,
+   "date": 18,
+   "ref": "Job 8–10",
+   "title": "Job 8–10",
+   "text": "Bildad argumenta que Dios es justo y que Job debe arrepentirse. Job reconoce la grandeza de Dios pero clama por justicia ante su situación.",
+   "ranges": [
+    {
+     "book": 18,
+     "bookName": "Job",
+     "from": {
+      "c": 8,
+      "v": 1
+     },
+     "to": {
+      "c": 10,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 19,
+   "month": 1,
+   "date": 19,
+   "ref": "Job 11–13",
+   "title": "Job 11–13",
+   "text": "Zofar reprende a Job. Job responde con ironía, declarando que la sabiduría pertenece a Dios y afirmando su deseo de presentar su caso ante Él.",
+   "ranges": [
+    {
+     "book": 18,
+     "bookName": "Job",
+     "from": {
+      "c": 11,
+      "v": 1
+     },
+     "to": {
+      "c": 13,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 20,
+   "month": 1,
+   "date": 20,
+   "ref": "Job 14–17",
+   "title": "Job 14–17",
+   "text": "Job reflexiona sobre la brevedad de la vida humana. Elifaz responde de nuevo y Job expresa su angustia, pero también su esperanza en Dios como testigo.",
+   "ranges": [
+    {
+     "book": 18,
+     "bookName": "Job",
+     "from": {
+      "c": 14,
+      "v": 1
+     },
+     "to": {
+      "c": 17,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 21,
+   "month": 1,
+   "date": 21,
+   "ref": "Job 18–20",
+   "title": "Job 18–20",
+   "text": "Bildad describe el destino del impío. Job clama por compasión y declara su fe: «Yo sé que mi Redentor vive». Zofar habla del castigo al malvado.",
+   "ranges": [
+    {
+     "book": 18,
+     "bookName": "Job",
+     "from": {
+      "c": 18,
+      "v": 1
+     },
+     "to": {
+      "c": 20,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 22,
+   "month": 1,
+   "date": 22,
+   "ref": "Job 21–24",
+   "title": "Job 21–24",
+   "text": "Job cuestiona por qué prosperan los impíos. Elifaz le acusa de pecados concretos. Job desea encontrar a Dios para presentar su defensa.",
+   "ranges": [
+    {
+     "book": 18,
+     "bookName": "Job",
+     "from": {
+      "c": 21,
+      "v": 1
+     },
+     "to": {
+      "c": 24,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 23,
+   "month": 1,
+   "date": 23,
+   "ref": "Job 25–27",
+   "title": "Job 25–27",
+   "text": "Bildad hace un breve discurso sobre la majestad divina. Job mantiene su integridad y describe la suerte de los malvados.",
+   "ranges": [
+    {
+     "book": 18,
+     "bookName": "Job",
+     "from": {
+      "c": 25,
+      "v": 1
+     },
+     "to": {
+      "c": 27,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 24,
+   "month": 1,
+   "date": 24,
+   "ref": "Job 28–31",
+   "title": "Job 28–31",
+   "text": "El hermoso poema sobre la sabiduría: solo Dios sabe dónde encontrarla. Job recuerda sus días de prosperidad y hace su defensa final.",
+   "ranges": [
+    {
+     "book": 18,
+     "bookName": "Job",
+     "from": {
+      "c": 28,
+      "v": 1
+     },
+     "to": {
+      "c": 31,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 25,
+   "month": 1,
+   "date": 25,
+   "ref": "Job 32–34",
+   "title": "Job 32–34",
+   "text": "Entra Eliú, el joven que ha estado escuchando. Argumenta que Dios habla de muchas maneras y que es justo en todos sus caminos.",
+   "ranges": [
+    {
+     "book": 18,
+     "bookName": "Job",
+     "from": {
+      "c": 32,
+      "v": 1
+     },
+     "to": {
+      "c": 34,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 26,
+   "month": 1,
+   "date": 26,
+   "ref": "Job 35–37",
+   "title": "Job 35–37",
+   "text": "Eliú continúa: Dios es grande y no desprecia a nadie. Describe el poder de Dios manifestado en la naturaleza y las tormentas.",
+   "ranges": [
+    {
+     "book": 18,
+     "bookName": "Job",
+     "from": {
+      "c": 35,
+      "v": 1
+     },
+     "to": {
+      "c": 37,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 27,
+   "month": 1,
+   "date": 27,
+   "ref": "Job 38–42",
+   "title": "Job 38–42",
+   "text": "¡Dios habla desde el torbellino! Cuestiona a Job sobre los misterios de la creación. Job se humilla, Dios le restaura y le da el doble.",
+   "ranges": [
+    {
+     "book": 18,
+     "bookName": "Job",
+     "from": {
+      "c": 38,
+      "v": 1
+     },
+     "to": {
+      "c": 42,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 28,
+   "month": 1,
+   "date": 28,
+   "ref": "Ex 1–4",
+   "title": "Éxodo 1–4",
+   "text": "Comienza el Éxodo. Israel es esclavizado en Egipto. Nace Moisés, huye a Madián, y Dios lo llama desde la zarza ardiente para liberar a su pueblo.",
+   "ranges": [
+    {
+     "book": 2,
+     "bookName": "Éxodo",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 4,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 29,
+   "month": 1,
+   "date": 29,
+   "ref": "Ex 5–7",
+   "title": "Éxodo 5–7",
+   "text": "Moisés y Aarón se presentan ante Faraón. Este endurece la esclavitud. Comienzan las plagas: el agua se convierte en sangre y llegan las ranas.",
+   "ranges": [
+    {
+     "book": 2,
+     "bookName": "Éxodo",
+     "from": {
+      "c": 5,
+      "v": 1
+     },
+     "to": {
+      "c": 7,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 30,
+   "month": 1,
+   "date": 30,
+   "ref": "Ex 8–10",
+   "title": "Éxodo 8–10",
+   "text": "Las plagas continúan: piojos, moscas, peste del ganado, úlceras, granizo, langostas y tinieblas. Faraón se resiste una y otra vez.",
+   "ranges": [
+    {
+     "book": 2,
+     "bookName": "Éxodo",
+     "from": {
+      "c": 8,
+      "v": 1
+     },
+     "to": {
+      "c": 10,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 31,
+   "month": 1,
+   "date": 31,
+   "ref": "Ex 11–13",
+   "title": "Éxodo 11–13",
+   "text": "La última plaga: la muerte de los primogénitos. La institución de la Pascua. Israel sale de Egipto tras 430 años de esclavitud.",
+   "ranges": [
+    {
+     "book": 2,
+     "bookName": "Éxodo",
+     "from": {
+      "c": 11,
+      "v": 1
+     },
+     "to": {
+      "c": 13,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 32,
+   "month": 2,
+   "date": 1,
+   "ref": "Ex 14–17",
+   "title": "Éxodo 14–17",
+   "text": "El cruce del Mar Rojo, el cántico de Moisés y Miriam, las aguas amargas de Mara, el maná del cielo y el agua de la roca en Horeb.",
+   "ranges": [
+    {
+     "book": 2,
+     "bookName": "Éxodo",
+     "from": {
+      "c": 14,
+      "v": 1
+     },
+     "to": {
+      "c": 17,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 33,
+   "month": 2,
+   "date": 2,
+   "ref": "Ex 18–20",
+   "title": "Éxodo 18–20",
+   "text": "Jetro aconseja a Moisés sobre la delegación. Israel llega al Sinaí. Dios entrega los Diez Mandamientos en medio de truenos y relámpagos.",
+   "ranges": [
+    {
+     "book": 2,
+     "bookName": "Éxodo",
+     "from": {
+      "c": 18,
+      "v": 1
+     },
+     "to": {
+      "c": 20,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 34,
+   "month": 2,
+   "date": 3,
+   "ref": "Ex 21–24",
+   "title": "Éxodo 21–24",
+   "text": "Las leyes civiles del pacto: justicia, protección al débil y al extranjero. El pueblo confirma el pacto: «Todo lo que Dios ha dicho, haremos».",
+   "ranges": [
+    {
+     "book": 2,
+     "bookName": "Éxodo",
+     "from": {
+      "c": 21,
+      "v": 1
+     },
+     "to": {
+      "c": 24,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 35,
+   "month": 2,
+   "date": 4,
+   "ref": "Ex 25–27",
+   "title": "Éxodo 25–27",
+   "text": "Instrucciones detalladas para construir el tabernáculo: el arca del pacto, la mesa de los panes, el candelabro, las cortinas y el altar.",
+   "ranges": [
+    {
+     "book": 2,
+     "bookName": "Éxodo",
+     "from": {
+      "c": 25,
+      "v": 1
+     },
+     "to": {
+      "c": 27,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 36,
+   "month": 2,
+   "date": 5,
+   "ref": "Ex 28–31",
+   "title": "Éxodo 28–31",
+   "text": "Las vestiduras sacerdotales de Aarón, la consagración de los sacerdotes, el altar del incienso y la elección de Bezaleel para la obra del tabernáculo.",
+   "ranges": [
+    {
+     "book": 2,
+     "bookName": "Éxodo",
+     "from": {
+      "c": 28,
+      "v": 1
+     },
+     "to": {
+      "c": 31,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 37,
+   "month": 2,
+   "date": 6,
+   "ref": "Ex 32–34",
+   "title": "Éxodo 32–34",
+   "text": "El pecado del becerro de oro. Moisés intercede por el pueblo. Dios renueva el pacto y Moisés desciende con el rostro resplandeciente.",
+   "ranges": [
+    {
+     "book": 2,
+     "bookName": "Éxodo",
+     "from": {
+      "c": 32,
+      "v": 1
+     },
+     "to": {
+      "c": 34,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 38,
+   "month": 2,
+   "date": 7,
+   "ref": "Ex 35–37",
+   "title": "Éxodo 35–37",
+   "text": "El pueblo ofrenda con generosidad para construir el tabernáculo. Comienza la obra: el arca, la mesa, el candelabro y las estructuras.",
+   "ranges": [
+    {
+     "book": 2,
+     "bookName": "Éxodo",
+     "from": {
+      "c": 35,
+      "v": 1
+     },
+     "to": {
+      "c": 37,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 39,
+   "month": 2,
+   "date": 8,
+   "ref": "Ex 38–40",
+   "title": "Éxodo 38–40",
+   "text": "Se completa la construcción del tabernáculo. Moisés lo levanta y la gloria de Dios llena el lugar. La nube guiará a Israel en su camino.",
+   "ranges": [
+    {
+     "book": 2,
+     "bookName": "Éxodo",
+     "from": {
+      "c": 38,
+      "v": 1
+     },
+     "to": {
+      "c": 40,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 40,
+   "month": 2,
+   "date": 9,
+   "ref": "Lv 1–4",
+   "title": "Levítico 1–4",
+   "text": "Las leyes de los sacrificios: holocausto, ofrenda de grano, ofrenda de paz y sacrificio por el pecado. Cada uno señala hacia Cristo.",
+   "ranges": [
+    {
+     "book": 3,
+     "bookName": "Levítico",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 4,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 41,
+   "month": 2,
+   "date": 10,
+   "ref": "Lv 5–7",
+   "title": "Levítico 5–7",
+   "text": "Continúan las leyes sobre ofrendas por la culpa y regulaciones para los sacerdotes sobre cómo administrar los diferentes sacrificios.",
+   "ranges": [
+    {
+     "book": 3,
+     "bookName": "Levítico",
+     "from": {
+      "c": 5,
+      "v": 1
+     },
+     "to": {
+      "c": 7,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 42,
+   "month": 2,
+   "date": 11,
+   "ref": "Lv 8–10",
+   "title": "Levítico 8–10",
+   "text": "La consagración de Aarón y sus hijos como sacerdotes. La gloria de Dios aparece. La muerte de Nadab y Abiú por ofrecer fuego extraño.",
+   "ranges": [
+    {
+     "book": 3,
+     "bookName": "Levítico",
+     "from": {
+      "c": 8,
+      "v": 1
+     },
+     "to": {
+      "c": 10,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 43,
+   "month": 2,
+   "date": 12,
+   "ref": "Lv 11–13",
+   "title": "Levítico 11–13",
+   "text": "Leyes de pureza: animales limpios e inmundos, purificación después del parto, y regulaciones sobre enfermedades de la piel.",
+   "ranges": [
+    {
+     "book": 3,
+     "bookName": "Levítico",
+     "from": {
+      "c": 11,
+      "v": 1
+     },
+     "to": {
+      "c": 13,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 44,
+   "month": 2,
+   "date": 13,
+   "ref": "Lv 14–16",
+   "title": "Levítico 14–16",
+   "text": "Rituales de purificación de enfermedades e impurezas. El Día de la Expiación: el sumo sacerdote entra al Lugar Santísimo una vez al año.",
+   "ranges": [
+    {
+     "book": 3,
+     "bookName": "Levítico",
+     "from": {
+      "c": 14,
+      "v": 1
+     },
+     "to": {
+      "c": 16,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 45,
+   "month": 2,
+   "date": 14,
+   "ref": "Lv 17–19",
+   "title": "Levítico 17–19",
+   "text": "La santidad de la sangre, prohibiciones morales y el gran mandamiento: «Amarás a tu prójimo como a ti mismo» (Lv 19:18).",
+   "ranges": [
+    {
+     "book": 3,
+     "bookName": "Levítico",
+     "from": {
+      "c": 17,
+      "v": 1
+     },
+     "to": {
+      "c": 19,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 46,
+   "month": 2,
+   "date": 15,
+   "ref": "Lv 20–23",
+   "title": "Levítico 20–23",
+   "text": "Castigos por desobediencia, normas para los sacerdotes y las fiestas solemnes de Israel: Pascua, Pentecostés, Tabernáculos y más.",
+   "ranges": [
+    {
+     "book": 3,
+     "bookName": "Levítico",
+     "from": {
+      "c": 20,
+      "v": 1
+     },
+     "to": {
+      "c": 23,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 47,
+   "month": 2,
+   "date": 16,
+   "ref": "Lv 24–27",
+   "title": "Levítico 24–27",
+   "text": "El candelabro y los panes de la proposición. El año sabático y el Jubileo. Bendiciones por obediencia y consecuencias por desobediencia. Votos y diezmos.",
+   "ranges": [
+    {
+     "book": 3,
+     "bookName": "Levítico",
+     "from": {
+      "c": 24,
+      "v": 1
+     },
+     "to": {
+      "c": 27,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 48,
+   "month": 2,
+   "date": 17,
+   "ref": "Nm 1–3",
+   "title": "Números 1–3",
+   "text": "El censo de las tribus de Israel en el desierto. La organización del campamento alrededor del tabernáculo. Los levitas son apartados para el servicio.",
+   "ranges": [
+    {
+     "book": 4,
+     "bookName": "Números",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 49,
+   "month": 2,
+   "date": 18,
+   "ref": "Nm 4–6",
+   "title": "Números 4–6",
+   "text": "Las funciones de los clanes levitas, leyes de pureza del campamento y el voto del nazareo. La hermosa bendición sacerdotal: «Jehová te bendiga y te guarde».",
+   "ranges": [
+    {
+     "book": 4,
+     "bookName": "Números",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 6,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 50,
+   "month": 2,
+   "date": 19,
+   "ref": "Nm 7–10",
+   "title": "Números 7–10",
+   "text": "Las ofrendas de los líderes para la dedicación del tabernáculo. La consagración de los levitas. Las trompetas de plata. Israel parte del Sinaí.",
+   "ranges": [
+    {
+     "book": 4,
+     "bookName": "Números",
+     "from": {
+      "c": 7,
+      "v": 1
+     },
+     "to": {
+      "c": 10,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 51,
+   "month": 2,
+   "date": 20,
+   "ref": "Nm 11–14",
+   "title": "Números 11–14",
+   "text": "El pueblo se queja, Dios envía codornices, María es castigada con lepra. Los doce espías exploran Canaán pero el pueblo se rebela por miedo.",
+   "ranges": [
+    {
+     "book": 4,
+     "bookName": "Números",
+     "from": {
+      "c": 11,
+      "v": 1
+     },
+     "to": {
+      "c": 14,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 52,
+   "month": 2,
+   "date": 21,
+   "ref": "Nm 15–17",
+   "title": "Números 15–17",
+   "text": "Leyes adicionales, la rebelión de Coré contra Moisés y Aarón, y la vara de Aarón que florece como confirmación del sacerdocio.",
+   "ranges": [
+    {
+     "book": 4,
+     "bookName": "Números",
+     "from": {
+      "c": 15,
+      "v": 1
+     },
+     "to": {
+      "c": 17,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 53,
+   "month": 2,
+   "date": 22,
+   "ref": "Nm 18–20",
+   "title": "Números 18–20",
+   "text": "Deberes y derechos de sacerdotes y levitas. La vaca roja para purificación. Muerte de Miriam. Moisés golpea la roca y pierde la entrada a Canaán.",
+   "ranges": [
+    {
+     "book": 4,
+     "bookName": "Números",
+     "from": {
+      "c": 18,
+      "v": 1
+     },
+     "to": {
+      "c": 20,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 54,
+   "month": 2,
+   "date": 23,
+   "ref": "Nm 21–24",
+   "title": "Números 21–24",
+   "text": "La serpiente de bronce que prefigura a Cristo. Las victorias de Israel. Balac contrata a Balaam para maldecir a Israel, pero Dios convierte las maldiciones en bendiciones.",
+   "ranges": [
+    {
+     "book": 4,
+     "bookName": "Números",
+     "from": {
+      "c": 21,
+      "v": 1
+     },
+     "to": {
+      "c": 24,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 55,
+   "month": 2,
+   "date": 24,
+   "ref": "Nm 25–27",
+   "title": "Números 25–27",
+   "text": "El pecado de Israel con Moab, el celo de Finees, un nuevo censo y las hijas de Zelofehad. Josué es nombrado sucesor de Moisés.",
+   "ranges": [
+    {
+     "book": 4,
+     "bookName": "Números",
+     "from": {
+      "c": 25,
+      "v": 1
+     },
+     "to": {
+      "c": 27,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 56,
+   "month": 2,
+   "date": 25,
+   "ref": "Nm 28–30",
+   "title": "Números 28–30",
+   "text": "Regulaciones detalladas sobre las ofrendas diarias, semanales y en las fiestas. Leyes sobre los votos, especialmente los de las mujeres.",
+   "ranges": [
+    {
+     "book": 4,
+     "bookName": "Números",
+     "from": {
+      "c": 28,
+      "v": 1
+     },
+     "to": {
+      "c": 30,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 57,
+   "month": 2,
+   "date": 26,
+   "ref": "Nm 31–33",
+   "title": "Números 31–33",
+   "text": "La guerra contra Madián, la distribución del botín, las tribus que se quedan al este del Jordán y el resumen de las etapas del viaje por el desierto.",
+   "ranges": [
+    {
+     "book": 4,
+     "bookName": "Números",
+     "from": {
+      "c": 31,
+      "v": 1
+     },
+     "to": {
+      "c": 33,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 58,
+   "month": 2,
+   "date": 27,
+   "ref": "Nm 34–36",
+   "title": "Números 34–36",
+   "text": "Los límites de la tierra prometida, las ciudades de refugio y la herencia de las hijas de Zelofehad. Se cierra el libro de Números.",
+   "ranges": [
+    {
+     "book": 4,
+     "bookName": "Números",
+     "from": {
+      "c": 34,
+      "v": 1
+     },
+     "to": {
+      "c": 36,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 59,
+   "month": 2,
+   "date": 28,
+   "ref": "Dt 1–3",
+   "title": "Deuteronomio 1–3",
+   "text": "Moisés comienza sus discursos de despedida. Repasa el viaje desde el Sinaí, la rebelión en Cades-barnea y las victorias al este del Jordán.",
+   "ranges": [
+    {
+     "book": 5,
+     "bookName": "Deuteronomio",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 60,
+   "month": 3,
+   "date": 1,
+   "ref": "Dt 4–6",
+   "title": "Deuteronomio 4–6",
+   "text": "Moisés exhorta a la obediencia. Repite los Diez Mandamientos y entrega el Shemá: «Oye, Israel: Jehová nuestro Dios, Jehová uno es» (Dt 6:4).",
+   "ranges": [
+    {
+     "book": 5,
+     "bookName": "Deuteronomio",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 6,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 61,
+   "month": 3,
+   "date": 2,
+   "ref": "Dt 7–9",
+   "title": "Deuteronomio 7–9",
+   "text": "Dios eligió a Israel no por ser grande sino por amor. Advertencias contra el orgullo. Moisés recuerda la rebelión del becerro de oro.",
+   "ranges": [
+    {
+     "book": 5,
+     "bookName": "Deuteronomio",
+     "from": {
+      "c": 7,
+      "v": 1
+     },
+     "to": {
+      "c": 9,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 62,
+   "month": 3,
+   "date": 3,
+   "ref": "Dt 10–12",
+   "title": "Deuteronomio 10–12",
+   "text": "Lo que Dios pide: temer a Dios, andar en sus caminos, amarle y servirle. Bendiciones y maldiciones. El lugar que Dios elegirá para su nombre.",
+   "ranges": [
+    {
+     "book": 5,
+     "bookName": "Deuteronomio",
+     "from": {
+      "c": 10,
+      "v": 1
+     },
+     "to": {
+      "c": 12,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 63,
+   "month": 3,
+   "date": 4,
+   "ref": "Dt 13–16",
+   "title": "Deuteronomio 13–16",
+   "text": "Advertencias contra la idolatría, leyes sobre alimentos, el año de remisión, y las tres fiestas anuales: Pascua, Semanas y Tabernáculos.",
+   "ranges": [
+    {
+     "book": 5,
+     "bookName": "Deuteronomio",
+     "from": {
+      "c": 13,
+      "v": 1
+     },
+     "to": {
+      "c": 16,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 64,
+   "month": 3,
+   "date": 5,
+   "ref": "Dt 17–19",
+   "title": "Deuteronomio 17–19",
+   "text": "Normas para reyes, sacerdotes y profetas. Ciudades de refugio. Dios promete levantar un profeta como Moisés: señala hacia Cristo.",
+   "ranges": [
+    {
+     "book": 5,
+     "bookName": "Deuteronomio",
+     "from": {
+      "c": 17,
+      "v": 1
+     },
+     "to": {
+      "c": 19,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 65,
+   "month": 3,
+   "date": 6,
+   "ref": "Dt 20–22",
+   "title": "Deuteronomio 20–22",
+   "text": "Leyes sobre la guerra, crímenes sin resolver, matrimonio, y diversas normas para la vida cotidiana del pueblo de Dios.",
+   "ranges": [
+    {
+     "book": 5,
+     "bookName": "Deuteronomio",
+     "from": {
+      "c": 20,
+      "v": 1
+     },
+     "to": {
+      "c": 22,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 66,
+   "month": 3,
+   "date": 7,
+   "ref": "Dt 23–25",
+   "title": "Deuteronomio 23–25",
+   "text": "Leyes sobre la comunidad, el trato a los necesitados, el divorcio, la justicia y la dignidad humana en la sociedad israelita.",
+   "ranges": [
+    {
+     "book": 5,
+     "bookName": "Deuteronomio",
+     "from": {
+      "c": 23,
+      "v": 1
+     },
+     "to": {
+      "c": 25,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 67,
+   "month": 3,
+   "date": 8,
+   "ref": "Dt 26–28",
+   "title": "Deuteronomio 26–28",
+   "text": "Las primicias y los diezmos. Las bendiciones por obediencia y las terribles maldiciones por desobediencia que Moisés pronuncia.",
+   "ranges": [
+    {
+     "book": 5,
+     "bookName": "Deuteronomio",
+     "from": {
+      "c": 26,
+      "v": 1
+     },
+     "to": {
+      "c": 28,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 68,
+   "month": 3,
+   "date": 9,
+   "ref": "Dt 29–31",
+   "title": "Deuteronomio 29–31",
+   "text": "Renovación del pacto. Moisés dice: «He puesto delante de ti la vida y la muerte; escoge la vida». Josué es comisionado como líder.",
+   "ranges": [
+    {
+     "book": 5,
+     "bookName": "Deuteronomio",
+     "from": {
+      "c": 29,
+      "v": 1
+     },
+     "to": {
+      "c": 31,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 69,
+   "month": 3,
+   "date": 10,
+   "ref": "Dt 32–34",
+   "title": "Deuteronomio 32–34",
+   "text": "El cántico de Moisés, sus bendiciones sobre las tribus. Moisés sube al monte Nebo, ve la tierra prometida y muere. Fin del Pentateuco.",
+   "ranges": [
+    {
+     "book": 5,
+     "bookName": "Deuteronomio",
+     "from": {
+      "c": 32,
+      "v": 1
+     },
+     "to": {
+      "c": 34,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 70,
+   "month": 3,
+   "date": 11,
+   "ref": "Jos 1–3",
+   "title": "Josué 1–3",
+   "text": "¡Esfuérzate y sé valiente! Josué toma el mando. Los espías y Rahab en Jericó. Israel cruza el Jordán milagrosamente en seco.",
+   "ranges": [
+    {
+     "book": 6,
+     "bookName": "Josué",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 71,
+   "month": 3,
+   "date": 12,
+   "ref": "Jos 4–6",
+   "title": "Josué 4–6",
+   "text": "Las piedras del memorial, la circuncisión en Gilgal, la Pascua en Canaán. La conquista de Jericó: los muros caen al séptimo día.",
+   "ranges": [
+    {
+     "book": 6,
+     "bookName": "Josué",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 6,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 72,
+   "month": 3,
+   "date": 13,
+   "ref": "Jos 7–9",
+   "title": "Josué 7–9",
+   "text": "El pecado de Acán trae derrota en Hai. Tras el juicio, Israel conquista Hai. Los gabaonitas engañan a Josué con un pacto.",
+   "ranges": [
+    {
+     "book": 6,
+     "bookName": "Josué",
+     "from": {
+      "c": 7,
+      "v": 1
+     },
+     "to": {
+      "c": 9,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 73,
+   "month": 3,
+   "date": 14,
+   "ref": "Jos 10–12",
+   "title": "Josué 10–12",
+   "text": "El sol se detiene en Gabaón. Campañas militares en el sur y el norte de Canaán. Resumen de los reyes derrotados por Israel.",
+   "ranges": [
+    {
+     "book": 6,
+     "bookName": "Josué",
+     "from": {
+      "c": 10,
+      "v": 1
+     },
+     "to": {
+      "c": 12,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 74,
+   "month": 3,
+   "date": 15,
+   "ref": "Jos 13–15",
+   "title": "Josué 13–15",
+   "text": "Comienza el reparto de la tierra prometida entre las tribus. Caleb recibe Hebrón por su fidelidad demostrada 45 años antes.",
+   "ranges": [
+    {
+     "book": 6,
+     "bookName": "Josué",
+     "from": {
+      "c": 13,
+      "v": 1
+     },
+     "to": {
+      "c": 15,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 75,
+   "month": 3,
+   "date": 16,
+   "ref": "Jos 16–18",
+   "title": "Josué 16–18",
+   "text": "Continúa la distribución de territorios para Efraín, Manasés y las tribus restantes. Se establece el tabernáculo en Silo.",
+   "ranges": [
+    {
+     "book": 6,
+     "bookName": "Josué",
+     "from": {
+      "c": 16,
+      "v": 1
+     },
+     "to": {
+      "c": 18,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 76,
+   "month": 3,
+   "date": 17,
+   "ref": "Jos 19–21",
+   "title": "Josué 19–21",
+   "text": "Las últimas tribus reciben sus territorios. Se designan las ciudades de refugio y las ciudades para los levitas en toda la tierra.",
+   "ranges": [
+    {
+     "book": 6,
+     "bookName": "Josué",
+     "from": {
+      "c": 19,
+      "v": 1
+     },
+     "to": {
+      "c": 21,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 77,
+   "month": 3,
+   "date": 18,
+   "ref": "Jos 22–24",
+   "title": "Josué 22–24",
+   "text": "Las tribus del este construyen un altar memorial. El discurso de despedida de Josué: «Yo y mi casa serviremos a Jehová». Muerte de Josué.",
+   "ranges": [
+    {
+     "book": 6,
+     "bookName": "Josué",
+     "from": {
+      "c": 22,
+      "v": 1
+     },
+     "to": {
+      "c": 24,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 78,
+   "month": 3,
+   "date": 19,
+   "ref": "Jue 1–4",
+   "title": "Jueces 1–4",
+   "text": "Comienza una época oscura. El ciclo de Jueces: pecado, opresión, clamor y liberación. Débora y Barac derrotan a Sísara.",
+   "ranges": [
+    {
+     "book": 7,
+     "bookName": "Jueces",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 4,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 79,
+   "month": 3,
+   "date": 20,
+   "ref": "Jue 5–8",
+   "title": "Jueces 5–8",
+   "text": "El cántico de Débora. Gedeón es llamado por Dios y con solo 300 hombres derrota al enorme ejército de Madián.",
+   "ranges": [
+    {
+     "book": 7,
+     "bookName": "Jueces",
+     "from": {
+      "c": 5,
+      "v": 1
+     },
+     "to": {
+      "c": 8,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 80,
+   "month": 3,
+   "date": 21,
+   "ref": "Jue 9–12",
+   "title": "Jueces 9–12",
+   "text": "Abimelec, el hijo de Gedeón que se hace rey por la violencia. Los jueces Tola, Jaír y Jefté, quien hace un voto imprudente.",
+   "ranges": [
+    {
+     "book": 7,
+     "bookName": "Jueces",
+     "from": {
+      "c": 9,
+      "v": 1
+     },
+     "to": {
+      "c": 12,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 81,
+   "month": 3,
+   "date": 22,
+   "ref": "Jue 13–15",
+   "title": "Jueces 13–15",
+   "text": "Nace Sansón, consagrado como nazareo. Sus hazañas contra los filisteos: el león, las zorras, y la quijada de asno.",
+   "ranges": [
+    {
+     "book": 7,
+     "bookName": "Jueces",
+     "from": {
+      "c": 13,
+      "v": 1
+     },
+     "to": {
+      "c": 15,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 82,
+   "month": 3,
+   "date": 23,
+   "ref": "Jue 16–18",
+   "title": "Jueces 16–18",
+   "text": "Sansón y Dalila: la caída del hombre fuerte. En su muerte derriba el templo de Dagón. La tribu de Dan busca territorio y establece idolatría.",
+   "ranges": [
+    {
+     "book": 7,
+     "bookName": "Jueces",
+     "from": {
+      "c": 16,
+      "v": 1
+     },
+     "to": {
+      "c": 18,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 83,
+   "month": 3,
+   "date": 24,
+   "ref": "Jue 19–21",
+   "title": "Jueces 19–21",
+   "text": "Los episodios más oscuros de Jueces: la atrocidad en Gabaa, la guerra civil contra Benjamín. «Cada uno hacía lo que bien le parecía».",
+   "ranges": [
+    {
+     "book": 7,
+     "bookName": "Jueces",
+     "from": {
+      "c": 19,
+      "v": 1
+     },
+     "to": {
+      "c": 21,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 84,
+   "month": 3,
+   "date": 25,
+   "ref": "Rt 1–4",
+   "title": "Rut 1–4",
+   "text": "Una hermosa historia de amor y fidelidad en tiempos oscuros. Rut, la moabita, se une al pueblo de Dios. Booz la redime. Nace Obed, abuelo de David.",
+   "ranges": [
+    {
+     "book": 8,
+     "bookName": "Rut",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 4,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 85,
+   "month": 3,
+   "date": 26,
+   "ref": "1 S 1–3",
+   "title": "1 Samuel 1–3",
+   "text": "Ana ora por un hijo y nace Samuel. Lo consagra al servicio de Dios en el templo. Dios llama a Samuel de noche. Profecía contra la casa de Elí.",
+   "ranges": [
+    {
+     "book": 9,
+     "bookName": "1 Samuel",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 86,
+   "month": 3,
+   "date": 27,
+   "ref": "1 S 4–7",
+   "title": "1 Samuel 4–7",
+   "text": "Los filisteos capturan el arca del pacto. El arca causa estragos en territorio filisteo. Samuel guía a Israel al arrepentimiento y la victoria.",
+   "ranges": [
+    {
+     "book": 9,
+     "bookName": "1 Samuel",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 7,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 87,
+   "month": 3,
+   "date": 28,
+   "ref": "1 S 8–10",
+   "title": "1 Samuel 8–10",
+   "text": "Israel pide un rey para ser como las demás naciones. Dios elige a Saúl, quien es ungido en secreto por Samuel y luego presentado al pueblo.",
+   "ranges": [
+    {
+     "book": 9,
+     "bookName": "1 Samuel",
+     "from": {
+      "c": 8,
+      "v": 1
+     },
+     "to": {
+      "c": 10,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 88,
+   "month": 3,
+   "date": 29,
+   "ref": "1 S 11–13",
+   "title": "1 Samuel 11–13",
+   "text": "Saúl derrota a los amonitas. Samuel se despide como juez. Saúl desobedece ofreciendo sacrificio sin esperar a Samuel. Comienzan sus problemas.",
+   "ranges": [
+    {
+     "book": 9,
+     "bookName": "1 Samuel",
+     "from": {
+      "c": 11,
+      "v": 1
+     },
+     "to": {
+      "c": 13,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 89,
+   "month": 3,
+   "date": 30,
+   "ref": "1 S 14–16",
+   "title": "1 Samuel 14–16",
+   "text": "Jonatán muestra valentía. Saúl desobedece con los amalecitas: «Obedecer es mejor que los sacrificios». Dios rechaza a Saúl. Samuel unge a David en secreto.",
+   "ranges": [
+    {
+     "book": 9,
+     "bookName": "1 Samuel",
+     "from": {
+      "c": 14,
+      "v": 1
+     },
+     "to": {
+      "c": 16,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 90,
+   "month": 3,
+   "date": 31,
+   "ref": "1 S 17–20",
+   "title": "1 Samuel 17–20",
+   "text": "David derrota a Goliat con una honda y una piedra. Nace la amistad entre David y Jonatán. Saúl comienza a perseguir a David por celos.",
+   "ranges": [
+    {
+     "book": 9,
+     "bookName": "1 Samuel",
+     "from": {
+      "c": 17,
+      "v": 1
+     },
+     "to": {
+      "c": 20,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 91,
+   "month": 4,
+   "date": 1,
+   "ref": "1 S 21–24",
+   "title": "1 Samuel 21–24",
+   "text": "David huye de Saúl. Se refugia entre los filisteos. Saúl masacra a los sacerdotes de Nob. David perdona la vida de Saúl en la cueva de En-gadi.",
+   "ranges": [
+    {
+     "book": 9,
+     "bookName": "1 Samuel",
+     "from": {
+      "c": 21,
+      "v": 1
+     },
+     "to": {
+      "c": 24,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 92,
+   "month": 4,
+   "date": 2,
+   "ref": "1 S 25–28",
+   "title": "1 Samuel 25–28",
+   "text": "Muerte de Samuel. Nabal y Abigail. David perdona nuevamente a Saúl. Saúl consulta a la adivina de Endor antes de su batalla final.",
+   "ranges": [
+    {
+     "book": 9,
+     "bookName": "1 Samuel",
+     "from": {
+      "c": 25,
+      "v": 1
+     },
+     "to": {
+      "c": 28,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 93,
+   "month": 4,
+   "date": 3,
+   "ref": "1 S 29–31",
+   "title": "1 Samuel 29–31",
+   "text": "David es rechazado por los filisteos. Rescata a los cautivos de Siclag. La batalla de Gilboa: Saúl y Jonatán mueren. Fin de una era.",
+   "ranges": [
+    {
+     "book": 9,
+     "bookName": "1 Samuel",
+     "from": {
+      "c": 29,
+      "v": 1
+     },
+     "to": {
+      "c": 31,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 94,
+   "month": 4,
+   "date": 4,
+   "ref": "2 S 1–4",
+   "title": "2 Samuel 1–4",
+   "text": "David lamenta la muerte de Saúl y Jonatán. Es coronado rey de Judá en Hebrón. Guerra civil entre la casa de David y la de Saúl.",
+   "ranges": [
+    {
+     "book": 10,
+     "bookName": "2 Samuel",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 4,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 95,
+   "month": 4,
+   "date": 5,
+   "ref": "2 S 5–8",
+   "title": "2 Samuel 5–8",
+   "text": "David conquista Jerusalén y la hace su capital. Trae el arca a Jerusalén danzando. Dios le promete un trono eterno: el pacto davídico.",
+   "ranges": [
+    {
+     "book": 10,
+     "bookName": "2 Samuel",
+     "from": {
+      "c": 5,
+      "v": 1
+     },
+     "to": {
+      "c": 8,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 96,
+   "month": 4,
+   "date": 6,
+   "ref": "2 S 9–12",
+   "title": "2 Samuel 9–12",
+   "text": "David muestra bondad con Mefi-boset. Victorias militares. El pecado con Betsabé y el asesinato de Urías. Natán confronta a David: «Tú eres aquel hombre».",
+   "ranges": [
+    {
+     "book": 10,
+     "bookName": "2 Samuel",
+     "from": {
+      "c": 9,
+      "v": 1
+     },
+     "to": {
+      "c": 12,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 97,
+   "month": 4,
+   "date": 7,
+   "ref": "2 S 13–15",
+   "title": "2 Samuel 13–15",
+   "text": "Consecuencias del pecado: Amnón viola a Tamar, Absalón lo mata y huye. Absalón regresa pero conspira y se rebela contra su padre David.",
+   "ranges": [
+    {
+     "book": 10,
+     "bookName": "2 Samuel",
+     "from": {
+      "c": 13,
+      "v": 1
+     },
+     "to": {
+      "c": 15,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 98,
+   "month": 4,
+   "date": 8,
+   "ref": "2 S 16–18",
+   "title": "2 Samuel 16–18",
+   "text": "David huye de Jerusalén. Simei lo maldice. Husai frustra el consejo de Ahitofel. La batalla en el bosque de Efraín. Muerte de Absalón. El llanto de David.",
+   "ranges": [
+    {
+     "book": 10,
+     "bookName": "2 Samuel",
+     "from": {
+      "c": 16,
+      "v": 1
+     },
+     "to": {
+      "c": 18,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 99,
+   "month": 4,
+   "date": 9,
+   "ref": "2 S 19–21",
+   "title": "2 Samuel 19–21",
+   "text": "David es restaurado como rey. Nuevos conflictos y la rebelión de Seba. Hambruna por el pecado de Saúl contra los gabaonitas. Hazañas contra los filisteos.",
+   "ranges": [
+    {
+     "book": 10,
+     "bookName": "2 Samuel",
+     "from": {
+      "c": 19,
+      "v": 1
+     },
+     "to": {
+      "c": 21,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 100,
+   "month": 4,
+   "date": 10,
+   "ref": "2 S 22–24",
+   "title": "2 Samuel 22–24",
+   "text": "El salmo de acción de gracias de David y sus últimas palabras. El censo que provoca juicio. David compra la era de Arauna: futuro sitio del templo.",
+   "ranges": [
+    {
+     "book": 10,
+     "bookName": "2 Samuel",
+     "from": {
+      "c": 22,
+      "v": 1
+     },
+     "to": {
+      "c": 24,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 101,
+   "month": 4,
+   "date": 11,
+   "ref": "Sal 1–3",
+   "title": "Salmos 1–3",
+   "text": "Comenzamos los Salmos. El justo es como árbol plantado junto a corrientes de aguas. El Mesías reinará. David clama a Dios en medio de la persecución.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 102,
+   "month": 4,
+   "date": 12,
+   "ref": "Sal 4–6",
+   "title": "Salmos 4–6",
+   "text": "Oraciones nocturnas de confianza, súplicas por misericordia y clamor en medio del sufrimiento. David confía en que Dios escucha.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 6,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 103,
+   "month": 4,
+   "date": 13,
+   "ref": "Sal 7–9",
+   "title": "Salmos 7–9",
+   "text": "David pide justicia divina contra sus enemigos. «¡Cuán glorioso es tu nombre en toda la tierra!» Alabanza por la justicia de Dios.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 7,
+      "v": 1
+     },
+     "to": {
+      "c": 9,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 104,
+   "month": 4,
+   "date": 14,
+   "ref": "Sal 10–12",
+   "title": "Salmos 10–12",
+   "text": "Clamor ante la aparente indiferencia de Dios frente al mal. «Las palabras de Jehová son palabras limpias, como plata purificada».",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 10,
+      "v": 1
+     },
+     "to": {
+      "c": 12,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 105,
+   "month": 4,
+   "date": 15,
+   "ref": "Sal 13–15",
+   "title": "Salmos 13–15",
+   "text": "«¿Hasta cuándo, Jehová?» El necio dice que no hay Dios. ¿Quién habitará en el monte santo? El que camina en integridad.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 13,
+      "v": 1
+     },
+     "to": {
+      "c": 15,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 106,
+   "month": 4,
+   "date": 16,
+   "ref": "Sal 16–18",
+   "title": "Salmos 16–18",
+   "text": "«Me mostrarás la senda de la vida». El salmo mesiánico de la resurrección. La gran oda de David por su liberación de todos sus enemigos.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 16,
+      "v": 1
+     },
+     "to": {
+      "c": 18,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 107,
+   "month": 4,
+   "date": 17,
+   "ref": "Sal 19–21",
+   "title": "Salmos 19–21",
+   "text": "«Los cielos cuentan la gloria de Dios». La perfección de la ley divina. Oración del rey antes de la batalla y acción de gracias por la victoria.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 19,
+      "v": 1
+     },
+     "to": {
+      "c": 21,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 108,
+   "month": 4,
+   "date": 18,
+   "ref": "Sal 22–24",
+   "title": "Salmos 22–24",
+   "text": "El salmo profético de la cruz: «Dios mío, ¿por qué me has desamparado?» El Buen Pastor del Salmo 23. «Del Señor es la tierra».",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 22,
+      "v": 1
+     },
+     "to": {
+      "c": 24,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 109,
+   "month": 4,
+   "date": 19,
+   "ref": "Sal 25–27",
+   "title": "Salmos 25–27",
+   "text": "Oración por dirección y perdón. «Jehová es mi luz y mi salvación, ¿de quién temeré?» Confianza absoluta en medio de la adversidad.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 25,
+      "v": 1
+     },
+     "to": {
+      "c": 27,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 110,
+   "month": 4,
+   "date": 20,
+   "ref": "Sal 28–30",
+   "title": "Salmos 28–30",
+   "text": "Clamor al refugio divino. La voz de Dios en la tormenta. «Por la noche durará el lloro, y a la mañana vendrá la alegría».",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 28,
+      "v": 1
+     },
+     "to": {
+      "c": 30,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 111,
+   "month": 4,
+   "date": 21,
+   "ref": "Sal 31–33",
+   "title": "Salmos 31–33",
+   "text": "«En tu mano encomiendo mi espíritu». La dicha del perdón. «Bienaventurada la nación cuyo Dios es Jehová». Cantos de confianza y adoración.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 31,
+      "v": 1
+     },
+     "to": {
+      "c": 33,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 112,
+   "month": 4,
+   "date": 22,
+   "ref": "Sal 34–36",
+   "title": "Salmos 34–36",
+   "text": "«Gustad y ved que es bueno Jehová». David alaba a Dios por su protección. Contraste entre la maldad del impío y la bondad infinita de Dios.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 34,
+      "v": 1
+     },
+     "to": {
+      "c": 36,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 113,
+   "month": 4,
+   "date": 23,
+   "ref": "Sal 37–39",
+   "title": "Salmos 37–39",
+   "text": "«No te impacientes a causa de los malvados». Confía en Dios y espera en Él. David reflexiona sobre la fragilidad de la vida humana.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 37,
+      "v": 1
+     },
+     "to": {
+      "c": 39,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 114,
+   "month": 4,
+   "date": 24,
+   "ref": "Sal 40–42",
+   "title": "Salmos 40–42",
+   "text": "«Pacientemente esperé a Jehová». Un canto de entrega total. «Como el ciervo brama por las corrientes de las aguas, así clama mi alma por ti».",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 40,
+      "v": 1
+     },
+     "to": {
+      "c": 42,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 115,
+   "month": 4,
+   "date": 25,
+   "ref": "Sal 43–45",
+   "title": "Salmos 43–45",
+   "text": "Clamor por justicia y liberación. Los hijos de Coré recuerdan las obras de Dios. El salmo real de bodas: prefigura a Cristo y su iglesia.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 43,
+      "v": 1
+     },
+     "to": {
+      "c": 45,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 116,
+   "month": 4,
+   "date": 26,
+   "ref": "Sal 46–48",
+   "title": "Salmos 46–48",
+   "text": "«Dios es nuestro amparo y fortaleza». «Estad quietos y conoced que yo soy Dios». La gloria de Sion, la ciudad del gran Rey.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 46,
+      "v": 1
+     },
+     "to": {
+      "c": 48,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 117,
+   "month": 4,
+   "date": 27,
+   "ref": "Sal 49–51",
+   "title": "Salmos 49–51",
+   "text": "La vanidad de las riquezas. Dios habla y llama a la verdadera adoración. El gran salmo de arrepentimiento de David: «Crea en mí un corazón limpio».",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 49,
+      "v": 1
+     },
+     "to": {
+      "c": 51,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 118,
+   "month": 4,
+   "date": 28,
+   "ref": "Sal 52–54",
+   "title": "Salmos 52–54",
+   "text": "El juicio contra el hombre poderoso y violento. De nuevo: el necio niega a Dios. David pide socorro cuando es traicionado.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 52,
+      "v": 1
+     },
+     "to": {
+      "c": 54,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 119,
+   "month": 4,
+   "date": 29,
+   "ref": "Sal 55–57",
+   "title": "Salmos 55–57",
+   "text": "David quisiera volar lejos del peligro. Traicionado por un amigo íntimo. «En Dios he confiado; no temeré. ¿Qué puede hacerme el hombre?»",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 55,
+      "v": 1
+     },
+     "to": {
+      "c": 57,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 120,
+   "month": 4,
+   "date": 30,
+   "ref": "Sal 58–60",
+   "title": "Salmos 58–60",
+   "text": "Clamor contra jueces injustos, contra enemigos crueles. David busca la victoria de Dios en tiempos de derrota nacional.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 58,
+      "v": 1
+     },
+     "to": {
+      "c": 60,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 121,
+   "month": 5,
+   "date": 1,
+   "ref": "Sal 61–63",
+   "title": "Salmos 61–63",
+   "text": "David clama desde los confines de la tierra. Su alma tiene sed de Dios. «En tierra seca y árida donde no hay aguas» busca al Señor.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 61,
+      "v": 1
+     },
+     "to": {
+      "c": 63,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 122,
+   "month": 5,
+   "date": 2,
+   "ref": "Sal 64–66",
+   "title": "Salmos 64–66",
+   "text": "Protección contra conspiradores. «Toda la tierra te adorará». Acción de gracias por las obras poderosas de Dios con su pueblo.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 64,
+      "v": 1
+     },
+     "to": {
+      "c": 66,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 123,
+   "month": 5,
+   "date": 3,
+   "ref": "Sal 67–69",
+   "title": "Salmos 67–69",
+   "text": "Que todas las naciones alaben a Dios. Dios como padre de huérfanos. El salmo mesiánico del sufrimiento: «El celo de tu casa me consumió».",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 67,
+      "v": 1
+     },
+     "to": {
+      "c": 69,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 124,
+   "month": 5,
+   "date": 4,
+   "ref": "Sal 70–72",
+   "title": "Salmos 70–72",
+   "text": "Súplica urgente por ayuda. David anciano reflexiona sobre la fidelidad de Dios desde su juventud. El salmo del rey ideal: visión del reinado del Mesías.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 70,
+      "v": 1
+     },
+     "to": {
+      "c": 72,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 125,
+   "month": 5,
+   "date": 5,
+   "ref": "Sal 73–75",
+   "title": "Salmos 73–75",
+   "text": "Asaf lucha con la prosperidad de los impíos hasta que entra al santuario. Lamento por la destrucción del templo. Dios es el juez de toda la tierra.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 73,
+      "v": 1
+     },
+     "to": {
+      "c": 75,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 126,
+   "month": 5,
+   "date": 6,
+   "ref": "Sal 76–78",
+   "title": "Salmos 76–78",
+   "text": "Dios es temible en Sion. En la angustia, recordar las obras antiguas de Dios. El gran salmo histórico que repasa la infidelidad de Israel y la fidelidad de Dios.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 76,
+      "v": 1
+     },
+     "to": {
+      "c": 78,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 127,
+   "month": 5,
+   "date": 7,
+   "ref": "Sal 79–81",
+   "title": "Salmos 79–81",
+   "text": "Lamento por la destrucción de Jerusalén. Oración por restauración: «Restáuranos, oh Dios». Dios llama a su pueblo a escuchar y obedecer.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 79,
+      "v": 1
+     },
+     "to": {
+      "c": 81,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 128,
+   "month": 5,
+   "date": 8,
+   "ref": "Sal 82–84",
+   "title": "Salmos 82–84",
+   "text": "Dios juzga a los jueces injustos. Oración contra los enemigos de Israel. «¡Cuán amables son tus moradas, oh Jehová! Mejor es un día en tus atrios que mil fuera de ellos».",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 82,
+      "v": 1
+     },
+     "to": {
+      "c": 84,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 129,
+   "month": 5,
+   "date": 9,
+   "ref": "Sal 85–87",
+   "title": "Salmos 85–87",
+   "text": "Oración por avivamiento nacional: «Muéstranos tu misericordia». Oración personal en aflicción. La gloria de Sion: «De ti se dirán cosas gloriosas».",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 85,
+      "v": 1
+     },
+     "to": {
+      "c": 87,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 130,
+   "month": 5,
+   "date": 10,
+   "ref": "Sal 88–90",
+   "title": "Salmos 88–90",
+   "text": "El salmo más oscuro: sin rayo de esperanza visible, pero dirigido a Dios. La fidelidad del pacto davídico. La oración de Moisés: «Enséñanos a contar nuestros días».",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 88,
+      "v": 1
+     },
+     "to": {
+      "c": 90,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 131,
+   "month": 5,
+   "date": 11,
+   "ref": "Sal 91–93",
+   "title": "Salmos 91–93",
+   "text": "«El que habita al abrigo del Altísimo morará bajo la sombra del Omnipotente». Alabanza por las obras de Dios. Jehová reina con majestad.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 91,
+      "v": 1
+     },
+     "to": {
+      "c": 93,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 132,
+   "month": 5,
+   "date": 12,
+   "ref": "Sal 94–96",
+   "title": "Salmos 94–96",
+   "text": "Clamor por justicia divina contra los opresores. «Venid, adoremos y postrémonos». «Cantad a Jehová cántico nuevo» porque viene a juzgar la tierra.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 94,
+      "v": 1
+     },
+     "to": {
+      "c": 96,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 133,
+   "month": 5,
+   "date": 13,
+   "ref": "Sal 97–99",
+   "title": "Salmos 97–99",
+   "text": "Jehová reina: la tierra se alegra. Cántico nuevo por sus maravillas. Dios es santo y justo; Moisés, Aarón y Samuel invocaron su nombre.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 97,
+      "v": 1
+     },
+     "to": {
+      "c": 99,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 134,
+   "month": 5,
+   "date": 14,
+   "ref": "Sal 100–102",
+   "title": "Salmos 100–102",
+   "text": "«Entrad por sus puertas con acción de gracias». El compromiso del rey con la integridad. Oración del afligido que derrama su lamento ante Dios.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 100,
+      "v": 1
+     },
+     "to": {
+      "c": 102,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 135,
+   "month": 5,
+   "date": 15,
+   "ref": "Sal 103–105",
+   "title": "Salmos 103–105",
+   "text": "«Bendice, alma mía, a Jehová, y no olvides ninguno de sus beneficios». La grandeza de Dios en la creación. Repaso de la historia desde Abraham hasta Canaán.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 103,
+      "v": 1
+     },
+     "to": {
+      "c": 105,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 136,
+   "month": 5,
+   "date": 16,
+   "ref": "Sal 106–108",
+   "title": "Salmos 106–108",
+   "text": "La historia de Israel como crónica de rebeliones y de la paciencia de Dios. Acción de gracias y confianza: «Firme está mi corazón, oh Dios».",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 106,
+      "v": 1
+     },
+     "to": {
+      "c": 108,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 137,
+   "month": 5,
+   "date": 17,
+   "ref": "Sal 109–111",
+   "title": "Salmos 109–111",
+   "text": "Imprecación contra el traidor (aplicado a Judas en el NT). El salmo mesiánico: «Siéntate a mi diestra». «El principio de la sabiduría es el temor de Jehová».",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 109,
+      "v": 1
+     },
+     "to": {
+      "c": 111,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 138,
+   "month": 5,
+   "date": 18,
+   "ref": "Sal 112–114",
+   "title": "Salmos 112–114",
+   "text": "Bienaventurado el que teme a Dios. «El nombre de Jehová sea bendito desde ahora y para siempre». Israel sale de Egipto: el mar huye, los montes saltan.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 112,
+      "v": 1
+     },
+     "to": {
+      "c": 114,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 139,
+   "month": 5,
+   "date": 19,
+   "ref": "Sal 115–118",
+   "title": "Salmos 115–118",
+   "text": "Nuestro Dios está en los cielos. «Preciosa es a los ojos de Jehová la muerte de sus santos». La piedra que desecharon los edificadores se convirtió en cabeza del ángulo.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 115,
+      "v": 1
+     },
+     "to": {
+      "c": 118,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 140,
+   "month": 5,
+   "date": 20,
+   "ref": "Sal 119",
+   "title": "Salmo 119",
+   "text": "El salmo más largo de la Biblia: 176 versículos dedicados a la Palabra de Dios. Cada sección sigue una letra del alfabeto hebreo. Un himno al amor por la ley divina.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 119,
+      "v": 1
+     },
+     "to": {
+      "c": 119,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 141,
+   "month": 5,
+   "date": 21,
+   "ref": "Sal 120–123",
+   "title": "Salmos 120–123",
+   "text": "Los Cánticos Graduales: salmos de peregrinación hacia Jerusalén. «Mi socorro viene de Jehová, que hizo los cielos y la tierra».",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 120,
+      "v": 1
+     },
+     "to": {
+      "c": 123,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 142,
+   "month": 5,
+   "date": 22,
+   "ref": "Sal 124–126",
+   "title": "Salmos 124–126",
+   "text": "Sin Dios, Israel habría perecido. «Los que confían en Jehová son como el monte Sion». «Cuando Jehová hiciere volver la cautividad, seremos como los que sueñan».",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 124,
+      "v": 1
+     },
+     "to": {
+      "c": 126,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 143,
+   "month": 5,
+   "date": 23,
+   "ref": "Sal 127–129",
+   "title": "Salmos 127–129",
+   "text": "«Si Jehová no edificare la casa, en vano trabajan los que la edifican». Los hijos son herencia de Dios. Bendiciones sobre el hogar que teme a Dios.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 127,
+      "v": 1
+     },
+     "to": {
+      "c": 129,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 144,
+   "month": 5,
+   "date": 24,
+   "ref": "Sal 130–132",
+   "title": "Salmos 130–132",
+   "text": "«De lo profundo clamo a ti, oh Jehová». La humildad como un niño. David jura construir un lugar para el arca. Dios jura mantener su linaje real.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 130,
+      "v": 1
+     },
+     "to": {
+      "c": 132,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 145,
+   "month": 5,
+   "date": 25,
+   "ref": "Sal 133–135",
+   "title": "Salmos 133–135",
+   "text": "«¡Cuán bueno es que los hermanos habiten juntos en armonía!» Alabanza nocturna en el templo. «Alabad a Jehová, porque es bueno».",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 133,
+      "v": 1
+     },
+     "to": {
+      "c": 135,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 146,
+   "month": 5,
+   "date": 26,
+   "ref": "Sal 136–138",
+   "title": "Salmos 136–138",
+   "text": "El gran Hallel: «Porque para siempre es su misericordia», 26 veces. Junto a los ríos de Babilonia, el exilio y la nostalgia. Acción de gracias de todo corazón.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 136,
+      "v": 1
+     },
+     "to": {
+      "c": 138,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 147,
+   "month": 5,
+   "date": 27,
+   "ref": "Sal 139–141",
+   "title": "Salmos 139–141",
+   "text": "«Oh Jehová, tú me has examinado y conocido». Dios nos conoce íntimamente desde antes de nacer. Oraciones por protección contra el mal y los malvados.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 139,
+      "v": 1
+     },
+     "to": {
+      "c": 141,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 148,
+   "month": 5,
+   "date": 28,
+   "ref": "Sal 142–144",
+   "title": "Salmos 142–144",
+   "text": "Oración desde la cueva. «Enséñame a hacer tu voluntad». «¿Qué es el hombre para que de él te acuerdes?» Alabanza y súplica por prosperidad.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 142,
+      "v": 1
+     },
+     "to": {
+      "c": 144,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 149,
+   "month": 5,
+   "date": 29,
+   "ref": "Sal 145–147",
+   "title": "Salmos 145–147",
+   "text": "«Grande es Jehová y digno de suprema alabanza». Dios sana a los quebrantados de corazón. Alabad a Dios por su poder en la naturaleza y con su pueblo.",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 145,
+      "v": 1
+     },
+     "to": {
+      "c": 147,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 150,
+   "month": 5,
+   "date": 30,
+   "ref": "Sal 148–150",
+   "title": "Salmos 148–150",
+   "text": "¡El gran final del Salterio! Que todo lo que respira alabe a Dios. Alabanza cósmica: cielos, tierra, criaturas, jóvenes y ancianos. ¡Aleluya!",
+   "ranges": [
+    {
+     "book": 19,
+     "bookName": "Salmos",
+     "from": {
+      "c": 148,
+      "v": 1
+     },
+     "to": {
+      "c": 150,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 151,
+   "month": 5,
+   "date": 31,
+   "ref": "1 R 1–4",
+   "title": "1 Reyes 1–4",
+   "text": "Los últimos días de David. Salomón es coronado rey. David muere. Salomón pide sabiduría a Dios y recibe también riquezas y honor.",
+   "ranges": [
+    {
+     "book": 11,
+     "bookName": "1 Reyes",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 4,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 152,
+   "month": 6,
+   "date": 1,
+   "ref": "Pr 1–3",
+   "title": "Proverbios 1–3",
+   "text": "Comienza la sabiduría de Salomón. «El principio de la sabiduría es el temor de Jehová». Confía en Dios con todo tu corazón.",
+   "ranges": [
+    {
+     "book": 20,
+     "bookName": "Proverbios",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 153,
+   "month": 6,
+   "date": 2,
+   "ref": "Pr 4–7",
+   "title": "Proverbios 4–7",
+   "text": "El padre instruye al hijo: guarda tu corazón. Advertencias contra la pereza, la mentira y la inmoralidad. El camino de la sabiduría.",
+   "ranges": [
+    {
+     "book": 20,
+     "bookName": "Proverbios",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 7,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 154,
+   "month": 6,
+   "date": 3,
+   "ref": "Pr 8–11",
+   "title": "Proverbios 8–11",
+   "text": "La sabiduría personificada clama en público. Estaba con Dios desde la creación. Proverbios prácticos sobre justicia, trabajo y carácter.",
+   "ranges": [
+    {
+     "book": 20,
+     "bookName": "Proverbios",
+     "from": {
+      "c": 8,
+      "v": 1
+     },
+     "to": {
+      "c": 11,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 155,
+   "month": 6,
+   "date": 4,
+   "ref": "Pr 12–14",
+   "title": "Proverbios 12–14",
+   "text": "Contrastes entre el justo y el impío, el sabio y el necio. Consejos sobre las palabras, el trabajo, las relaciones y la vida cotidiana.",
+   "ranges": [
+    {
+     "book": 20,
+     "bookName": "Proverbios",
+     "from": {
+      "c": 12,
+      "v": 1
+     },
+     "to": {
+      "c": 14,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 156,
+   "month": 6,
+   "date": 5,
+   "ref": "Pr 15–18",
+   "title": "Proverbios 15–18",
+   "text": "«La blanda respuesta quita la ira». Dios pesa los corazones. «El hombre propone, pero Dios dispone». La importancia de la amistad verdadera.",
+   "ranges": [
+    {
+     "book": 20,
+     "bookName": "Proverbios",
+     "from": {
+      "c": 15,
+      "v": 1
+     },
+     "to": {
+      "c": 18,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 157,
+   "month": 6,
+   "date": 6,
+   "ref": "Pr 19–21",
+   "title": "Proverbios 19–21",
+   "text": "Sabiduría sobre la pobreza, la disciplina, los planes humanos y la soberanía de Dios. «El corazón del rey está en la mano de Jehová».",
+   "ranges": [
+    {
+     "book": 20,
+     "bookName": "Proverbios",
+     "from": {
+      "c": 19,
+      "v": 1
+     },
+     "to": {
+      "c": 21,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 158,
+   "month": 6,
+   "date": 7,
+   "ref": "Pr 22–24",
+   "title": "Proverbios 22–24",
+   "text": "«La buena fama vale más que las riquezas». Dichos de los sabios sobre justicia, trabajo y templanza. No envidies a los malvados.",
+   "ranges": [
+    {
+     "book": 20,
+     "bookName": "Proverbios",
+     "from": {
+      "c": 22,
+      "v": 1
+     },
+     "to": {
+      "c": 24,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 159,
+   "month": 6,
+   "date": 8,
+   "ref": "Pr 25–28",
+   "title": "Proverbios 25–28",
+   "text": "Más proverbios de Salomón recopilados por los hombres de Ezequías. Sabiduría sobre enemigos, autocontrol, amistad y liderazgo.",
+   "ranges": [
+    {
+     "book": 20,
+     "bookName": "Proverbios",
+     "from": {
+      "c": 25,
+      "v": 1
+     },
+     "to": {
+      "c": 28,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 160,
+   "month": 6,
+   "date": 9,
+   "ref": "Pr 29–31",
+   "title": "Proverbios 29–31",
+   "text": "Proverbios de Agur y del rey Lemuel. La mujer virtuosa del capítulo 31: «Engañosa es la gracia, y vana la hermosura».",
+   "ranges": [
+    {
+     "book": 20,
+     "bookName": "Proverbios",
+     "from": {
+      "c": 29,
+      "v": 1
+     },
+     "to": {
+      "c": 31,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 161,
+   "month": 6,
+   "date": 10,
+   "ref": "Ecl 1–3",
+   "title": "Eclesiastés 1–3",
+   "text": "«Vanidad de vanidades, todo es vanidad». El Predicador busca sentido bajo el sol. Para todo hay un tiempo: nacer, morir, llorar, reír...",
+   "ranges": [
+    {
+     "book": 21,
+     "bookName": "Eclesiastés",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 162,
+   "month": 6,
+   "date": 11,
+   "ref": "Ecl 4–6",
+   "title": "Eclesiastés 4–6",
+   "text": "La opresión, la soledad, la vanidad del trabajo sin fin. Mejor es lo poco con tranquilidad. Reflexiones sobre la riqueza y la insatisfacción.",
+   "ranges": [
+    {
+     "book": 21,
+     "bookName": "Eclesiastés",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 6,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 163,
+   "month": 6,
+   "date": 12,
+   "ref": "Ecl 7–9",
+   "title": "Eclesiastés 7–9",
+   "text": "Sabiduría práctica para vivir en un mundo imperfecto. «No hay hombre justo que haga el bien y nunca peque». Disfruta la vida que Dios te da.",
+   "ranges": [
+    {
+     "book": 21,
+     "bookName": "Eclesiastés",
+     "from": {
+      "c": 7,
+      "v": 1
+     },
+     "to": {
+      "c": 9,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 164,
+   "month": 6,
+   "date": 13,
+   "ref": "Ecl 10–12",
+   "title": "Eclesiastés 10–12",
+   "text": "Consejos finales del Predicador. «Acuérdate de tu Creador en los días de tu juventud». Conclusión: teme a Dios y guarda sus mandamientos.",
+   "ranges": [
+    {
+     "book": 21,
+     "bookName": "Eclesiastés",
+     "from": {
+      "c": 10,
+      "v": 1
+     },
+     "to": {
+      "c": 12,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 165,
+   "month": 6,
+   "date": 14,
+   "ref": "Cnt 1–4",
+   "title": "Cantar de los Cantares 1–4",
+   "text": "El hermoso poema de amor entre el amado y la sulamita. Celebra el amor conyugal como regalo de Dios. Imagen del amor entre Cristo y su iglesia.",
+   "ranges": [
+    {
+     "book": 22,
+     "bookName": "Cantares",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 4,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 166,
+   "month": 6,
+   "date": 15,
+   "ref": "Cnt 5–8",
+   "title": "Cantar de los Cantares 5–8",
+   "text": "El amor probado y reafirmado. «Las muchas aguas no podrán apagar el amor». El amor es fuerte como la muerte. Cierre del canto más bello.",
+   "ranges": [
+    {
+     "book": 22,
+     "bookName": "Cantares",
+     "from": {
+      "c": 5,
+      "v": 1
+     },
+     "to": {
+      "c": 8,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 167,
+   "month": 6,
+   "date": 16,
+   "ref": "1 R 5–7",
+   "title": "1 Reyes 5–7",
+   "text": "Salomón construye el templo de Jerusalén con ayuda de Hiram de Tiro. Descripción detallada de la arquitectura, las columnas y los utensilios del templo.",
+   "ranges": [
+    {
+     "book": 11,
+     "bookName": "1 Reyes",
+     "from": {
+      "c": 5,
+      "v": 1
+     },
+     "to": {
+      "c": 7,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 168,
+   "month": 6,
+   "date": 17,
+   "ref": "1 R 8–10",
+   "title": "1 Reyes 8–10",
+   "text": "La dedicación del templo: la gloria de Dios llena el lugar. La oración de Salomón. La reina de Saba visita y queda maravillada por la sabiduría de Salomón.",
+   "ranges": [
+    {
+     "book": 11,
+     "bookName": "1 Reyes",
+     "from": {
+      "c": 8,
+      "v": 1
+     },
+     "to": {
+      "c": 10,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 169,
+   "month": 6,
+   "date": 18,
+   "ref": "1 R 11–13",
+   "title": "1 Reyes 11–13",
+   "text": "Salomón se desvía por sus mujeres extranjeras. El reino se dividirá. Muere Salomón. Roboam y Jeroboam: el reino se divide en dos. Jeroboam establece la idolatría.",
+   "ranges": [
+    {
+     "book": 11,
+     "bookName": "1 Reyes",
+     "from": {
+      "c": 11,
+      "v": 1
+     },
+     "to": {
+      "c": 13,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 170,
+   "month": 6,
+   "date": 19,
+   "ref": "1 R 14–16",
+   "title": "1 Reyes 14–16",
+   "text": "Reyes del norte y del sur en decadencia. Idolatría generalizada. Asa hace lo recto en Judá. En Israel, golpes de estado y reyes malvados hasta llegar a Acab.",
+   "ranges": [
+    {
+     "book": 11,
+     "bookName": "1 Reyes",
+     "from": {
+      "c": 14,
+      "v": 1
+     },
+     "to": {
+      "c": 16,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 171,
+   "month": 6,
+   "date": 20,
+   "ref": "1 R 17–19",
+   "title": "1 Reyes 17–19",
+   "text": "¡Llega Elías! La sequía, los cuervos que lo alimentan, la viuda de Sarepta. La confrontación en el monte Carmelo contra los profetas de Baal. Elías huye y Dios le habla en el silbo apacible.",
+   "ranges": [
+    {
+     "book": 11,
+     "bookName": "1 Reyes",
+     "from": {
+      "c": 17,
+      "v": 1
+     },
+     "to": {
+      "c": 19,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 172,
+   "month": 6,
+   "date": 21,
+   "ref": "1 R 20–22",
+   "title": "1 Reyes 20–22",
+   "text": "Guerras de Acab con Siria. La viña de Nabot: injusticia y juicio. Micaías profetiza contra Acab. Muerte de Acab en batalla.",
+   "ranges": [
+    {
+     "book": 11,
+     "bookName": "1 Reyes",
+     "from": {
+      "c": 20,
+      "v": 1
+     },
+     "to": {
+      "c": 22,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 173,
+   "month": 6,
+   "date": 22,
+   "ref": "2 R 1–3",
+   "title": "2 Reyes 1–3",
+   "text": "Elías y el fuego del cielo. Elías es llevado al cielo en un carro de fuego. Eliseo toma el manto y comienza su ministerio. Guerra contra Moab.",
+   "ranges": [
+    {
+     "book": 12,
+     "bookName": "2 Reyes",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 174,
+   "month": 6,
+   "date": 23,
+   "ref": "2 R 4–6",
+   "title": "2 Reyes 4–6",
+   "text": "Los milagros de Eliseo: el aceite de la viuda, el hijo de la sunamita resucitado, la comida purificada, Naamán sanado de lepra, el hacha que flota.",
+   "ranges": [
+    {
+     "book": 12,
+     "bookName": "2 Reyes",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 6,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 175,
+   "month": 6,
+   "date": 24,
+   "ref": "2 R 7–10",
+   "title": "2 Reyes 7–10",
+   "text": "El sitio de Samaria y la liberación milagrosa. Eliseo profetiza hambruna y abundancia. Hazael reina en Siria. Jehú es ungido y ejecuta juicio contra la casa de Acab.",
+   "ranges": [
+    {
+     "book": 12,
+     "bookName": "2 Reyes",
+     "from": {
+      "c": 7,
+      "v": 1
+     },
+     "to": {
+      "c": 10,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 176,
+   "month": 6,
+   "date": 25,
+   "ref": "2 R 11–14:20",
+   "title": "2 Reyes 11–14:20",
+   "text": "Atalía usurpa el trono de Judá. Joás es restaurado como rey niño. Reforma del templo. Pero tras morir Joiada, Joás se desvía. Amasías comienza bien pero cae en idolatría.",
+   "ranges": [
+    {
+     "book": 12,
+     "bookName": "2 Reyes",
+     "from": {
+      "c": 11,
+      "v": 1
+     },
+     "to": {
+      "c": 14,
+      "v": 20
+     }
+    }
+   ]
+  },
+  {
+   "day": 177,
+   "month": 6,
+   "date": 26,
+   "ref": "Jl 1–3",
+   "title": "Joel 1–3",
+   "text": "El profeta Joel: la plaga de langostas como anticipo del día de Jehová. Llamado al arrepentimiento. La promesa del Espíritu Santo sobre toda carne.",
+   "ranges": [
+    {
+     "book": 29,
+     "bookName": "Joel",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 178,
+   "month": 6,
+   "date": 27,
+   "ref": "2 R 14:21–25; Jon 1–4",
+   "title": "2 Reyes 14:21–25; Jonás 1–4",
+   "text": "Jonás huye de Dios, es tragado por un gran pez, predica en Nínive y la ciudad se arrepiente. Jonás se enoja, pero Dios muestra su compasión por todos.",
+   "ranges": [
+    {
+     "book": 12,
+     "bookName": "2 Reyes",
+     "from": {
+      "c": 14,
+      "v": 21
+     },
+     "to": {
+      "c": 14,
+      "v": 25
+     }
+    },
+    {
+     "book": 32,
+     "bookName": "Jonás",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 4,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 179,
+   "month": 6,
+   "date": 28,
+   "ref": "2 R 14:26–29; Am 1–3",
+   "title": "2 Reyes 14:26–29; Amós 1–3",
+   "text": "El profeta Amós, un pastor de Tecoa, anuncia juicio contra las naciones vecinas y contra el propio Israel por su injusticia social.",
+   "ranges": [
+    {
+     "book": 12,
+     "bookName": "2 Reyes",
+     "from": {
+      "c": 14,
+      "v": 26
+     },
+     "to": {
+      "c": 14,
+      "v": 29
+     }
+    },
+    {
+     "book": 30,
+     "bookName": "Amós",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 180,
+   "month": 6,
+   "date": 29,
+   "ref": "Am 4–6",
+   "title": "Amós 4–6",
+   "text": "Dios denuncia la opulencia y la indiferencia de Israel. «Prepárate para venir al encuentro de tu Dios». Ay de los que viven en lujo mientras oprimen al pobre.",
+   "ranges": [
+    {
+     "book": 30,
+     "bookName": "Amós",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 6,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 181,
+   "month": 6,
+   "date": 30,
+   "ref": "Am 7–9",
+   "title": "Amós 7–9",
+   "text": "Visiones de juicio: langostas, fuego, la plomada. Amós es expulsado de Betel. Pero el libro termina con esperanza: Dios restaurará a su pueblo.",
+   "ranges": [
+    {
+     "book": 30,
+     "bookName": "Amós",
+     "from": {
+      "c": 7,
+      "v": 1
+     },
+     "to": {
+      "c": 9,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 182,
+   "month": 7,
+   "date": 1,
+   "ref": "2 R 15–17",
+   "title": "2 Reyes 15–17",
+   "text": "Los últimos reyes del reino del norte. Asiria conquista Samaria y deporta a Israel. Las diez tribus desaparecen. Causa: la idolatría persistente del pueblo.",
+   "ranges": [
+    {
+     "book": 12,
+     "bookName": "2 Reyes",
+     "from": {
+      "c": 15,
+      "v": 1
+     },
+     "to": {
+      "c": 17,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 183,
+   "month": 7,
+   "date": 2,
+   "ref": "Os 1–4",
+   "title": "Oseas 1–4",
+   "text": "Dios ordena a Oseas casarse con una mujer infiel como imagen del amor de Dios por Israel. A pesar de la traición, Dios sigue amando a su pueblo.",
+   "ranges": [
+    {
+     "book": 28,
+     "bookName": "Oseas",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 4,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 184,
+   "month": 7,
+   "date": 3,
+   "ref": "Os 5–7",
+   "title": "Oseas 5–7",
+   "text": "Israel se ha corrompido. Su arrepentimiento es superficial, «como la nube de la mañana que se desvanece». Dios anhela misericordia, no sacrificio.",
+   "ranges": [
+    {
+     "book": 28,
+     "bookName": "Oseas",
+     "from": {
+      "c": 5,
+      "v": 1
+     },
+     "to": {
+      "c": 7,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 185,
+   "month": 7,
+   "date": 4,
+   "ref": "Os 8–10",
+   "title": "Oseas 8–10",
+   "text": "Israel cosecha lo que ha sembrado. Confió en alianzas humanas y en ídolos en vez de confiar en Dios. El juicio se acerca inevitablemente.",
+   "ranges": [
+    {
+     "book": 28,
+     "bookName": "Oseas",
+     "from": {
+      "c": 8,
+      "v": 1
+     },
+     "to": {
+      "c": 10,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 186,
+   "month": 7,
+   "date": 5,
+   "ref": "Os 11–14",
+   "title": "Oseas 11–14",
+   "text": "El amor tierno de Dios: «Cuando Israel era niño, yo lo amé». A pesar del juicio, la última palabra es de restauración. «Yo sanaré su rebeldía, los amaré de pura gracia».",
+   "ranges": [
+    {
+     "book": 28,
+     "bookName": "Oseas",
+     "from": {
+      "c": 11,
+      "v": 1
+     },
+     "to": {
+      "c": 14,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 187,
+   "month": 7,
+   "date": 6,
+   "ref": "2 R 18–19",
+   "title": "2 Reyes 18–19",
+   "text": "El buen rey Ezequías confía en Dios cuando Senaquerib de Asiria amenaza Jerusalén. Isaías profetiza liberación. Un ángel destruye al ejército asirio en una noche.",
+   "ranges": [
+    {
+     "book": 12,
+     "bookName": "2 Reyes",
+     "from": {
+      "c": 18,
+      "v": 1
+     },
+     "to": {
+      "c": 19,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 188,
+   "month": 7,
+   "date": 7,
+   "ref": "Is 1–3",
+   "title": "Isaías 1–3",
+   "text": "Comienza el gran profeta. Israel es nación rebelde. Dios llama al arrepentimiento. Visión de los últimos días: las naciones vendrán al monte de Jehová.",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 189,
+   "month": 7,
+   "date": 8,
+   "ref": "Is 4–6",
+   "title": "Isaías 4–6",
+   "text": "El cántico de la viña. La vocación de Isaías en el templo: «¡Santo, santo, santo es Jehová!» Isaías responde: «Heme aquí, envíame a mí».",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 6,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 190,
+   "month": 7,
+   "date": 9,
+   "ref": "Is 7–9",
+   "title": "Isaías 7–9",
+   "text": "La señal de Emanuel: «Una virgen concebirá». «El pueblo que andaba en tinieblas vio gran luz». Un niño nos es nacido: Admirable, Consejero, Dios Fuerte, Príncipe de Paz.",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 7,
+      "v": 1
+     },
+     "to": {
+      "c": 9,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 191,
+   "month": 7,
+   "date": 10,
+   "ref": "Is 10–12",
+   "title": "Isaías 10–12",
+   "text": "Juicio contra Asiria, instrumento de Dios que se ensoberbeció. «Un renuevo brotará del tronco de Isaí». El reino mesiánico de paz y justicia.",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 10,
+      "v": 1
+     },
+     "to": {
+      "c": 12,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 192,
+   "month": 7,
+   "date": 11,
+   "ref": "Is 13–15",
+   "title": "Isaías 13–15",
+   "text": "Profecías contra las naciones: Babilonia, Asiria, Filistea y Moab. El orgullo de las naciones será humillado ante Dios.",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 13,
+      "v": 1
+     },
+     "to": {
+      "c": 15,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 193,
+   "month": 7,
+   "date": 12,
+   "ref": "Is 16–18",
+   "title": "Isaías 16–18",
+   "text": "Continúan las profecías contra Moab, Damasco y Etiopía. En medio del juicio, hay promesas de que los pueblos reconocerán al Señor.",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 16,
+      "v": 1
+     },
+     "to": {
+      "c": 18,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 194,
+   "month": 7,
+   "date": 13,
+   "ref": "Is 19–21",
+   "title": "Isaías 19–21",
+   "text": "Profecías contra Egipto, pero también promesa asombrosa: Egipto, Asiria e Israel adorarán juntos a Dios. Caída de Babilonia anunciada.",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 19,
+      "v": 1
+     },
+     "to": {
+      "c": 21,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 195,
+   "month": 7,
+   "date": 14,
+   "ref": "Is 22–24",
+   "title": "Isaías 22–24",
+   "text": "Profecía contra Jerusalén y el mayordomo Sebna. Juicio contra Tiro. El «pequeño apocalipsis» de Isaías: Dios juzgará toda la tierra.",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 22,
+      "v": 1
+     },
+     "to": {
+      "c": 24,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 196,
+   "month": 7,
+   "date": 15,
+   "ref": "Is 25–27",
+   "title": "Isaías 25–27",
+   "text": "Cánticos de alabanza por la salvación de Dios. «Destruirá la muerte para siempre y enjugará toda lágrima». La viña de Dios será restaurada.",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 25,
+      "v": 1
+     },
+     "to": {
+      "c": 27,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 197,
+   "month": 7,
+   "date": 16,
+   "ref": "Is 28–30",
+   "title": "Isaías 28–30",
+   "text": "Ayes contra los líderes borrachos de Israel y contra los que confían en Egipto. «En quietud y en confianza será vuestra fortaleza».",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 28,
+      "v": 1
+     },
+     "to": {
+      "c": 30,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 198,
+   "month": 7,
+   "date": 17,
+   "ref": "Is 31–33",
+   "title": "Isaías 31–33",
+   "text": "Ay de los que confían en caballos de Egipto. El rey justo reinará. Dios se levanta como juez y salvador. Visión de Sion restaurada.",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 31,
+      "v": 1
+     },
+     "to": {
+      "c": 33,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 199,
+   "month": 7,
+   "date": 18,
+   "ref": "Is 34–36",
+   "title": "Isaías 34–36",
+   "text": "Juicio contra Edom y las naciones. «El desierto florecerá como la rosa». Senaquerib invade Judá y amenaza Jerusalén; Ezequías ora.",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 34,
+      "v": 1
+     },
+     "to": {
+      "c": 36,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 200,
+   "month": 7,
+   "date": 19,
+   "ref": "Is 37–39",
+   "title": "Isaías 37–39",
+   "text": "Dios libera Jerusalén del ejército asirio. Ezequías enferma y sana. Pero muestra sus tesoros a Babilonia: Isaías profetiza el futuro cautiverio.",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 37,
+      "v": 1
+     },
+     "to": {
+      "c": 39,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 201,
+   "month": 7,
+   "date": 20,
+   "ref": "Is 40–42",
+   "title": "Isaías 40–42",
+   "text": "¡Consolad a mi pueblo! «Toda carne es hierba, pero la palabra de Dios permanece para siempre». El siervo de Jehová: manso, justo, luz de las naciones.",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 40,
+      "v": 1
+     },
+     "to": {
+      "c": 42,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 202,
+   "month": 7,
+   "date": 21,
+   "ref": "Is 43–45",
+   "title": "Isaías 43–45",
+   "text": "«No temas, yo te redimí; te puse nombre, mío eres tú». Dios anuncia a Ciro por nombre como libertador de Israel. «No hay otro Dios fuera de mí».",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 43,
+      "v": 1
+     },
+     "to": {
+      "c": 45,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 203,
+   "month": 7,
+   "date": 22,
+   "ref": "Is 46–48",
+   "title": "Isaías 46–48",
+   "text": "Los ídolos de Babilonia caen. Dios carga a su pueblo, los ídolos son cargados por sus adoradores. Dios anuncia el futuro antes de que suceda.",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 46,
+      "v": 1
+     },
+     "to": {
+      "c": 48,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 204,
+   "month": 7,
+   "date": 23,
+   "ref": "Is 49–51",
+   "title": "Isaías 49–51",
+   "text": "El siervo de Jehová, luz de las naciones. «¿Puede una madre olvidar a su hijo? Yo no te olvidaré». «Despierta, despierta, vístete de poder, oh Sion».",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 49,
+      "v": 1
+     },
+     "to": {
+      "c": 51,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 205,
+   "month": 7,
+   "date": 24,
+   "ref": "Is 52–54",
+   "title": "Isaías 52–54",
+   "text": "El gran canto del Siervo Sufriente: «Herido fue por nuestras rebeliones, molido por nuestros pecados». El capítulo 53, corazón profético del AT. «Ensancha tu tienda».",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 52,
+      "v": 1
+     },
+     "to": {
+      "c": 54,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 206,
+   "month": 7,
+   "date": 25,
+   "ref": "Is 55–57",
+   "title": "Isaías 55–57",
+   "text": "«¡Venid a las aguas, todos los sedientos!» La Palabra de Dios no vuelve vacía. La casa de Dios será casa de oración para todos los pueblos.",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 55,
+      "v": 1
+     },
+     "to": {
+      "c": 57,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 207,
+   "month": 7,
+   "date": 26,
+   "ref": "Is 58–60",
+   "title": "Isaías 58–60",
+   "text": "El verdadero ayuno que Dios quiere: hacer justicia y alimentar al hambriento. «¡Levántate, resplandece, porque ha venido tu luz!» La gloria futura de Sion.",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 58,
+      "v": 1
+     },
+     "to": {
+      "c": 60,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 208,
+   "month": 7,
+   "date": 27,
+   "ref": "Is 61–63",
+   "title": "Isaías 61–63",
+   "text": "«El Espíritu del Señor está sobre mí» — el texto que Jesús leyó en la sinagoga de Nazaret. El año de la buena voluntad de Jehová. Dios como guerrero redentor.",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 61,
+      "v": 1
+     },
+     "to": {
+      "c": 63,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 209,
+   "month": 7,
+   "date": 28,
+   "ref": "Is 64–66",
+   "title": "Isaías 64–66",
+   "text": "Oración por intervención divina. Cielos nuevos y tierra nueva. Dios juzgará a toda carne. El libro de Isaías cierra con la visión de la eternidad.",
+   "ranges": [
+    {
+     "book": 23,
+     "bookName": "Isaías",
+     "from": {
+      "c": 64,
+      "v": 1
+     },
+     "to": {
+      "c": 66,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 210,
+   "month": 7,
+   "date": 29,
+   "ref": "Mi 1–4",
+   "title": "Miqueas 1–4",
+   "text": "Miqueas denuncia la injusticia de Israel y Judá. Pero profetiza esperanza: de Belén saldrá el gobernante de Israel. Las naciones vendrán al monte de Jehová.",
+   "ranges": [
+    {
+     "book": 33,
+     "bookName": "Miqueas",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 4,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 211,
+   "month": 7,
+   "date": 30,
+   "ref": "Mi 5–7",
+   "title": "Miqueas 5–7",
+   "text": "La promesa del gobernante nacido en Belén. ¿Qué pide Dios? «Hacer justicia, amar misericordia y caminar humildemente con tu Dios». Dios perdona el pecado.",
+   "ranges": [
+    {
+     "book": 33,
+     "bookName": "Miqueas",
+     "from": {
+      "c": 5,
+      "v": 1
+     },
+     "to": {
+      "c": 7,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 212,
+   "month": 7,
+   "date": 31,
+   "ref": "Nah 1–3",
+   "title": "Nahúm 1–3",
+   "text": "El profeta anuncia la caída de Nínive, la capital asiria. Dios es lento para la ira pero grande en poder. La crueldad de Asiria será juzgada.",
+   "ranges": [
+    {
+     "book": 34,
+     "bookName": "Nahúm",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 213,
+   "month": 8,
+   "date": 1,
+   "ref": "2 R 20–21",
+   "title": "2 Reyes 20–21",
+   "text": "Ezequías enferma y Dios le da 15 años más. Manasés, su hijo, es el rey más malvado de Judá: idolatría, sacrificios de niños, derramamiento de sangre inocente.",
+   "ranges": [
+    {
+     "book": 12,
+     "bookName": "2 Reyes",
+     "from": {
+      "c": 20,
+      "v": 1
+     },
+     "to": {
+      "c": 21,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 214,
+   "month": 8,
+   "date": 2,
+   "ref": "Sof 1–3",
+   "title": "Sofonías 1–3",
+   "text": "Sofonías anuncia el terrible día de Jehová: juicio universal. Pero también promete restauración: «Jehová está en medio de ti; se gozará sobre ti con alegría».",
+   "ranges": [
+    {
+     "book": 36,
+     "bookName": "Sofonías",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 215,
+   "month": 8,
+   "date": 3,
+   "ref": "Hab 1–3",
+   "title": "Habacuc 1–3",
+   "text": "El profeta cuestiona a Dios: ¿por qué permite la injusticia? Dios responde que usará a Babilonia como instrumento. «El justo por su fe vivirá». El himno final de confianza.",
+   "ranges": [
+    {
+     "book": 35,
+     "bookName": "Habacuc",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 216,
+   "month": 8,
+   "date": 4,
+   "ref": "2 R 22–25",
+   "title": "2 Reyes 22–25",
+   "text": "El rey Josías descubre el libro de la ley y hace la mayor reforma de Judá. Pero tras su muerte, los últimos reyes llevan a la nación a la destrucción. Jerusalén cae ante Babilonia.",
+   "ranges": [
+    {
+     "book": 12,
+     "bookName": "2 Reyes",
+     "from": {
+      "c": 22,
+      "v": 1
+     },
+     "to": {
+      "c": 25,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 217,
+   "month": 8,
+   "date": 5,
+   "ref": "Abd; Jer 1–2",
+   "title": "Abdías; Jeremías 1–2",
+   "text": "Abdías profetiza contra Edom por traicionar a Judá. Comienza Jeremías: llamado desde el vientre, puesto como profeta a las naciones. Dios acusa a Israel de abandonar la fuente de aguas vivas.",
+   "ranges": [
+    {
+     "book": 31,
+     "bookName": "Abdías",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 1,
+      "v": null
+     }
+    },
+    {
+     "book": 24,
+     "bookName": "Jeremías",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 2,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 218,
+   "month": 8,
+   "date": 6,
+   "ref": "Jer 3–5",
+   "title": "Jeremías 3–5",
+   "text": "Dios invita a Israel al arrepentimiento. El pueblo tiene corazón rebelde. Jeremías busca un solo hombre justo en Jerusalén y no lo encuentra.",
+   "ranges": [
+    {
+     "book": 24,
+     "bookName": "Jeremías",
+     "from": {
+      "c": 3,
+      "v": 1
+     },
+     "to": {
+      "c": 5,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 219,
+   "month": 8,
+   "date": 7,
+   "ref": "Jer 6–8",
+   "title": "Jeremías 6–8",
+   "text": "Jerusalén rechaza la corrección. «¿No hay bálsamo en Galaad?» Jeremías llora por su pueblo que se dirige al desastre con falsa paz.",
+   "ranges": [
+    {
+     "book": 24,
+     "bookName": "Jeremías",
+     "from": {
+      "c": 6,
+      "v": 1
+     },
+     "to": {
+      "c": 8,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 220,
+   "month": 8,
+   "date": 8,
+   "ref": "Jer 9–12",
+   "title": "Jeremías 9–12",
+   "text": "El llanto del profeta por la destrucción que viene. La vanidad de los ídolos frente al Dios verdadero. Complot contra Jeremías en su propia tierra.",
+   "ranges": [
+    {
+     "book": 24,
+     "bookName": "Jeremías",
+     "from": {
+      "c": 9,
+      "v": 1
+     },
+     "to": {
+      "c": 12,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 221,
+   "month": 8,
+   "date": 9,
+   "ref": "Jer 13–16",
+   "title": "Jeremías 13–16",
+   "text": "El cinto podrido, la sequía, la prohibición de casarse como señal. La soledad del profeta. Dios promete restauración futura a pesar del juicio presente.",
+   "ranges": [
+    {
+     "book": 24,
+     "bookName": "Jeremías",
+     "from": {
+      "c": 13,
+      "v": 1
+     },
+     "to": {
+      "c": 16,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 222,
+   "month": 8,
+   "date": 10,
+   "ref": "Jer 17–20",
+   "title": "Jeremías 17–20",
+   "text": "«Maldito el que confía en el hombre; bendito el que confía en Jehová». La señal del alfarero. Jeremías es golpeado y encarcelado. Su dolor es inmenso.",
+   "ranges": [
+    {
+     "book": 24,
+     "bookName": "Jeremías",
+     "from": {
+      "c": 17,
+      "v": 1
+     },
+     "to": {
+      "c": 20,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 223,
+   "month": 8,
+   "date": 11,
+   "ref": "Jer 21–23",
+   "title": "Jeremías 21–23",
+   "text": "Juicio contra los reyes de Judá. Contra los pastores infieles. Pero Dios levantará un Renuevo justo: «Jehová, justicia nuestra». Contra los falsos profetas.",
+   "ranges": [
+    {
+     "book": 24,
+     "bookName": "Jeremías",
+     "from": {
+      "c": 21,
+      "v": 1
+     },
+     "to": {
+      "c": 23,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 224,
+   "month": 8,
+   "date": 12,
+   "ref": "Jer 24–26",
+   "title": "Jeremías 24–26",
+   "text": "La visión de los dos cestos de higos. La profecía de los 70 años de cautiverio. Jeremías predica en el templo y casi lo matan.",
+   "ranges": [
+    {
+     "book": 24,
+     "bookName": "Jeremías",
+     "from": {
+      "c": 24,
+      "v": 1
+     },
+     "to": {
+      "c": 26,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 225,
+   "month": 8,
+   "date": 13,
+   "ref": "Jer 27–29",
+   "title": "Jeremías 27–29",
+   "text": "El yugo de Babilonia: Dios ordena someterse. Hananías, falso profeta, muere. Carta a los exiliados: «Porque yo sé los pensamientos que tengo acerca de vosotros, pensamientos de paz».",
+   "ranges": [
+    {
+     "book": 24,
+     "bookName": "Jeremías",
+     "from": {
+      "c": 27,
+      "v": 1
+     },
+     "to": {
+      "c": 29,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 226,
+   "month": 8,
+   "date": 14,
+   "ref": "Jer 30–32",
+   "title": "Jeremías 30–32",
+   "text": "El libro de consolación: Dios promete un nuevo pacto escrito en los corazones. Jeremías compra un campo como señal de esperanza en plena destrucción.",
+   "ranges": [
+    {
+     "book": 24,
+     "bookName": "Jeremías",
+     "from": {
+      "c": 30,
+      "v": 1
+     },
+     "to": {
+      "c": 32,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 227,
+   "month": 8,
+   "date": 15,
+   "ref": "Jer 33–36",
+   "title": "Jeremías 33–36",
+   "text": "Promesas de restauración: el Renuevo de justicia. Jeremías encarcelado. El rey Joacim quema el rollo de las profecías, pero Dios ordena escribirlo de nuevo.",
+   "ranges": [
+    {
+     "book": 24,
+     "bookName": "Jeremías",
+     "from": {
+      "c": 33,
+      "v": 1
+     },
+     "to": {
+      "c": 36,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 228,
+   "month": 8,
+   "date": 16,
+   "ref": "Jer 37–39",
+   "title": "Jeremías 37–39",
+   "text": "Jeremías es encarcelado en una cisterna de barro. Ebed-melec lo rescata. Jerusalén finalmente cae ante Nabucodonosor. El templo es destruido.",
+   "ranges": [
+    {
+     "book": 24,
+     "bookName": "Jeremías",
+     "from": {
+      "c": 37,
+      "v": 1
+     },
+     "to": {
+      "c": 39,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 229,
+   "month": 8,
+   "date": 17,
+   "ref": "Jer 40–42",
+   "title": "Jeremías 40–42",
+   "text": "Gedalías es puesto como gobernador pero es asesinado. El remanente pide consejo a Jeremías: Dios dice que se queden, pero ellos deciden huir a Egipto.",
+   "ranges": [
+    {
+     "book": 24,
+     "bookName": "Jeremías",
+     "from": {
+      "c": 40,
+      "v": 1
+     },
+     "to": {
+      "c": 42,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 230,
+   "month": 8,
+   "date": 18,
+   "ref": "Jer 43–46",
+   "title": "Jeremías 43–46",
+   "text": "El remanente huye a Egipto llevándose a Jeremías. Allí siguen en idolatría. Profecías contra Egipto. Consolación para Baruc, el fiel escriba.",
+   "ranges": [
+    {
+     "book": 24,
+     "bookName": "Jeremías",
+     "from": {
+      "c": 43,
+      "v": 1
+     },
+     "to": {
+      "c": 46,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 231,
+   "month": 8,
+   "date": 19,
+   "ref": "Jer 47–49",
+   "title": "Jeremías 47–49",
+   "text": "Profecías contra los filisteos, Moab, Amón, Edom, Damasco, Cedar y Elam. Dios juzga a todas las naciones, no solo a Israel.",
+   "ranges": [
+    {
+     "book": 24,
+     "bookName": "Jeremías",
+     "from": {
+      "c": 47,
+      "v": 1
+     },
+     "to": {
+      "c": 49,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 232,
+   "month": 8,
+   "date": 20,
+   "ref": "Jer 50–52",
+   "title": "Jeremías 50–52",
+   "text": "La gran profecía contra Babilonia: la que destruyó Jerusalén será destruida. El capítulo final resume la caída de Jerusalén y el exilio. Joaquín es liberado en Babilonia.",
+   "ranges": [
+    {
+     "book": 24,
+     "bookName": "Jeremías",
+     "from": {
+      "c": 50,
+      "v": 1
+     },
+     "to": {
+      "c": 52,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 233,
+   "month": 8,
+   "date": 21,
+   "ref": "Lm 1–5",
+   "title": "Lamentaciones 1–5",
+   "text": "Los cinco poemas de dolor de Jeremías sobre la destrucción de Jerusalén. «Las misericordias de Jehová son nuevas cada mañana; grande es tu fidelidad».",
+   "ranges": [
+    {
+     "book": 25,
+     "bookName": "Lamentaciones",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 5,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 234,
+   "month": 8,
+   "date": 22,
+   "ref": "1 Cr 1–3",
+   "title": "1 Crónicas 1–3",
+   "text": "Las genealogías desde Adán hasta David. Una mirada a la línea de la promesa: la historia de la redención a través de las generaciones.",
+   "ranges": [
+    {
+     "book": 13,
+     "bookName": "1 Crónicas",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 235,
+   "month": 8,
+   "date": 23,
+   "ref": "1 Cr 4–6",
+   "title": "1 Crónicas 4–6",
+   "text": "Genealogías de las tribus de Judá, Simeón y Leví. La oración de Jabes: «¡Bendíceme y ensancha mi territorio!» Organización de los levitas.",
+   "ranges": [
+    {
+     "book": 13,
+     "bookName": "1 Crónicas",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 6,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 236,
+   "month": 8,
+   "date": 24,
+   "ref": "1 Cr 7–9",
+   "title": "1 Crónicas 7–9",
+   "text": "Genealogías de las tribus restantes. Los que regresaron del exilio a Jerusalén. Los porteros y servidores del templo. La genealogía de Saúl.",
+   "ranges": [
+    {
+     "book": 13,
+     "bookName": "1 Crónicas",
+     "from": {
+      "c": 7,
+      "v": 1
+     },
+     "to": {
+      "c": 9,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 237,
+   "month": 8,
+   "date": 25,
+   "ref": "1 Cr 10–13",
+   "title": "1 Crónicas 10–13",
+   "text": "La muerte de Saúl. David es coronado rey sobre todo Israel. Conquista Jerusalén. El arca es trasladada pero Uza muere por tocarla.",
+   "ranges": [
+    {
+     "book": 13,
+     "bookName": "1 Crónicas",
+     "from": {
+      "c": 10,
+      "v": 1
+     },
+     "to": {
+      "c": 13,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 238,
+   "month": 8,
+   "date": 26,
+   "ref": "1 Cr 14–16",
+   "title": "1 Crónicas 14–16",
+   "text": "David se establece en Jerusalén. El arca llega finalmente a la ciudad. El gran salmo de acción de gracias de David: «Dad a Jehová la gloria debida a su nombre».",
+   "ranges": [
+    {
+     "book": 13,
+     "bookName": "1 Crónicas",
+     "from": {
+      "c": 14,
+      "v": 1
+     },
+     "to": {
+      "c": 16,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 239,
+   "month": 8,
+   "date": 27,
+   "ref": "1 Cr 17–19",
+   "title": "1 Crónicas 17–19",
+   "text": "El pacto de Dios con David: su trono será eterno. La oración de David de gratitud. Victorias militares sobre las naciones vecinas.",
+   "ranges": [
+    {
+     "book": 13,
+     "bookName": "1 Crónicas",
+     "from": {
+      "c": 17,
+      "v": 1
+     },
+     "to": {
+      "c": 19,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 240,
+   "month": 8,
+   "date": 28,
+   "ref": "1 Cr 20–23",
+   "title": "1 Crónicas 20–23",
+   "text": "Más victorias de David. El censo y la plaga. David prepara materiales para el templo y organiza a los levitas en turnos de servicio.",
+   "ranges": [
+    {
+     "book": 13,
+     "bookName": "1 Crónicas",
+     "from": {
+      "c": 20,
+      "v": 1
+     },
+     "to": {
+      "c": 23,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 241,
+   "month": 8,
+   "date": 29,
+   "ref": "1 Cr 24–26",
+   "title": "1 Crónicas 24–26",
+   "text": "Los turnos de los sacerdotes, los músicos y los porteros del templo. La adoración en Israel era organizada y excelente.",
+   "ranges": [
+    {
+     "book": 13,
+     "bookName": "1 Crónicas",
+     "from": {
+      "c": 24,
+      "v": 1
+     },
+     "to": {
+      "c": 26,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 242,
+   "month": 8,
+   "date": 30,
+   "ref": "1 Cr 27–29",
+   "title": "1 Crónicas 27–29",
+   "text": "Los oficiales del ejército y la administración. David encarga a Salomón la construcción del templo. Gran ofrenda del pueblo. Muerte de David.",
+   "ranges": [
+    {
+     "book": 13,
+     "bookName": "1 Crónicas",
+     "from": {
+      "c": 27,
+      "v": 1
+     },
+     "to": {
+      "c": 29,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 243,
+   "month": 8,
+   "date": 31,
+   "ref": "2 Cr 1–3",
+   "title": "2 Crónicas 1–3",
+   "text": "Salomón pide sabiduría a Dios. Comienza la construcción del templo con materiales suntuosos. Las dos grandes columnas: Jaquín y Boaz.",
+   "ranges": [
+    {
+     "book": 14,
+     "bookName": "2 Crónicas",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 244,
+   "month": 9,
+   "date": 1,
+   "ref": "2 Cr 4–6",
+   "title": "2 Crónicas 4–6",
+   "text": "Los utensilios del templo de Salomón. La dedicación: el arca es llevada al Lugar Santísimo y la gloria de Dios llena el templo como una nube.",
+   "ranges": [
+    {
+     "book": 14,
+     "bookName": "2 Crónicas",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 6,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 245,
+   "month": 9,
+   "date": 2,
+   "ref": "2 Cr 7–9",
+   "title": "2 Crónicas 7–9",
+   "text": "Dios responde a Salomón: «Si mi pueblo se humillare y orare... yo sanaré su tierra». La visita de la reina de Saba. La grandeza del reinado de Salomón.",
+   "ranges": [
+    {
+     "book": 14,
+     "bookName": "2 Crónicas",
+     "from": {
+      "c": 7,
+      "v": 1
+     },
+     "to": {
+      "c": 9,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 246,
+   "month": 9,
+   "date": 3,
+   "ref": "2 Cr 10–13",
+   "title": "2 Crónicas 10–13",
+   "text": "La división del reino. Roboam pierde las diez tribus del norte. Abías derrota a Jeroboam confiando en Dios.",
+   "ranges": [
+    {
+     "book": 14,
+     "bookName": "2 Crónicas",
+     "from": {
+      "c": 10,
+      "v": 1
+     },
+     "to": {
+      "c": 13,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 247,
+   "month": 9,
+   "date": 4,
+   "ref": "2 Cr 14–16",
+   "title": "2 Crónicas 14–16",
+   "text": "El rey Asa confía en Dios y derrota a un ejército de un millón de etíopes. Reforma religiosa, pero al final confía en Siria en vez de en Dios.",
+   "ranges": [
+    {
+     "book": 14,
+     "bookName": "2 Crónicas",
+     "from": {
+      "c": 14,
+      "v": 1
+     },
+     "to": {
+      "c": 16,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 248,
+   "month": 9,
+   "date": 5,
+   "ref": "2 Cr 17–19",
+   "title": "2 Crónicas 17–19",
+   "text": "Josafat fortalece a Judá, envía maestros de la ley por todo el reino. Se alía imprudentemente con Acab pero nombra jueces justos.",
+   "ranges": [
+    {
+     "book": 14,
+     "bookName": "2 Crónicas",
+     "from": {
+      "c": 17,
+      "v": 1
+     },
+     "to": {
+      "c": 19,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 249,
+   "month": 9,
+   "date": 6,
+   "ref": "2 Cr 20–22",
+   "title": "2 Crónicas 20–22",
+   "text": "Josafat enfrenta una coalición enemiga con adoración y Dios les da la victoria sin pelear. Reinados de Joram y Ocozías en decadencia espiritual.",
+   "ranges": [
+    {
+     "book": 14,
+     "bookName": "2 Crónicas",
+     "from": {
+      "c": 20,
+      "v": 1
+     },
+     "to": {
+      "c": 22,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 250,
+   "month": 9,
+   "date": 7,
+   "ref": "2 Cr 23–25",
+   "title": "2 Crónicas 23–25",
+   "text": "El sacerdote Joiada restaura a Joás al trono. Reforma del templo. Pero tras morir Joiada, Joás se desvía. Amasías comienza bien pero cae en idolatría.",
+   "ranges": [
+    {
+     "book": 14,
+     "bookName": "2 Crónicas",
+     "from": {
+      "c": 23,
+      "v": 1
+     },
+     "to": {
+      "c": 25,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 251,
+   "month": 9,
+   "date": 8,
+   "ref": "2 Cr 26–29",
+   "title": "2 Crónicas 26–29",
+   "text": "Uzías prospera pero se ensoberbece y es herido con lepra. Jotam hace lo recto. Acaz se hunde en idolatría. Ezequías inicia una gran reforma.",
+   "ranges": [
+    {
+     "book": 14,
+     "bookName": "2 Crónicas",
+     "from": {
+      "c": 26,
+      "v": 1
+     },
+     "to": {
+      "c": 29,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 252,
+   "month": 9,
+   "date": 9,
+   "ref": "2 Cr 30–32",
+   "title": "2 Crónicas 30–32",
+   "text": "Ezequías celebra la Pascua más grande desde Salomón. Reforma radical. Senaquerib de Asiria amenaza, pero Dios defiende Jerusalén milagrosamente.",
+   "ranges": [
+    {
+     "book": 14,
+     "bookName": "2 Crónicas",
+     "from": {
+      "c": 30,
+      "v": 1
+     },
+     "to": {
+      "c": 32,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 253,
+   "month": 9,
+   "date": 10,
+   "ref": "2 Cr 33–36",
+   "title": "2 Crónicas 33–36",
+   "text": "Manasés se arrepiente en cautiverio. Josías encuentra el libro de la ley y hace reforma. Los últimos reyes. Caída de Jerusalén. El decreto de Ciro.",
+   "ranges": [
+    {
+     "book": 14,
+     "bookName": "2 Crónicas",
+     "from": {
+      "c": 33,
+      "v": 1
+     },
+     "to": {
+      "c": 36,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 254,
+   "month": 9,
+   "date": 11,
+   "ref": "Ez 1–3",
+   "title": "Ezequiel 1–3",
+   "text": "La visión inaugural de Ezequiel junto al río Quebar: los seres vivientes, las ruedas, la gloria de Dios. Es llamado como profeta para los exiliados.",
+   "ranges": [
+    {
+     "book": 26,
+     "bookName": "Ezequiel",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 255,
+   "month": 9,
+   "date": 12,
+   "ref": "Ez 4–7",
+   "title": "Ezequiel 4–7",
+   "text": "Ezequiel actúa profecías sobre el sitio de Jerusalén. Juicio anunciado contra Israel: «El fin ha venido sobre los cuatro extremos de la tierra».",
+   "ranges": [
+    {
+     "book": 26,
+     "bookName": "Ezequiel",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 7,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 256,
+   "month": 9,
+   "date": 13,
+   "ref": "Ez 8–11",
+   "title": "Ezequiel 8–11",
+   "text": "Visión de las abominaciones en el templo. La gloria de Dios se va retirando del templo. Juicio sobre los líderes idólatras.",
+   "ranges": [
+    {
+     "book": 26,
+     "bookName": "Ezequiel",
+     "from": {
+      "c": 8,
+      "v": 1
+     },
+     "to": {
+      "c": 11,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 257,
+   "month": 9,
+   "date": 14,
+   "ref": "Ez 12–14",
+   "title": "Ezequiel 12–14",
+   "text": "Ezequiel dramatiza el exilio. Contra los falsos profetas y profetisas. Ni Noé, Daniel o Job podrían salvar a una nación por su justicia individual.",
+   "ranges": [
+    {
+     "book": 26,
+     "bookName": "Ezequiel",
+     "from": {
+      "c": 12,
+      "v": 1
+     },
+     "to": {
+      "c": 14,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 258,
+   "month": 9,
+   "date": 15,
+   "ref": "Ez 15–18",
+   "title": "Ezequiel 15–18",
+   "text": "Jerusalén como vid inútil. La alegoría de la niña abandonada que Dios adopta pero que se prostituye. «El alma que pecare, esa morirá»: responsabilidad individual.",
+   "ranges": [
+    {
+     "book": 26,
+     "bookName": "Ezequiel",
+     "from": {
+      "c": 15,
+      "v": 1
+     },
+     "to": {
+      "c": 18,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 259,
+   "month": 9,
+   "date": 16,
+   "ref": "Ez 19–21",
+   "title": "Ezequiel 19–21",
+   "text": "Lamento por los príncipes de Israel. Repaso de la historia de rebeldía. La espada de Jehová desenvainada contra Jerusalén.",
+   "ranges": [
+    {
+     "book": 26,
+     "bookName": "Ezequiel",
+     "from": {
+      "c": 19,
+      "v": 1
+     },
+     "to": {
+      "c": 21,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 260,
+   "month": 9,
+   "date": 17,
+   "ref": "Ez 22–24",
+   "title": "Ezequiel 22–24",
+   "text": "Los pecados de Jerusalén: sangre, idolatría, injusticia. La alegoría de las dos hermanas (Samaria y Jerusalén). La muerte de la esposa de Ezequiel como señal.",
+   "ranges": [
+    {
+     "book": 26,
+     "bookName": "Ezequiel",
+     "from": {
+      "c": 22,
+      "v": 1
+     },
+     "to": {
+      "c": 24,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 261,
+   "month": 9,
+   "date": 18,
+   "ref": "Ez 25–27",
+   "title": "Ezequiel 25–27",
+   "text": "Profecías contra las naciones: Amón, Moab, Edom, Filistea. El gran lamento por la caída de Tiro, la poderosa ciudad comercial marítima.",
+   "ranges": [
+    {
+     "book": 26,
+     "bookName": "Ezequiel",
+     "from": {
+      "c": 25,
+      "v": 1
+     },
+     "to": {
+      "c": 27,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 262,
+   "month": 9,
+   "date": 19,
+   "ref": "Ez 28–30",
+   "title": "Ezequiel 28–30",
+   "text": "Profecía contra el rey de Tiro (con ecos de la caída de Satanás). Juicio contra Sidón. Profecías contra Egipto.",
+   "ranges": [
+    {
+     "book": 26,
+     "bookName": "Ezequiel",
+     "from": {
+      "c": 28,
+      "v": 1
+     },
+     "to": {
+      "c": 30,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 263,
+   "month": 9,
+   "date": 20,
+   "ref": "Ez 31–33",
+   "title": "Ezequiel 31–33",
+   "text": "Egipto comparado con un gran cedro. Lamento por Faraón. Ezequiel es puesto como atalaya: si no advierte, la sangre será sobre él.",
+   "ranges": [
+    {
+     "book": 26,
+     "bookName": "Ezequiel",
+     "from": {
+      "c": 31,
+      "v": 1
+     },
+     "to": {
+      "c": 33,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 264,
+   "month": 9,
+   "date": 21,
+   "ref": "Ez 34–36",
+   "title": "Ezequiel 34–36",
+   "text": "Dios como el verdadero pastor de Israel (prefigura a Jesús). Juicio contra Edom. La restauración futura: «Os daré corazón nuevo y espíritu nuevo».",
+   "ranges": [
+    {
+     "book": 26,
+     "bookName": "Ezequiel",
+     "from": {
+      "c": 34,
+      "v": 1
+     },
+     "to": {
+      "c": 36,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 265,
+   "month": 9,
+   "date": 22,
+   "ref": "Ez 37–39",
+   "title": "Ezequiel 37–39",
+   "text": "¡El valle de los huesos secos! Los huesos reviven: promesa de resurrección nacional. Las dos varas unidas. La batalla final contra Gog y Magog.",
+   "ranges": [
+    {
+     "book": 26,
+     "bookName": "Ezequiel",
+     "from": {
+      "c": 37,
+      "v": 1
+     },
+     "to": {
+      "c": 39,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 266,
+   "month": 9,
+   "date": 23,
+   "ref": "Ez 40–42",
+   "title": "Ezequiel 40–42",
+   "text": "La visión del templo futuro: Ezequiel es guiado por un ángel que mide cada detalle de este nuevo templo glorioso.",
+   "ranges": [
+    {
+     "book": 26,
+     "bookName": "Ezequiel",
+     "from": {
+      "c": 40,
+      "v": 1
+     },
+     "to": {
+      "c": 42,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 267,
+   "month": 9,
+   "date": 24,
+   "ref": "Ez 43–45",
+   "title": "Ezequiel 43–45",
+   "text": "La gloria de Dios regresa al templo por la puerta oriental. Regulaciones para el culto futuro, los sacerdotes y la distribución de la tierra.",
+   "ranges": [
+    {
+     "book": 26,
+     "bookName": "Ezequiel",
+     "from": {
+      "c": 43,
+      "v": 1
+     },
+     "to": {
+      "c": 45,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 268,
+   "month": 9,
+   "date": 25,
+   "ref": "Ez 46–48",
+   "title": "Ezequiel 46–48",
+   "text": "Más regulaciones del templo. El río de vida que sale del templo y sana todo lo que toca. La distribución de la tierra y la nueva Jerusalén: «Jehová está allí».",
+   "ranges": [
+    {
+     "book": 26,
+     "bookName": "Ezequiel",
+     "from": {
+      "c": 46,
+      "v": 1
+     },
+     "to": {
+      "c": 48,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 269,
+   "month": 9,
+   "date": 26,
+   "ref": "Dn 1–3",
+   "title": "Daniel 1–3",
+   "text": "Daniel y sus amigos en Babilonia: fieles en tierra extranjera. Nabucodonosor sueña con una gran estatua. Sadrac, Mesac y Abed-nego en el horno de fuego.",
+   "ranges": [
+    {
+     "book": 27,
+     "bookName": "Daniel",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 270,
+   "month": 9,
+   "date": 27,
+   "ref": "Dn 4–6",
+   "title": "Daniel 4–6",
+   "text": "Nabucodonosor pierde la razón y luego alaba a Dios. La escritura en la pared para Belsasar. Daniel en el foso de los leones: Dios cierra las bocas.",
+   "ranges": [
+    {
+     "book": 27,
+     "bookName": "Daniel",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 6,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 271,
+   "month": 9,
+   "date": 28,
+   "ref": "Dn 7–9",
+   "title": "Daniel 7–9",
+   "text": "Las grandes visiones proféticas: las cuatro bestias, el Hijo del Hombre que recibe dominio eterno. La profecía de las 70 semanas sobre el Mesías.",
+   "ranges": [
+    {
+     "book": 27,
+     "bookName": "Daniel",
+     "from": {
+      "c": 7,
+      "v": 1
+     },
+     "to": {
+      "c": 9,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 272,
+   "month": 9,
+   "date": 29,
+   "ref": "Dn 10–12",
+   "title": "Daniel 10–12",
+   "text": "La última visión de Daniel: conflictos entre reinos, la tribulación final y la resurrección. «Los entendidos resplandecerán como las estrellas».",
+   "ranges": [
+    {
+     "book": 27,
+     "bookName": "Daniel",
+     "from": {
+      "c": 10,
+      "v": 1
+     },
+     "to": {
+      "c": 12,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 273,
+   "month": 9,
+   "date": 30,
+   "ref": "Est 1–3",
+   "title": "Ester 1–3",
+   "text": "La reina Vasti es depuesta. Ester, una joven judía, es elegida reina de Persia. Amán trama la destrucción de todos los judíos del imperio.",
+   "ranges": [
+    {
+     "book": 17,
+     "bookName": "Ester",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 274,
+   "month": 10,
+   "date": 1,
+   "ref": "Est 4–7",
+   "title": "Ester 4–7",
+   "text": "Mardoqueo pide ayuda a Ester: «¿Quién sabe si para esta hora has llegado al reino?» Ester arriesga su vida. Amán es colgado en la horca que preparó para Mardoqueo.",
+   "ranges": [
+    {
+     "book": 17,
+     "bookName": "Ester",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 7,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 275,
+   "month": 10,
+   "date": 2,
+   "ref": "Est 8–10",
+   "title": "Ester 8–10",
+   "text": "Los judíos son autorizados a defenderse. La fiesta de Purim se establece para conmemorar la liberación. Mardoqueo es honrado. Dios actúa tras las escenas.",
+   "ranges": [
+    {
+     "book": 17,
+     "bookName": "Ester",
+     "from": {
+      "c": 8,
+      "v": 1
+     },
+     "to": {
+      "c": 10,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 276,
+   "month": 10,
+   "date": 3,
+   "ref": "Esd 1–4",
+   "title": "Esdras 1–4",
+   "text": "El decreto de Ciro permite el regreso. Los primeros exiliados vuelven a Jerusalén. Se reconstruye el altar y se ponen los cimientos del templo, pero la oposición detiene la obra.",
+   "ranges": [
+    {
+     "book": 15,
+     "bookName": "Esdras",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 4,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 277,
+   "month": 10,
+   "date": 4,
+   "ref": "Hag 1–2; Zac 1–2",
+   "title": "Hageo 1–2; Zacarías 1–2",
+   "text": "Hageo reprende al pueblo por construir sus casas mientras el templo está en ruinas. Zacarías tiene visiones nocturnas de restauración y esperanza.",
+   "ranges": [
+    {
+     "book": 37,
+     "bookName": "Hageo",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 2,
+      "v": null
+     }
+    },
+    {
+     "book": 38,
+     "bookName": "Zacarías",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 2,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 278,
+   "month": 10,
+   "date": 5,
+   "ref": "Zac 3–6",
+   "title": "Zacarías 3–6",
+   "text": "Visiones de Josué el sumo sacerdote purificado, el candelabro de oro, el rollo volante y los carros. «No con ejército, ni con fuerza, sino con mi Espíritu».",
+   "ranges": [
+    {
+     "book": 38,
+     "bookName": "Zacarías",
+     "from": {
+      "c": 3,
+      "v": 1
+     },
+     "to": {
+      "c": 6,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 279,
+   "month": 10,
+   "date": 6,
+   "ref": "Zac 7–10",
+   "title": "Zacarías 7–10",
+   "text": "Dios pide justicia más que ayuno. Promesas gloriosas de restauración. Profecías mesiánicas: el Rey viene montado sobre un asno, humilde y trayendo salvación.",
+   "ranges": [
+    {
+     "book": 38,
+     "bookName": "Zacarías",
+     "from": {
+      "c": 7,
+      "v": 1
+     },
+     "to": {
+      "c": 10,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 280,
+   "month": 10,
+   "date": 7,
+   "ref": "Zac 11–14",
+   "title": "Zacarías 11–14",
+   "text": "El pastor rechazado por treinta piezas de plata (profecía sobre Judas). El día de Jehová, cuando mirarán al que traspasaron. Jerusalén será santa.",
+   "ranges": [
+    {
+     "book": 38,
+     "bookName": "Zacarías",
+     "from": {
+      "c": 11,
+      "v": 1
+     },
+     "to": {
+      "c": 14,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 281,
+   "month": 10,
+   "date": 8,
+   "ref": "Esd 5–7",
+   "title": "Esdras 5–7",
+   "text": "Hageo y Zacarías animan al pueblo. Se reanuda y completa la reconstrucción del templo. Esdras, el escriba, recibe autorización de Artajerjes para ir a Jerusalén.",
+   "ranges": [
+    {
+     "book": 15,
+     "bookName": "Esdras",
+     "from": {
+      "c": 5,
+      "v": 1
+     },
+     "to": {
+      "c": 7,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 282,
+   "month": 10,
+   "date": 9,
+   "ref": "Esd 8–10",
+   "title": "Esdras 8–10",
+   "text": "Esdras reúne un grupo para regresar. Ayuno y oración por protección. Al llegar, descubre que el pueblo se ha mezclado con naciones paganas y lidera una reforma.",
+   "ranges": [
+    {
+     "book": 15,
+     "bookName": "Esdras",
+     "from": {
+      "c": 8,
+      "v": 1
+     },
+     "to": {
+      "c": 10,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 283,
+   "month": 10,
+   "date": 10,
+   "ref": "Neh 1–3",
+   "title": "Nehemías 1–3",
+   "text": "Nehemías llora por la ruina de Jerusalén. Pide permiso al rey para reconstruir las murallas. Organiza al pueblo y la obra comienza con determinación.",
+   "ranges": [
+    {
+     "book": 16,
+     "bookName": "Nehemías",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 284,
+   "month": 10,
+   "date": 11,
+   "ref": "Neh 4–6",
+   "title": "Nehemías 4–6",
+   "text": "Oposición de Sanbalat y Tobías. Los constructores trabajan con una mano y sostienen el arma con la otra. Las murallas se completan en solo 52 días.",
+   "ranges": [
+    {
+     "book": 16,
+     "bookName": "Nehemías",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 6,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 285,
+   "month": 10,
+   "date": 12,
+   "ref": "Neh 7–9",
+   "title": "Nehemías 7–9",
+   "text": "Registro de los que regresaron. Esdras lee la ley ante todo el pueblo. Gran avivamiento: el pueblo llora, confiesa sus pecados y renueva el pacto con Dios.",
+   "ranges": [
+    {
+     "book": 16,
+     "bookName": "Nehemías",
+     "from": {
+      "c": 7,
+      "v": 1
+     },
+     "to": {
+      "c": 9,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 286,
+   "month": 10,
+   "date": 13,
+   "ref": "Neh 10–13",
+   "title": "Nehemías 10–13",
+   "text": "El pueblo firma un pacto de fidelidad. Dedicación de las murallas con gozo. Nehemías corrige abusos: el diezmo, el sábado y los matrimonios mixtos.",
+   "ranges": [
+    {
+     "book": 16,
+     "bookName": "Nehemías",
+     "from": {
+      "c": 10,
+      "v": 1
+     },
+     "to": {
+      "c": 13,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 287,
+   "month": 10,
+   "date": 14,
+   "ref": "Mal 1–4",
+   "title": "Malaquías 1–4",
+   "text": "El último profeta del AT. Dios reprende al pueblo por ofrendas defectuosas y diezmos robados. Promete enviar a Elías antes del gran día de Jehová.",
+   "ranges": [
+    {
+     "book": 39,
+     "bookName": "Malaquías",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 4,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 288,
+   "month": 10,
+   "date": 15,
+   "ref": "Mt 1–4",
+   "title": "Mateo 1–4",
+   "text": "¡Comienza el Nuevo Testamento! La genealogía de Jesús, su nacimiento virginal, la visita de los magos, el bautismo de Jesús y las tentaciones en el desierto.",
+   "ranges": [
+    {
+     "book": 40,
+     "bookName": "Mateo",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 4,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 289,
+   "month": 10,
+   "date": 16,
+   "ref": "Mt 5–7",
+   "title": "Mateo 5–7",
+   "text": "El Sermón del Monte: las bienaventuranzas, la sal y la luz, el amor a los enemigos, el Padrenuestro. «Buscad primeramente el reino de Dios».",
+   "ranges": [
+    {
+     "book": 40,
+     "bookName": "Mateo",
+     "from": {
+      "c": 5,
+      "v": 1
+     },
+     "to": {
+      "c": 7,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 290,
+   "month": 10,
+   "date": 17,
+   "ref": "Mt 8–11",
+   "title": "Mateo 8–11",
+   "text": "Jesús sana leprosos, paralíticos, calma la tormenta, libera endemoniados, llama a Mateo, envía a los doce. «Venid a mí, todos los que estáis cansados».",
+   "ranges": [
+    {
+     "book": 40,
+     "bookName": "Mateo",
+     "from": {
+      "c": 8,
+      "v": 1
+     },
+     "to": {
+      "c": 11,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 291,
+   "month": 10,
+   "date": 18,
+   "ref": "Mt 12–15",
+   "title": "Mateo 12–15",
+   "text": "Controversias con los fariseos. Parábolas del reino: el sembrador, la cizaña, el tesoro escondido, la perla. Jesús alimenta a cinco mil personas.",
+   "ranges": [
+    {
+     "book": 40,
+     "bookName": "Mateo",
+     "from": {
+      "c": 12,
+      "v": 1
+     },
+     "to": {
+      "c": 15,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 292,
+   "month": 10,
+   "date": 19,
+   "ref": "Mt 16–19",
+   "title": "Mateo 16–19",
+   "text": "Pedro confiesa: «Tú eres el Cristo». Jesús anuncia su muerte. La transfiguración. Enseñanzas sobre la humildad, el perdón y el matrimonio.",
+   "ranges": [
+    {
+     "book": 40,
+     "bookName": "Mateo",
+     "from": {
+      "c": 16,
+      "v": 1
+     },
+     "to": {
+      "c": 19,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 293,
+   "month": 10,
+   "date": 20,
+   "ref": "Mt 20–22",
+   "title": "Mateo 20–22",
+   "text": "Los obreros de la viña. Entrada triunfal en Jerusalén. Purificación del templo. Parábolas de juicio. «Dad a César lo que es de César y a Dios lo que es de Dios».",
+   "ranges": [
+    {
+     "book": 40,
+     "bookName": "Mateo",
+     "from": {
+      "c": 20,
+      "v": 1
+     },
+     "to": {
+      "c": 22,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 294,
+   "month": 10,
+   "date": 21,
+   "ref": "Mt 23–25",
+   "title": "Mateo 23–25",
+   "text": "Ayes contra los fariseos hipócritas. El discurso profético sobre el fin de los tiempos. Parábolas de las diez vírgenes y los talentos. El juicio de las naciones.",
+   "ranges": [
+    {
+     "book": 40,
+     "bookName": "Mateo",
+     "from": {
+      "c": 23,
+      "v": 1
+     },
+     "to": {
+      "c": 25,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 295,
+   "month": 10,
+   "date": 22,
+   "ref": "Mt 26–28",
+   "title": "Mateo 26–28",
+   "text": "La última cena, Getsemaní, el arresto, el juicio, la crucifixión y la resurrección de Jesús. «Toda potestad me es dada. Id y haced discípulos a todas las naciones».",
+   "ranges": [
+    {
+     "book": 40,
+     "bookName": "Mateo",
+     "from": {
+      "c": 26,
+      "v": 1
+     },
+     "to": {
+      "c": 28,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 296,
+   "month": 10,
+   "date": 23,
+   "ref": "Mr 1–3",
+   "title": "Marcos 1–3",
+   "text": "El evangelio de la acción. El bautismo de Jesús, las primeras sanidades, el llamado de los discípulos, controversias con los líderes religiosos.",
+   "ranges": [
+    {
+     "book": 41,
+     "bookName": "Marcos",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 297,
+   "month": 10,
+   "date": 24,
+   "ref": "Mr 4–6",
+   "title": "Marcos 4–6",
+   "text": "Parábolas junto al mar. Jesús calma la tempestad, sana al endemoniado gadareno, resucita a la hija de Jairo. Rechazo en Nazaret. Muerte de Juan el Bautista.",
+   "ranges": [
+    {
+     "book": 41,
+     "bookName": "Marcos",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 6,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 298,
+   "month": 10,
+   "date": 25,
+   "ref": "Mr 7–10",
+   "title": "Marcos 7–10",
+   "text": "Jesús enseña que la impureza viene del corazón. Sana a la hija de la sirofenicia y al sordomudo. Alimenta a cuatro mil. El joven rico. Anuncia su pasión.",
+   "ranges": [
+    {
+     "book": 41,
+     "bookName": "Marcos",
+     "from": {
+      "c": 7,
+      "v": 1
+     },
+     "to": {
+      "c": 10,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 299,
+   "month": 10,
+   "date": 26,
+   "ref": "Mr 11–13",
+   "title": "Marcos 11–13",
+   "text": "La entrada triunfal, la higuera maldecida, la purificación del templo. Preguntas capciosas. El discurso del Monte de los Olivos sobre el fin de los tiempos.",
+   "ranges": [
+    {
+     "book": 41,
+     "bookName": "Marcos",
+     "from": {
+      "c": 11,
+      "v": 1
+     },
+     "to": {
+      "c": 13,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 300,
+   "month": 10,
+   "date": 27,
+   "ref": "Mr 14–16",
+   "title": "Marcos 14–16",
+   "text": "La unción en Betania, la última cena, Getsemaní, la negación de Pedro, la crucifixión, la sepultura y la gloriosa resurrección. «Id por todo el mundo».",
+   "ranges": [
+    {
+     "book": 41,
+     "bookName": "Marcos",
+     "from": {
+      "c": 14,
+      "v": 1
+     },
+     "to": {
+      "c": 16,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 301,
+   "month": 10,
+   "date": 28,
+   "ref": "Lc 1–3",
+   "title": "Lucas 1–3",
+   "text": "El evangelio más detallado del nacimiento: Zacarías, María, el Magníficat, el nacimiento de Jesús en Belén, los pastores, Simeón. Genealogía hasta Adán.",
+   "ranges": [
+    {
+     "book": 42,
+     "bookName": "Lucas",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 302,
+   "month": 10,
+   "date": 29,
+   "ref": "Lc 4–6",
+   "title": "Lucas 4–6",
+   "text": "Jesús rechazado en Nazaret. Milagros en Capernaúm. Llamado de los primeros discípulos. El Sermón del Llano: bienaventuranzas y amor al enemigo.",
+   "ranges": [
+    {
+     "book": 42,
+     "bookName": "Lucas",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 6,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 303,
+   "month": 10,
+   "date": 30,
+   "ref": "Lc 7–9",
+   "title": "Lucas 7–9",
+   "text": "El centurión de gran fe. El hijo de la viuda de Naín resucitado. La pecadora ungiendo los pies de Jesús. Envío de los doce. Alimentación de los cinco mil.",
+   "ranges": [
+    {
+     "book": 42,
+     "bookName": "Lucas",
+     "from": {
+      "c": 7,
+      "v": 1
+     },
+     "to": {
+      "c": 9,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 304,
+   "month": 10,
+   "date": 31,
+   "ref": "Lc 10–13",
+   "title": "Lucas 10–13",
+   "text": "El buen samaritano. María y Marta. El Padrenuestro. Controversias con fariseos. «¿De qué le sirve al hombre ganar todo el mundo si se pierde a sí mismo?»",
+   "ranges": [
+    {
+     "book": 42,
+     "bookName": "Lucas",
+     "from": {
+      "c": 10,
+      "v": 1
+     },
+     "to": {
+      "c": 13,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 305,
+   "month": 11,
+   "date": 1,
+   "ref": "Lc 14–17",
+   "title": "Lucas 14–17",
+   "text": "Parábolas sobre el costo del discipulado. La oveja perdida, la moneda perdida, el hijo pródigo. El rico y Lázaro. Enseñanza sobre la fe y la gratitud.",
+   "ranges": [
+    {
+     "book": 42,
+     "bookName": "Lucas",
+     "from": {
+      "c": 14,
+      "v": 1
+     },
+     "to": {
+      "c": 17,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 306,
+   "month": 11,
+   "date": 2,
+   "ref": "Lc 18–21",
+   "title": "Lucas 18–21",
+   "text": "La viuda insistente. El fariseo y el publicano. El joven rico. Jesús sana al ciego, se encuentra con Zaqueo. Entrada triunfal y llanto sobre Jerusalén.",
+   "ranges": [
+    {
+     "book": 42,
+     "bookName": "Lucas",
+     "from": {
+      "c": 18,
+      "v": 1
+     },
+     "to": {
+      "c": 21,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 307,
+   "month": 11,
+   "date": 3,
+   "ref": "Lc 22–24",
+   "title": "Lucas 22–24",
+   "text": "La última cena, la agonía en Getsemaní, el arresto, el juicio, la crucifixión. «Padre, perdónalos». La resurrección y el camino a Emaús. La ascensión.",
+   "ranges": [
+    {
+     "book": 42,
+     "bookName": "Lucas",
+     "from": {
+      "c": 22,
+      "v": 1
+     },
+     "to": {
+      "c": 24,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 308,
+   "month": 11,
+   "date": 4,
+   "ref": "Jn 1–3",
+   "title": "Juan 1–3",
+   "text": "«En el principio era el Verbo». El testimonio de Juan el Bautista. Los primeros discípulos. Las bodas de Caná. Nicodemo: «Es necesario nacer de nuevo».",
+   "ranges": [
+    {
+     "book": 43,
+     "bookName": "Juan",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 309,
+   "month": 11,
+   "date": 5,
+   "ref": "Jn 4–6",
+   "title": "Juan 4–6",
+   "text": "La mujer samaritana junto al pozo. Jesús sana al hijo de un oficial. La alimentación de los cinco mil. Jesús camina sobre el agua. «Yo soy el pan de vida».",
+   "ranges": [
+    {
+     "book": 43,
+     "bookName": "Juan",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 6,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 310,
+   "month": 11,
+   "date": 6,
+   "ref": "Jn 7–10",
+   "title": "Juan 7–10",
+   "text": "Jesús en la fiesta de los Tabernáculos. La mujer adúltera. «Yo soy la luz del mundo». El ciego de nacimiento. «Yo soy el buen pastor».",
+   "ranges": [
+    {
+     "book": 43,
+     "bookName": "Juan",
+     "from": {
+      "c": 7,
+      "v": 1
+     },
+     "to": {
+      "c": 10,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 311,
+   "month": 11,
+   "date": 7,
+   "ref": "Jn 11–13",
+   "title": "Juan 11–13",
+   "text": "La resurrección de Lázaro: «Yo soy la resurrección y la vida». La entrada triunfal. Jesús lava los pies de sus discípulos: ejemplo supremo de servicio.",
+   "ranges": [
+    {
+     "book": 43,
+     "bookName": "Juan",
+     "from": {
+      "c": 11,
+      "v": 1
+     },
+     "to": {
+      "c": 13,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 312,
+   "month": 11,
+   "date": 8,
+   "ref": "Jn 14–17",
+   "title": "Juan 14–17",
+   "text": "Los discursos de despedida: «Yo soy el camino, la verdad y la vida». La promesa del Espíritu Santo. La vid y los pámpanos. La oración sacerdotal de Jesús.",
+   "ranges": [
+    {
+     "book": 43,
+     "bookName": "Juan",
+     "from": {
+      "c": 14,
+      "v": 1
+     },
+     "to": {
+      "c": 17,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 313,
+   "month": 11,
+   "date": 9,
+   "ref": "Jn 18–21",
+   "title": "Juan 18–21",
+   "text": "El arresto, el juicio ante Pilato, la crucifixión, la tumba vacía. María Magdalena ve al Resucitado. Tomás cree. La restauración de Pedro junto al mar.",
+   "ranges": [
+    {
+     "book": 43,
+     "bookName": "Juan",
+     "from": {
+      "c": 18,
+      "v": 1
+     },
+     "to": {
+      "c": 21,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 314,
+   "month": 11,
+   "date": 10,
+   "ref": "Hch 1–2",
+   "title": "Hechos 1–2",
+   "text": "La ascensión de Jesús. La elección de Matías. ¡Pentecostés! El Espíritu Santo desciende. Pedro predica y tres mil personas se convierten. Nace la iglesia.",
+   "ranges": [
+    {
+     "book": 44,
+     "bookName": "Hechos",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 2,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 315,
+   "month": 11,
+   "date": 11,
+   "ref": "Hch 3–5",
+   "title": "Hechos 3–5",
+   "text": "Pedro sana al cojo en el templo. Los apóstoles ante el Sanedrín. La comunidad comparte todo. Ananías y Safira mienten al Espíritu Santo.",
+   "ranges": [
+    {
+     "book": 44,
+     "bookName": "Hechos",
+     "from": {
+      "c": 3,
+      "v": 1
+     },
+     "to": {
+      "c": 5,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 316,
+   "month": 11,
+   "date": 12,
+   "ref": "Hch 6–9",
+   "title": "Hechos 6–9",
+   "text": "Los siete diáconos. Esteban, el primer mártir. Felipe predica en Samaria y al etíope. La conversión de Saulo en el camino a Damasco: de perseguidor a apóstol.",
+   "ranges": [
+    {
+     "book": 44,
+     "bookName": "Hechos",
+     "from": {
+      "c": 6,
+      "v": 1
+     },
+     "to": {
+      "c": 9,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 317,
+   "month": 11,
+   "date": 13,
+   "ref": "Hch 10–12",
+   "title": "Hechos 10–12",
+   "text": "Pedro y Cornelio: el evangelio llega a los gentiles. La iglesia en Antioquía crece. Herodes mata a Jacobo. Pedro es liberado milagrosamente de la cárcel.",
+   "ranges": [
+    {
+     "book": 44,
+     "bookName": "Hechos",
+     "from": {
+      "c": 10,
+      "v": 1
+     },
+     "to": {
+      "c": 12,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 318,
+   "month": 11,
+   "date": 14,
+   "ref": "Hch 13–14",
+   "title": "Hechos 13–14",
+   "text": "El primer viaje misionero de Pablo y Bernabé. Predican en Chipre, Antioquía de Pisidia, Iconio, Listra y Derbe. Conversiones y oposición.",
+   "ranges": [
+    {
+     "book": 44,
+     "bookName": "Hechos",
+     "from": {
+      "c": 13,
+      "v": 1
+     },
+     "to": {
+      "c": 14,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 319,
+   "month": 11,
+   "date": 15,
+   "ref": "Stg 1–2",
+   "title": "Santiago 1–2",
+   "text": "La carta práctica de Santiago: la fe probada produce paciencia. Ser hacedores de la Palabra. La fe sin obras está muerta.",
+   "ranges": [
+    {
+     "book": 59,
+     "bookName": "Santiago",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 2,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 320,
+   "month": 11,
+   "date": 16,
+   "ref": "Stg 3–5",
+   "title": "Santiago 3–5",
+   "text": "El poder de la lengua. La sabiduría de lo alto vs. la terrenal. Contra la soberbia y las riquezas injustas. La oración de fe. La paciencia de Job.",
+   "ranges": [
+    {
+     "book": 59,
+     "bookName": "Santiago",
+     "from": {
+      "c": 3,
+      "v": 1
+     },
+     "to": {
+      "c": 5,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 321,
+   "month": 11,
+   "date": 17,
+   "ref": "Gá 1–3",
+   "title": "Gálatas 1–3",
+   "text": "Pablo defiende su apostolado y el evangelio de la gracia. «No hay otro evangelio». La justificación es por fe, no por obras de la ley. La promesa a Abraham.",
+   "ranges": [
+    {
+     "book": 48,
+     "bookName": "Gálatas",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 322,
+   "month": 11,
+   "date": 18,
+   "ref": "Gá 4–6",
+   "title": "Gálatas 4–6",
+   "text": "Ya no esclavos sino hijos. La libertad en Cristo. El fruto del Espíritu: amor, gozo, paz, paciencia, benignidad, bondad, fe, mansedumbre, templanza.",
+   "ranges": [
+    {
+     "book": 48,
+     "bookName": "Gálatas",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 6,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 323,
+   "month": 11,
+   "date": 19,
+   "ref": "Hch 15–18:11",
+   "title": "Hechos 15–18:11",
+   "text": "El concilio de Jerusalén: los gentiles no necesitan circuncidarse. Segundo viaje misionero de Pablo. Lidia, el carcelero de Filipos, Tesalónica, Atenas y Corinto.",
+   "ranges": [
+    {
+     "book": 44,
+     "bookName": "Hechos",
+     "from": {
+      "c": 15,
+      "v": 1
+     },
+     "to": {
+      "c": 18,
+      "v": 11
+     }
+    }
+   ]
+  },
+  {
+   "day": 324,
+   "month": 11,
+   "date": 20,
+   "ref": "1 Ts 1–5",
+   "title": "1 Tesalonicenses 1–5",
+   "text": "Pablo anima a la joven iglesia de Tesalónica. La venida del Señor: los muertos en Cristo resucitarán primero. «Estad siempre gozosos, orad sin cesar».",
+   "ranges": [
+    {
+     "book": 52,
+     "bookName": "1 Tesalonicenses",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 5,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 325,
+   "month": 11,
+   "date": 21,
+   "ref": "2 Ts 1–3; Hch 18:12–19:10",
+   "title": "2 Tesalonicenses 1–3; Hechos 18:12–19:10",
+   "text": "Pablo aclara sobre el día del Señor: no ha llegado aún. Exhorta a trabajar y no vivir desordenadamente. Pablo continúa su misión en Éfeso.",
+   "ranges": [
+    {
+     "book": 53,
+     "bookName": "2 Tesalonicenses",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    },
+    {
+     "book": 44,
+     "bookName": "Hechos",
+     "from": {
+      "c": 18,
+      "v": 12
+     },
+     "to": {
+      "c": 19,
+      "v": 10
+     }
+    }
+   ]
+  },
+  {
+   "day": 326,
+   "month": 11,
+   "date": 22,
+   "ref": "1 Co 1–4",
+   "title": "1 Corintios 1–4",
+   "text": "Pablo enfrenta las divisiones en Corinto. La locura de la cruz es sabiduría de Dios. Somos templo de Dios. Los apóstoles como servidores de Cristo.",
+   "ranges": [
+    {
+     "book": 46,
+     "bookName": "1 Corintios",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 4,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 327,
+   "month": 11,
+   "date": 23,
+   "ref": "1 Co 5–8",
+   "title": "1 Corintios 5–8",
+   "text": "Disciplina en la iglesia. Litigios entre hermanos. El cuerpo como templo del Espíritu Santo. Enseñanzas sobre el matrimonio y la libertad cristiana.",
+   "ranges": [
+    {
+     "book": 46,
+     "bookName": "1 Corintios",
+     "from": {
+      "c": 5,
+      "v": 1
+     },
+     "to": {
+      "c": 8,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 328,
+   "month": 11,
+   "date": 24,
+   "ref": "1 Co 9–12",
+   "title": "1 Corintios 9–12",
+   "text": "Pablo renuncia a sus derechos por el evangelio. Advertencias del AT. La cena del Señor. Los dones espirituales: un cuerpo, muchos miembros.",
+   "ranges": [
+    {
+     "book": 46,
+     "bookName": "1 Corintios",
+     "from": {
+      "c": 9,
+      "v": 1
+     },
+     "to": {
+      "c": 12,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 329,
+   "month": 11,
+   "date": 25,
+   "ref": "1 Co 13–16",
+   "title": "1 Corintios 13–16",
+   "text": "¡El capítulo del amor! Sin amor, nada somos. Los dones y el orden en la iglesia. La resurrección: «¿Dónde está, oh muerte, tu aguijón?»",
+   "ranges": [
+    {
+     "book": 46,
+     "bookName": "1 Corintios",
+     "from": {
+      "c": 13,
+      "v": 1
+     },
+     "to": {
+      "c": 16,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 330,
+   "month": 11,
+   "date": 26,
+   "ref": "Hch 19:11–20:1; 2 Co 1–3",
+   "title": "Hechos 19:11–20:1; 2 Corintios 1–3",
+   "text": "Alboroto en Éfeso por el evangelio. Pablo escribe a Corinto: el Dios de toda consolación. Somos cartas vivas de Cristo. El nuevo pacto es superior.",
+   "ranges": [
+    {
+     "book": 44,
+     "bookName": "Hechos",
+     "from": {
+      "c": 19,
+      "v": 11
+     },
+     "to": {
+      "c": 20,
+      "v": 1
+     }
+    },
+    {
+     "book": 47,
+     "bookName": "2 Corintios",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 331,
+   "month": 11,
+   "date": 27,
+   "ref": "2 Co 4–6",
+   "title": "2 Corintios 4–6",
+   "text": "Tesoros en vasos de barro. «Lo que se ve es temporal; lo que no se ve es eterno». El ministerio de la reconciliación. «Ahora es el día de salvación».",
+   "ranges": [
+    {
+     "book": 47,
+     "bookName": "2 Corintios",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 6,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 332,
+   "month": 11,
+   "date": 28,
+   "ref": "2 Co 7–9",
+   "title": "2 Corintios 7–9",
+   "text": "El gozo de Pablo por el arrepentimiento de los corintios. La ofrenda generosa para los santos de Jerusalén. «Dios ama al dador alegre».",
+   "ranges": [
+    {
+     "book": 47,
+     "bookName": "2 Corintios",
+     "from": {
+      "c": 7,
+      "v": 1
+     },
+     "to": {
+      "c": 9,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 333,
+   "month": 11,
+   "date": 29,
+   "ref": "2 Co 10–13",
+   "title": "2 Corintios 10–13",
+   "text": "Pablo defiende su ministerio. Se gloría en sus debilidades. «Bástate mi gracia, porque mi poder se perfecciona en la debilidad». Exhortaciones finales.",
+   "ranges": [
+    {
+     "book": 47,
+     "bookName": "2 Corintios",
+     "from": {
+      "c": 10,
+      "v": 1
+     },
+     "to": {
+      "c": 13,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 334,
+   "month": 11,
+   "date": 30,
+   "ref": "Hch 20:2; Ro 1–4",
+   "title": "Hechos 20:2; Romanos 1–4",
+   "text": "Pablo viaja a Grecia y escribe Romanos, su obra maestra teológica. Todos pecaron. La justificación por la fe. Abraham, ejemplo de fe.",
+   "ranges": [
+    {
+     "book": 44,
+     "bookName": "Hechos",
+     "from": {
+      "c": 20,
+      "v": 2
+     },
+     "to": {
+      "c": 20,
+      "v": 2
+     }
+    },
+    {
+     "book": 45,
+     "bookName": "Romanos",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 4,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 335,
+   "month": 12,
+   "date": 1,
+   "ref": "Ro 5–8",
+   "title": "Romanos 5–8",
+   "text": "La paz con Dios. Donde abundó el pecado, sobreabundó la gracia. Muertos al pecado, vivos en Cristo. «Nada nos separará del amor de Dios en Cristo Jesús».",
+   "ranges": [
+    {
+     "book": 45,
+     "bookName": "Romanos",
+     "from": {
+      "c": 5,
+      "v": 1
+     },
+     "to": {
+      "c": 8,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 336,
+   "month": 12,
+   "date": 2,
+   "ref": "Ro 9–11",
+   "title": "Romanos 9–11",
+   "text": "El plan de Dios para Israel y los gentiles. La soberanía divina. «Todo Israel será salvo». «¡Oh profundidad de las riquezas de la sabiduría de Dios!»",
+   "ranges": [
+    {
+     "book": 45,
+     "bookName": "Romanos",
+     "from": {
+      "c": 9,
+      "v": 1
+     },
+     "to": {
+      "c": 11,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 337,
+   "month": 12,
+   "date": 3,
+   "ref": "Ro 12–16",
+   "title": "Romanos 12–16",
+   "text": "La vida cristiana práctica: cuerpo vivo, amor sincero, sujeción a las autoridades. «Vestíos del Señor Jesucristo». Saludos y doxología final.",
+   "ranges": [
+    {
+     "book": 45,
+     "bookName": "Romanos",
+     "from": {
+      "c": 12,
+      "v": 1
+     },
+     "to": {
+      "c": 16,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 338,
+   "month": 12,
+   "date": 4,
+   "ref": "Hch 20:3–22:30",
+   "title": "Hechos 20:3–22:30",
+   "text": "El viaje de Pablo hacia Jerusalén. Resucita a Eutico en Troas. Se despide de los ancianos de Éfeso con lágrimas. Llega a Jerusalén y es arrestado.",
+   "ranges": [
+    {
+     "book": 44,
+     "bookName": "Hechos",
+     "from": {
+      "c": 20,
+      "v": 3
+     },
+     "to": {
+      "c": 22,
+      "v": 30
+     }
+    }
+   ],
+   "note": "Corregido respecto al plan 2026"
+  },
+  {
+   "day": 339,
+   "month": 12,
+   "date": 5,
+   "ref": "Hch 23–25",
+   "title": "Hechos 23–25",
+   "text": "Complot contra Pablo. Es trasladado a Cesarea. Ante Félix y Festo, Pablo da testimonio. Apela al César para ser juzgado en Roma.",
+   "ranges": [
+    {
+     "book": 44,
+     "bookName": "Hechos",
+     "from": {
+      "c": 23,
+      "v": 1
+     },
+     "to": {
+      "c": 25,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 340,
+   "month": 12,
+   "date": 6,
+   "ref": "Hch 26–28",
+   "title": "Hechos 26–28",
+   "text": "Pablo ante el rey Agripa: «¡Por poco me persuades a ser cristiano!» El naufragio camino a Roma. Pablo llega a Roma y predica con libertad durante dos años.",
+   "ranges": [
+    {
+     "book": 44,
+     "bookName": "Hechos",
+     "from": {
+      "c": 26,
+      "v": 1
+     },
+     "to": {
+      "c": 28,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 341,
+   "month": 12,
+   "date": 7,
+   "ref": "Ef 1–3",
+   "title": "Efesios 1–3",
+   "text": "Benditos con toda bendición espiritual. Salvos por gracia mediante la fe. Judíos y gentiles reconciliados en un solo cuerpo. El misterio de Cristo revelado.",
+   "ranges": [
+    {
+     "book": 49,
+     "bookName": "Efesios",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 342,
+   "month": 12,
+   "date": 8,
+   "ref": "Ef 4–6",
+   "title": "Efesios 4–6",
+   "text": "La unidad del cuerpo. Vivir como hijos de luz. Relaciones en el hogar. La armadura de Dios: cinturón, coraza, calzado, escudo, yelmo y espada.",
+   "ranges": [
+    {
+     "book": 49,
+     "bookName": "Efesios",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 6,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 343,
+   "month": 12,
+   "date": 9,
+   "ref": "Fil 1–4",
+   "title": "Filipenses 1–4",
+   "text": "La carta del gozo desde la cárcel. «Para mí el vivir es Cristo». El himno de Cristo: se humilló hasta la muerte de cruz. «Todo lo puedo en Cristo».",
+   "ranges": [
+    {
+     "book": 50,
+     "bookName": "Filipenses",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 4,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 344,
+   "month": 12,
+   "date": 10,
+   "ref": "Col 1–4",
+   "title": "Colosenses 1–4",
+   "text": "Cristo es la imagen del Dios invisible, primogénito de toda creación. En Él habita toda la plenitud. Muertos y resucitados con Cristo. Vida nueva práctica.",
+   "ranges": [
+    {
+     "book": 51,
+     "bookName": "Colosenses",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 4,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 345,
+   "month": 12,
+   "date": 11,
+   "ref": "He 1–4",
+   "title": "Hebreos 1–4",
+   "text": "Cristo es superior a los ángeles y a Moisés. «La palabra de Dios es viva y eficaz, más cortante que toda espada de dos filos». Entremos en su reposo.",
+   "ranges": [
+    {
+     "book": 58,
+     "bookName": "Hebreos",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 4,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 346,
+   "month": 12,
+   "date": 12,
+   "ref": "He 5–7",
+   "title": "Hebreos 5–7",
+   "text": "Jesús, sumo sacerdote según el orden de Melquisedec. Advertencia contra la apostasía. La superioridad del sacerdocio eterno de Cristo.",
+   "ranges": [
+    {
+     "book": 58,
+     "bookName": "Hebreos",
+     "from": {
+      "c": 5,
+      "v": 1
+     },
+     "to": {
+      "c": 7,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 347,
+   "month": 12,
+   "date": 13,
+   "ref": "He 8–10",
+   "title": "Hebreos 8–10",
+   "text": "El nuevo pacto es mejor. Cristo entró una vez para siempre en el Lugar Santísimo con su propia sangre. «Acerquémonos con corazón sincero, en plena certidumbre de fe».",
+   "ranges": [
+    {
+     "book": 58,
+     "bookName": "Hebreos",
+     "from": {
+      "c": 8,
+      "v": 1
+     },
+     "to": {
+      "c": 10,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 348,
+   "month": 12,
+   "date": 14,
+   "ref": "He 11–13",
+   "title": "Hebreos 11–13",
+   "text": "El capítulo de la fe: Abel, Noé, Abraham, Moisés y muchos más. «Corramos con paciencia la carrera». Jesús, autor y consumador de la fe. Exhortaciones finales.",
+   "ranges": [
+    {
+     "book": 58,
+     "bookName": "Hebreos",
+     "from": {
+      "c": 11,
+      "v": 1
+     },
+     "to": {
+      "c": 13,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 349,
+   "month": 12,
+   "date": 15,
+   "ref": "Flm; 1 P 1–2",
+   "title": "Filemón; 1 Pedro 1–2",
+   "text": "Pablo intercede por Onésimo, un esclavo fugitivo convertido. Pedro escribe a los perseguidos: nacidos de nuevo para una esperanza viva. Cristo sufrió por nosotros.",
+   "ranges": [
+    {
+     "book": 57,
+     "bookName": "Filemón",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 1,
+      "v": null
+     }
+    },
+    {
+     "book": 60,
+     "bookName": "1 Pedro",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 2,
+      "v": null
+     }
+    }
+   ],
+   "note": "Corregido respecto al plan 2026"
+  },
+  {
+   "day": 350,
+   "month": 12,
+   "date": 16,
+   "ref": "1 P 3–5",
+   "title": "1 Pedro 3–5",
+   "text": "Conducta en el sufrimiento. «Echad toda vuestra ansiedad sobre Él, porque Él tiene cuidado de vosotros». Sed sobrios y velad contra el adversario.",
+   "ranges": [
+    {
+     "book": 60,
+     "bookName": "1 Pedro",
+     "from": {
+      "c": 3,
+      "v": 1
+     },
+     "to": {
+      "c": 5,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 351,
+   "month": 12,
+   "date": 17,
+   "ref": "2 P 1–3",
+   "title": "2 Pedro 1–3",
+   "text": "Crecer en la fe. Pedro fue testigo de la majestad de Cristo. Advertencia contra falsos maestros. El día del Señor vendrá como ladrón. Cielos nuevos y tierra nueva.",
+   "ranges": [
+    {
+     "book": 61,
+     "bookName": "2 Pedro",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 352,
+   "month": 12,
+   "date": 18,
+   "ref": "1 Ti 1–3",
+   "title": "1 Timoteo 1–3",
+   "text": "Pablo instruye a Timoteo sobre el orden en la iglesia. La sana doctrina, la oración por todos, y los requisitos para obispos y diáconos.",
+   "ranges": [
+    {
+     "book": 54,
+     "bookName": "1 Timoteo",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 353,
+   "month": 12,
+   "date": 19,
+   "ref": "1 Ti 4–6",
+   "title": "1 Timoteo 4–6",
+   "text": "«Ejercítate para la piedad». Instrucciones para el ministerio joven de Timoteo. El amor al dinero es raíz de todos los males. «Pelea la buena batalla de la fe».",
+   "ranges": [
+    {
+     "book": 54,
+     "bookName": "1 Timoteo",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 6,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 354,
+   "month": 12,
+   "date": 20,
+   "ref": "Tt 1–3",
+   "title": "Tito 1–3",
+   "text": "Pablo instruye a Tito en Creta sobre el liderazgo eclesial, la sana doctrina y las buenas obras. «La gracia de Dios se ha manifestado para salvación».",
+   "ranges": [
+    {
+     "book": 56,
+     "bookName": "Tito",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 355,
+   "month": 12,
+   "date": 21,
+   "ref": "2 Ti 1–4",
+   "title": "2 Timoteo 1–4",
+   "text": "La última carta de Pablo, desde la cárcel antes de morir. «He peleado la buena batalla, he acabado la carrera, he guardado la fe». Despedida conmovedora.",
+   "ranges": [
+    {
+     "book": 55,
+     "bookName": "2 Timoteo",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 4,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 356,
+   "month": 12,
+   "date": 22,
+   "ref": "1 Jn 1–2",
+   "title": "1 Juan 1–2",
+   "text": "«Dios es luz». Si confesamos nuestros pecados, Él es fiel para perdonarnos. Cristo es nuestro abogado. No améis al mundo. La señal del anticristo.",
+   "ranges": [
+    {
+     "book": 62,
+     "bookName": "1 Juan",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 2,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 357,
+   "month": 12,
+   "date": 23,
+   "ref": "1 Jn 3–5",
+   "title": "1 Juan 3–5",
+   "text": "«Mirad cuál amor nos ha dado el Padre». Amemos no de palabra sino de hecho. Dios es amor. La fe que vence al mundo. La seguridad de la vida eterna.",
+   "ranges": [
+    {
+     "book": 62,
+     "bookName": "1 Juan",
+     "from": {
+      "c": 3,
+      "v": 1
+     },
+     "to": {
+      "c": 5,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 358,
+   "month": 12,
+   "date": 24,
+   "ref": "2 Jn; 3 Jn; Jd",
+   "title": "2 Juan; 3 Juan; Judas",
+   "text": "Advertencias contra los falsos maestros. Elogio a Gayo por su hospitalidad. Judas exhorta a contender por la fe y advierte contra los impíos.",
+   "ranges": [
+    {
+     "book": 63,
+     "bookName": "2 Juan",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 1,
+      "v": null
+     }
+    },
+    {
+     "book": 64,
+     "bookName": "3 Juan",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 1,
+      "v": null
+     }
+    },
+    {
+     "book": 65,
+     "bookName": "Judas",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 1,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 359,
+   "month": 12,
+   "date": 25,
+   "ref": "Ap 1–3",
+   "title": "Apocalipsis 1–3",
+   "text": "La revelación de Jesucristo glorificado. Las siete cartas a las iglesias de Asia: Éfeso, Esmirna, Pérgamo, Tiatira, Sardis, Filadelfia y Laodicea.",
+   "ranges": [
+    {
+     "book": 66,
+     "bookName": "Apocalipsis",
+     "from": {
+      "c": 1,
+      "v": 1
+     },
+     "to": {
+      "c": 3,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 360,
+   "month": 12,
+   "date": 26,
+   "ref": "Ap 4–6",
+   "title": "Apocalipsis 4–6",
+   "text": "La visión del trono celestial. Los 24 ancianos. El Cordero es digno de abrir el libro sellado. Los primeros seis sellos y los jinetes del Apocalipsis.",
+   "ranges": [
+    {
+     "book": 66,
+     "bookName": "Apocalipsis",
+     "from": {
+      "c": 4,
+      "v": 1
+     },
+     "to": {
+      "c": 6,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 361,
+   "month": 12,
+   "date": 27,
+   "ref": "Ap 7–9",
+   "title": "Apocalipsis 7–9",
+   "text": "Los 144.000 sellados. La gran multitud vestida de blanco. El séptimo sello y las primeras seis trompetas. Juicios devastadores sobre la tierra.",
+   "ranges": [
+    {
+     "book": 66,
+     "bookName": "Apocalipsis",
+     "from": {
+      "c": 7,
+      "v": 1
+     },
+     "to": {
+      "c": 9,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 362,
+   "month": 12,
+   "date": 28,
+   "ref": "Ap 10–12",
+   "title": "Apocalipsis 10–12",
+   "text": "El ángel con el librito. Los dos testigos. La séptima trompeta: «Los reinos del mundo han venido a ser de nuestro Señor». La mujer y el dragón.",
+   "ranges": [
+    {
+     "book": 66,
+     "bookName": "Apocalipsis",
+     "from": {
+      "c": 10,
+      "v": 1
+     },
+     "to": {
+      "c": 12,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 363,
+   "month": 12,
+   "date": 29,
+   "ref": "Ap 13–15",
+   "title": "Apocalipsis 13–15",
+   "text": "Las dos bestias: la del mar y la de la tierra. La marca 666. El Cordero en el monte Sion. Los ángeles anuncian juicio. Las siete copas de la ira.",
+   "ranges": [
+    {
+     "book": 66,
+     "bookName": "Apocalipsis",
+     "from": {
+      "c": 13,
+      "v": 1
+     },
+     "to": {
+      "c": 15,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 364,
+   "month": 12,
+   "date": 30,
+   "ref": "Ap 16–18",
+   "title": "Apocalipsis 16–18",
+   "text": "Las siete copas derramadas. La caída de Babilonia la grande. «¡Ha caído, ha caído la gran Babilonia!» Lamento de reyes y mercaderes.",
+   "ranges": [
+    {
+     "book": 66,
+     "bookName": "Apocalipsis",
+     "from": {
+      "c": 16,
+      "v": 1
+     },
+     "to": {
+      "c": 18,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "day": 365,
+   "month": 12,
+   "date": 31,
+   "ref": "Ap 19–22",
+   "title": "Apocalipsis 19–22",
+   "text": "¡Las bodas del Cordero! Cristo regresa como Rey de reyes. Satanás es derrotado. El juicio final. Cielo nuevo y tierra nueva. «¡Ven, Señor Jesús!»",
+   "ranges": [
+    {
+     "book": 66,
+     "bookName": "Apocalipsis",
+     "from": {
+      "c": 19,
+      "v": 1
+     },
+     "to": {
+      "c": 22,
+      "v": null
+     }
+    }
+   ]
+  }
+ ]
+}
