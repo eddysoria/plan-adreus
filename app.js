@@ -1,7 +1,7 @@
 /* Plan Bíblico ADReus · app sin conexión. Datos en el teléfono (localStorage). */
 'use strict';
 (()=>{
-const APPV='1.1.0';
+const APPV='1.1.1';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const P={
@@ -221,8 +221,11 @@ const vid=v=>v.voiceURI||v.name;
 const curVoice=()=>VOICES.find(v=>vid(v)===ST.settings.voice)||VOICES.find(isEs)||null;
 const shortName=v=>cap(v.name.replace(/^(Google|Microsoft|Apple)\s*/,'').replace(/\s*\(.*?\)\s*$/,''))||v.name;
 const voiceName=()=>{if(!synth)return 'No disponible';const v=curVoice();return v?shortName(v)+' · '+langName(v):'La del sistema'};
-function utter(t){const u=new SpeechSynthesisUtterance(t);const v=curVoice();if(v){u.voice=v;u.lang=vlang(v)||'es-ES'}else u.lang='es-ES';u.rate=ST.settings.rate;return u}
-function sayTest(){if(!synth||R.playing)return;synth.cancel();synth.speak(utter('Lámpara es a mis pies tu palabra.'))}
+/* att 0: voz elegida · 1: voz del sistema · 2: voz del sistema a velocidad normal */
+function utter(t,att){const u=new SpeechSynthesisUtterance(t);const v=att?null:curVoice();if(v){u.voice=v;u.lang=vlang(v)||'es-ES'}else u.lang='es-ES';u.rate=att>1?1:ST.settings.rate;return u}
+/* En Android, hablar justo después de cancel() puede fallar: se espera un momento. */
+function speakSoon(u,ok){const go=()=>{if(!ok())return;synth.speak(u);if(synth.paused)synth.resume()};if(synth.speaking||synth.pending){synth.cancel();setTimeout(go,150)}else go()}
+function sayTest(){if(!synth||R.playing)return;speakSoon(utter('Lámpara es a mis pies tu palabra.',0),()=>!R.playing)}
 function voiceSheet(showAll){if(!synth){toast('Este navegador no tiene voces');return}loadVoices();
  const es=VOICES.filter(isEs),ot=VOICES.filter(v=>!isEs(v));const cv=curVoice();const all=showAll||(cv&&!isEs(cv));
  const row=v=>`<button class="row" data-v="${esc(vid(v))}"><span class="col"><span class="r1">${esc(shortName(v))}</span><span class="t13">${esc(langName(v))}${v.localService?' · sin conexión':' · necesita internet'}</span></span>${cv===v?`<span style="color:var(--acc)">${ic('check',22,2.4)}</span>`:''}</button>`;
@@ -233,7 +236,7 @@ function voiceSheet(showAll){if(!synth){toast('Este navegador no tiene voces');r
  <details style="margin-top:12px"><summary class="t14" style="cursor:pointer;font-weight:600;color:var(--ui);min-height:40px;display:flex;align-items:center">¿Echas de menos alguna voz?</summary><div class="t14" style="line-height:1.5">
  <p style="margin:6px 0"><b>Android:</b> el navegador muestra una voz por idioma, la que tengas elegida en el teléfono. Para cambiarla o añadir más: Ajustes › Accesibilidad (o Sistema) › Texto a voz › motor de Google › ⚙ › Instalar datos de voz › Español (España) › elige la voz. Luego cierra y abre la app.</p>
  <p style="margin:6px 0"><b>iPhone:</b> Ajustes › Accesibilidad › Contenido leído › Voces › Español. Descarga voces «Mejorada» o «Premium»; aparecerán aquí.</p></div></details>`);
- s.onclick=e=>{if(e.target.closest('[data-more]')){closeSheet();voiceSheet(true);return}const b=e.target.closest('[data-v]');if(!b)return;ST.settings.voice=b.dataset.v;save();$$('[data-v]',s).forEach(x=>{const ck=x.querySelector('span[style*="--acc"]');if(ck)ck.remove()});b.insertAdjacentHTML('beforeend',`<span style="color:var(--acc)">${ic('check',22,2.4)}</span>`);sayTest();if(route().v==='ajustes'){const vr=$('[data-a="voices"] .t14');if(vr)vr.textContent=voiceName()}}}
+ s.onclick=e=>{if(e.target.closest('[data-more]')){closeSheet();voiceSheet(true);return}const b=e.target.closest('[data-v]');if(!b)return;ST.settings.voice=b.dataset.v;R.safe=0;save();$$('[data-v]',s).forEach(x=>{const ck=x.querySelector('span[style*="--acc"]');if(ck)ck.remove()});b.insertAdjacentHTML('beforeend',`<span style="color:var(--acc)">${ic('check',22,2.4)}</span>`);sayTest();if(route().v==='ajustes'){const vr=$('[data-a="voices"] .t14');if(vr)vr.textContent=voiceName()}}}
 
 /* ---------- Biblia ---------- */
 let BIBLE=null;
@@ -316,9 +319,17 @@ function pause(){R.playing=false;R.tok++;try{synth.cancel()}catch(e){}wakeOff();
 function stop(){R.playing=false;R.tok++;try{synth&&synth.cancel()}catch(e){}wakeOff()}
 function speakCur(){const x=R.list[R.i];if(!x){finish();return}const tok=++R.tok;const first=R.i===R.chs[x.ci].start;
  let txt=x.t.replace(/\n/g,' ');if(first)txt=`${x.name}, capítulo ${x.c}. `+txt;
- const u=utter(txt);u.onend=()=>{if(tok!==R.tok||!R.playing)return;R.i++;if(R.i>=R.list.length){finish();return}mark();if(!R.free)follow(true);paint();speakCur()};
- u.onerror=ev=>{if(tok!==R.tok)return;if(ev.error==='interrupted'||ev.error==='canceled')return;R.playing=false;paint();toast('La voz se detuvo. Toca ▶ para seguir')};
- mark();try{synth.cancel()}catch(e){}synth.speak(u);if(synth.paused)synth.resume()}
+ mark();sayVerse(txt,tok,R.safe||0)}
+/* Lee un versículo. Si la voz falla o no arranca, reintenta con la voz del sistema y luego a velocidad normal. */
+function sayVerse(txt,tok,att){const u=utter(txt,att);let started=false,settled=false;const live=()=>tok===R.tok&&R.playing;
+ const fail=er=>{if(settled||!live())return;settled=true;try{synth.cancel()}catch(e){}
+  if(att<2){setTimeout(()=>{if(live())sayVerse(txt,tok,att+1)},250);return}
+  R.playing=false;wakeOff();paint();toast('La voz no responde'+(er?` (${er})`:'')+'. Prueba otra voz en Ajustes › Voz')};
+ u.onstart=()=>{started=true;if(att)R.safe=att};
+ u.onend=()=>{if(settled||!live())return;settled=true;R.i++;if(R.i>=R.list.length){finish();return}mark();if(!R.free)follow(true);paint();speakCur()};
+ u.onerror=ev=>fail(ev.error||'');
+ setTimeout(()=>{if(!started&&!synth.speaking)fail('sin respuesta')},6000);
+ speakSoon(u,live)}
 function finish(){if(R.fr){const n=adj(R.fr,1);if(n){toast(`Sigue: ${bkName(n.b,1)} ${n.c}`);go(`#/biblia/${n.b}/${n.c}/escuchar`);return}}R.playing=false;R.free=false;wakeOff();R.i=0;$$('.v.now').forEach(e=>e.classList.remove('now'));paint();const ec=$('.endcard');if(ec)ec.scrollIntoView({behavior:smooth(),block:'center'});toast('Lectura terminada')}
 
 /* ---------- arranque ---------- */

@@ -1,5 +1,5 @@
 /* Plan Bíblico ADReus · funcionamiento sin conexión */
-const CACHE='adreus-v1.1.0';
+const CACHE='adreus-v1.1.1';
 const FILES=['./','index.html','app.css','app.js','manifest.webmanifest','data/plan.json','data/rvr1960.json',
  'fonts/figtree-latin-400-normal.woff2','fonts/figtree-latin-600-normal.woff2','fonts/figtree-latin-700-normal.woff2','fonts/newsreader-latin-400-normal.woff2','fonts/newsreader-latin-600-normal.woff2',
  'icons/icon-192.png','icons/icon-512.png','icons/icon-maskable-512.png','icons/apple-touch-icon.png','icons/icon-32.png'];
