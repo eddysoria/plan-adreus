@@ -1,4 +1,4 @@
-# Plan Bíblico ADReus · web instalable (PWA) · v1.1.2
+# Plan Bíblico ADReus · web instalable (PWA) · v1.1.3
 
 App sencilla para seguir el plan de lectura anual de la iglesia. Muestra qué toca leer cada día, abre la lectura en la Biblia Reina‑Valera 1960 y la lee en voz alta con la voz del teléfono. Funciona sin conexión y guarda el progreso solo en el teléfono.
 
@@ -30,6 +30,7 @@ La app necesita una dirección **https** para instalarse y funcionar sin conexi�
 3. Vuelve a publicar. Los teléfonos se actualizan solos la siguiente vez que abran la app con conexión.
 
 ## Cambios
+- **1.1.3**: si la voz no suena, el aviso explica qué hacer: actualizar Chrome en la Play Store y volver a abrir la app.
 - **1.1.2**: la voz se puede cambiar desde el lector (botón Aa › Voz). Al probar una voz que no suena, la app lo dice.
 - **1.1.1**: la voz ya no se queda parada en algunos Android: si la voz elegida falla o no arranca, reintenta sola con la voz del sistema y después a velocidad normal. Si aun así no puede, el aviso dice el motivo.
 - **1.1.0**: nueva pestaña **Biblia** para leer libremente: seguir leyendo, libros del Antiguo y Nuevo Testamento, capítulos, lector con voz (al terminar un capítulo sigue con el siguiente).

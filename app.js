@@ -1,7 +1,7 @@
 /* Plan Bíblico ADReus · app sin conexión. Datos en el teléfono (localStorage). */
 'use strict';
 (()=>{
-const APPV='1.1.2';
+const APPV='1.1.3';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const P={
@@ -225,7 +225,7 @@ const voiceName=()=>{if(!synth)return 'No disponible';const v=curVoice();return 
 function utter(t,att){const u=new SpeechSynthesisUtterance(t);const v=att?null:curVoice();if(v){u.voice=v;u.lang=vlang(v)||'es-ES'}else u.lang='es-ES';u.rate=att>1?1:ST.settings.rate;return u}
 /* En Android, hablar justo después de cancel() puede fallar: se espera un momento. */
 function speakSoon(u,ok){const go=()=>{if(!ok())return;synth.speak(u);if(synth.paused)synth.resume()};if(synth.speaking||synth.pending){synth.cancel();setTimeout(go,150)}else go()}
-function sayTest(){if(!synth||R.playing)return;const u=utter('Lámpara es a mis pies tu palabra.',0);u.onerror=ev=>{const er=ev.error||'';if(er==='interrupted'||er==='canceled')return;toast(`Esta voz no suena en el navegador${er?` (${er})`:''}`)};speakSoon(u,()=>!R.playing)}
+function sayTest(){if(!synth||R.playing)return;const u=utter('Lámpara es a mis pies tu palabra.',0);u.onerror=ev=>{const er=ev.error||'';if(er==='interrupted'||er==='canceled')return;toast(`Esta voz no suena${er?` (${er})`:''}. Actualiza Chrome en la Play Store y vuelve a abrir la app`)};speakSoon(u,()=>!R.playing)}
 function voiceSheet(showAll){if(!synth){toast('Este navegador no tiene voces');return}loadVoices();
  const es=VOICES.filter(isEs),ot=VOICES.filter(v=>!isEs(v));const cv=curVoice();const all=showAll||(cv&&!isEs(cv));
  const row=v=>`<button class="row" data-v="${esc(vid(v))}"><span class="col"><span class="r1">${esc(shortName(v))}</span><span class="t13">${esc(langName(v))}${v.localService?' · sin conexión':' · necesita internet'}</span></span>${cv===v?`<span style="color:var(--acc)">${ic('check',22,2.4)}</span>`:''}</button>`;
@@ -325,7 +325,7 @@ function speakCur(){const x=R.list[R.i];if(!x){finish();return}const tok=++R.tok
 function sayVerse(txt,tok,att){const u=utter(txt,att);let started=false,settled=false;const live=()=>tok===R.tok&&R.playing;
  const fail=er=>{if(settled||!live())return;settled=true;try{synth.cancel()}catch(e){}
   if(att<2){setTimeout(()=>{if(live())sayVerse(txt,tok,att+1)},250);return}
-  R.playing=false;wakeOff();paint();toast('La voz no responde'+(er?` (${er})`:'')+'. Prueba otra voz en Ajustes › Voz')};
+  R.playing=false;wakeOff();paint();toast('Esta voz no suena'+(er?` (${er})`:'')+'. Actualiza Chrome en la Play Store y vuelve a abrir la app')};
  u.onstart=()=>{started=true;if(att)R.safe=att};
  u.onend=()=>{if(settled||!live())return;settled=true;R.i++;if(R.i>=R.list.length){finish();return}mark();if(!R.free)follow(true);paint();speakCur()};
  u.onerror=ev=>fail(ev.error||'');
