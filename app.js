@@ -1,7 +1,7 @@
 /* Plan Bíblico ADReus · app sin conexión. Datos en el teléfono (localStorage). */
 'use strict';
 (()=>{
-const APPV='1.1.1';
+const APPV='1.1.2';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const P={
@@ -225,7 +225,7 @@ const voiceName=()=>{if(!synth)return 'No disponible';const v=curVoice();return 
 function utter(t,att){const u=new SpeechSynthesisUtterance(t);const v=att?null:curVoice();if(v){u.voice=v;u.lang=vlang(v)||'es-ES'}else u.lang='es-ES';u.rate=att>1?1:ST.settings.rate;return u}
 /* En Android, hablar justo después de cancel() puede fallar: se espera un momento. */
 function speakSoon(u,ok){const go=()=>{if(!ok())return;synth.speak(u);if(synth.paused)synth.resume()};if(synth.speaking||synth.pending){synth.cancel();setTimeout(go,150)}else go()}
-function sayTest(){if(!synth||R.playing)return;speakSoon(utter('Lámpara es a mis pies tu palabra.',0),()=>!R.playing)}
+function sayTest(){if(!synth||R.playing)return;const u=utter('Lámpara es a mis pies tu palabra.',0);u.onerror=ev=>{const er=ev.error||'';if(er==='interrupted'||er==='canceled')return;toast(`Esta voz no suena en el navegador${er?` (${er})`:''}`)};speakSoon(u,()=>!R.playing)}
 function voiceSheet(showAll){if(!synth){toast('Este navegador no tiene voces');return}loadVoices();
  const es=VOICES.filter(isEs),ot=VOICES.filter(v=>!isEs(v));const cv=curVoice();const all=showAll||(cv&&!isEs(cv));
  const row=v=>`<button class="row" data-v="${esc(vid(v))}"><span class="col"><span class="r1">${esc(shortName(v))}</span><span class="t13">${esc(langName(v))}${v.localService?' · sin conexión':' · necesita internet'}</span></span>${cv===v?`<span style="color:var(--acc)">${ic('check',22,2.4)}</span>`:''}</button>`;
@@ -307,7 +307,8 @@ function paint(){const RD=$('#reader');if(!RD||!R.open)return;const ret=R.free&&
  const pp=$('#pp');const k2=R.playing?'p':'s';if(pp.dataset.k!==k2){pp.dataset.k=k2;pp.innerHTML=ic(R.playing?'pause':'play',22);pp.setAttribute('aria-label',R.playing?'Pausar':'Escuchar')}}
 function chapterSheet(){if(R.fr){chapterGrid(R.fr.b,R.fr.c);return}if(R.chs.length<2)return;const vci=viewCi();const s=sheet(`<h2 style="margin:4px 0 8px">Capítulos de la lectura</h2>${R.chs.map((c,i)=>`<button class="row" data-ci="${i}"><span class="col"><span class="r1">${esc(c.name)} ${c.c}</span>${c.full?'':`<span class="t13">Versículos ${c.v1}–${c.v2}</span>`}</span>${i===vci?`<span style="color:var(--acc)">${ic('check',20,2.4)}</span>`:''}</button>`).join('')}`);
  s.onclick=e=>{const b=e.target.closest('[data-ci]');if(!b)return;closeSheet();const h=$(`.chh[data-ci="${b.dataset.ci}"]`);if(R.playing)R.free=true;R.prog=0;R.lastTouch=Date.now();$('#rd').scrollTo({top:h.offsetTop-70,behavior:smooth()});setTimeout(paint,400)}}
-function aaSheet(){const s=ST.settings;const sh=sheet(`<h2 style="margin:4px 0 4px">Letra y tema</h2><span class="lbl">Tamaño</span><input type="range" id="fs2" min="16" max="30" step="1" value="${s.fs}" aria-label="Tamaño de la letra"><span class="lbl">Tema</span><div class="seg">${[['auto','Auto'],['claro','Claro'],['sepia','Sepia'],['noche','Noche']].map(([k,l])=>`<button class="${s.theme===k?'on':''}" data-k="${k}">${l}</button>`).join('')}</div><div style="height:8px"></div>`);
+function aaSheet(){const s=ST.settings;const sh=sheet(`<h2 style="margin:4px 0 4px">Letra y tema</h2><span class="lbl">Tamaño</span><input type="range" id="fs2" min="16" max="30" step="1" value="${s.fs}" aria-label="Tamaño de la letra"><span class="lbl">Tema</span><div class="seg">${[['auto','Auto'],['claro','Claro'],['sepia','Sepia'],['noche','Noche']].map(([k,l])=>`<button class="${s.theme===k?'on':''}" data-k="${k}">${l}</button>`).join('')}</div><button class="row" data-voz style="margin-top:10px"><span class="col"><span class="r1">Voz</span><span class="t13">${esc(voiceName())}</span></span>${ic('chev',18)}</button><div style="height:8px"></div>`);
+ sh.querySelector('[data-voz]').onclick=()=>{if(R.playing)pause();voiceSheet()};
  const f=sh.querySelector('#fs2');f.oninput=()=>{ST.settings.fs=+f.value;applyTheme();save()};
  sh.querySelector('.seg').onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;ST.settings.theme=b.dataset.k;save();applyTheme();$$('.seg button',sh).forEach(x=>x.classList.toggle('on',x===b))}}
 /* reproducción */
